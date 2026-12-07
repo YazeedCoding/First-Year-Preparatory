@@ -30,7 +30,7 @@ export function renderHomeView(container, subjects) {
       const completion = storageService.getSubjectCompletion(subject.id, quizIds);
       const accent = subject.accent || '#2563eb';
       const grad = ACCENT_GRADIENTS[subject.id] || 'linear-gradient(135deg, #2563eb 0%, #7c3aed 100%)';
-      const langLabel = subject.language === 'ar' ? 'اختبارات عربية' : 'English + شرح عربي';
+      const langLabel = subject.language === 'ar' ? 'عربي' : 'English';
 
       return `
         <a href="#/subject/${subject.id}" class="subject-card" style="--card-accent: ${accent}; --card-accent-grad: ${grad};">
@@ -70,7 +70,7 @@ export function renderHomeView(container, subjects) {
           </div>
 
           <div class="subject-cta">
-            <span>استعراض الفصول والاختبارات</span>
+            <span>استعراض الاختبارات</span>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
           </div>
         </a>
@@ -89,7 +89,7 @@ export function renderHomeView(container, subjects) {
           استعد لاختبارات <span class="gradient-text">السنة التحضيرية</span> بذكاء وثقة
         </h1>
         <p class="hero-desc">
-          تدرّب على المواد المشتركة عبر وضع التدريب مع الشرح المفصّل، أو اختبر نفسك في وضع محاكاة الاختبار الحقيقي، أو صمّم اختبارك المخصّص من الفصول التي تختارها.
+          تدرّب على المواد المشتركة عبر وضع التدريب مع الشرح المفصّل، أو اختبر نفسك في وضع محاكاة الاختبار الحقيقي، أو صمّم اختبارك المخصّص من الفصول التي تختارها
         </p>
 
         <div class="hero-stats">
