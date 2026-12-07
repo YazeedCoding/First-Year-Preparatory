@@ -42,13 +42,19 @@
       "code": "COMM001",
       "titleEn": "Communication Skills",
       "titleAr": "مهارات الاتصال",
-      "descriptionAr": "عناصر عملية الاتصال، الاتصال اللفظي وغير اللفظي، مهارات الإنصات الفعّال، وبناء العلاقات المهنية.",
+      "descriptionAr": "تغطية شاملة للوحدات السبع لمهارات الاتصال من تجميعات المقرر (التعلم الإلكتروني، عناصر الاتصال، أنواعه، الذات، العلاقات، الإنصات، والحوار).",
       "language": "ar",
       "bilingualExplanations": false,
       "accent": "#4f46e5",
       "icon": "comm",
       "quizzes": [
-        { "id": "comm001-ch01", "file": "data/quizzes/comm001/sample-quiz.json" }
+        { "id": "comm001-u01", "file": "data/quizzes/comm001/unit01.json" },
+        { "id": "comm001-u02", "file": "data/quizzes/comm001/unit02.json" },
+        { "id": "comm001-u03", "file": "data/quizzes/comm001/unit03.json" },
+        { "id": "comm001-u04", "file": "data/quizzes/comm001/unit04.json" },
+        { "id": "comm001-u05", "file": "data/quizzes/comm001/unit05.json" },
+        { "id": "comm001-u06", "file": "data/quizzes/comm001/unit06.json" },
+        { "id": "comm001-u07", "file": "data/quizzes/comm001/unit07.json" }
       ]
     },
     {

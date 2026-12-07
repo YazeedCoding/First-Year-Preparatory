@@ -66,7 +66,7 @@ export function mountQuizView(container, engine, { onExit, onRetryMistakes, onRe
       totalCount: results.totalCount,
     });
     if (isTimeout && onToast) {
-      onToast('انتهى وقت الاختبار — تم تسليم إجاباتك تلقائياً.');
+      onToast('انتهى وقت الاختبار — تم تسليم إجاباتك تلقائياً');
     }
     renderResults(results);
   };
