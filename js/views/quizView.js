@@ -5,6 +5,7 @@
 
 import { formatTime } from '../engine/quizEngine.js';
 import { storageService } from '../services/storageService.js';
+import { attachScratchpad } from '../components/scratchpad.js';
 
 export function escapeHtml(str) {
   if (str === null || str === undefined) return '';
@@ -38,6 +39,27 @@ export function mountQuizView(container, engine, { onExit, onRetryMistakes, onRe
   let reviewFilter = 'all'; // 'all' | 'wrong' | 'flagged'
   let keyHandler = null;
 
+  // MATH001-only freehand scratchpad state (persists per question during the quiz)
+  const isMathSubject = engine.quiz.subjectId === 'math001';
+  let scratchpadOpen = false;
+  let scratchpadColor = '#f1f5f9';
+  const scratchpadStrokesByQuestion = new Map();
+  let scratchpadController = null;
+
+  const getStrokesForQuestion = (qIdx) => {
+    if (!scratchpadStrokesByQuestion.has(qIdx)) {
+      scratchpadStrokesByQuestion.set(qIdx, []);
+    }
+    return scratchpadStrokesByQuestion.get(qIdx);
+  };
+
+  const destroyScratchpad = () => {
+    if (scratchpadController) {
+      scratchpadController.destroy();
+      scratchpadController = null;
+    }
+  };
+
   const persistSession = () => {
     if (!engine.submitted) {
       storageService.saveActiveSession(engine.toSnapshot());
@@ -45,6 +67,7 @@ export function mountQuizView(container, engine, { onExit, onRetryMistakes, onRe
   };
 
   const cleanup = () => {
+    destroyScratchpad();
     if (timerId) {
       clearInterval(timerId);
       timerId = null;
@@ -127,8 +150,10 @@ export function mountQuizView(container, engine, { onExit, onRetryMistakes, onRe
   };
 
   const renderActiveQuestion = () => {
+    destroyScratchpad();
     const q = engine.currentQuestion;
     const idx = engine.currentIndex;
+    const currentStrokes = isMathSubject ? getStrokesForQuestion(idx) : [];
     const selected = engine.answers[idx];
     const isAnswered = selected !== undefined;
     const isPractice = engine.mode === 'practice';
@@ -194,7 +219,17 @@ export function mountQuizView(container, engine, { onExit, onRetryMistakes, onRe
             <div class="quiz-topbar-title">${escapeHtml(engine.quiz.titleAr || engine.quiz.titleEn)}</div>
           </div>
 
-          <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap;">
+            ${
+              isMathSubject
+                ? `
+              <button type="button" class="btn-scratchpad-toggle ${scratchpadOpen ? 'active' : ''}" id="btn-toggle-scratchpad" aria-expanded="${scratchpadOpen}">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/></svg>
+                <span>${scratchpadOpen ? 'إخفاء المسوّدة' : 'ورقة المسوّدة'}</span>
+              </button>
+            `
+                : ''
+            }
             <div class="timer-box ${isLowTime ? 'warning' : ''}" id="quiz-timer">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               <span>${timerText}</span>
@@ -220,6 +255,49 @@ export function mountQuizView(container, engine, { onExit, onRetryMistakes, onRe
             <div class="question-body ${langClass}">
               <div class="question-text">${escapeHtml(q.text)}</div>
               ${q.code ? `<pre class="question-code"><code>${escapeHtml(q.code)}</code></pre>` : ''}
+            </div>
+
+            ${
+              isMathSubject && scratchpadOpen
+                ? `
+              <section class="scratchpad-panel" aria-label="مساحة الكتابة الحرة">
+                <div class="scratchpad-toolbar">
+                  <div class="scratchpad-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+                    <span>مساحة الحل الحر (تدعم قلم الآيباد واللمس)</span>
+                  </div>
+                  <div class="scratchpad-tools">
+                    <div class="scratchpad-colors" role="group" aria-label="لون القلم">
+                      ${['#f1f5f9', '#60a5fa', '#c084fc', '#fbbf24']
+                        .map(
+                          (col) => `
+                        <button type="button" class="color-dot ${scratchpadColor === col ? 'active' : ''}" data-pen-color="${col}" style="--dot-color:${col};" aria-label="اختيار لون القلم"></button>
+                      `
+                        )
+                        .join('')}
+                    </div>
+                    <button type="button" class="btn-pad" id="btn-pad-undo" ${currentStrokes.length === 0 ? 'disabled' : ''}>
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+                      <span>تراجع</span>
+                    </button>
+                    <button type="button" class="btn-pad btn-pad-danger" id="btn-pad-clear" ${currentStrokes.length === 0 ? 'disabled' : ''}>
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg>
+                      <span>مسح الكل</span>
+                    </button>
+                    <button type="button" class="btn-pad" id="btn-pad-hide">
+                      <span>إخفاء</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="scratchpad-canvas-wrap">
+                  <canvas id="math-scratchpad-canvas" class="scratchpad-canvas"></canvas>
+                </div>
+              </section>
+            `
+                : ''
+            }
+
+            <div class="question-body ${langClass}">
               <div class="options-list">
                 ${optionsHtml}
               </div>
@@ -289,6 +367,45 @@ export function mountQuizView(container, engine, { onExit, onRetryMistakes, onRe
 
     // Render KaTeX equations inside the active card
     renderMathIn(container);
+
+    // Wire MATH001 Scratchpad toggle & canvas
+    if (isMathSubject) {
+      container.querySelector('#btn-toggle-scratchpad')?.addEventListener('click', () => {
+        scratchpadOpen = !scratchpadOpen;
+        renderActiveQuestion();
+      });
+
+      if (scratchpadOpen) {
+        const canvas = container.querySelector('#math-scratchpad-canvas');
+        const undoBtn = container.querySelector('#btn-pad-undo');
+        const clearBtn = container.querySelector('#btn-pad-clear');
+        const updatePadButtons = () => {
+          const isEmpty = currentStrokes.length === 0;
+          if (undoBtn) undoBtn.disabled = isEmpty;
+          if (clearBtn) clearBtn.disabled = isEmpty;
+        };
+
+        scratchpadController = attachScratchpad(canvas, {
+          strokes: currentStrokes,
+          getColor: () => scratchpadColor,
+          onStrokesChange: updatePadButtons,
+        });
+
+        undoBtn?.addEventListener('click', () => scratchpadController?.undo());
+        clearBtn?.addEventListener('click', () => scratchpadController?.clear());
+        container.querySelector('#btn-pad-hide')?.addEventListener('click', () => {
+          scratchpadOpen = false;
+          renderActiveQuestion();
+        });
+        container.querySelectorAll('[data-pen-color]').forEach((dot) => {
+          dot.addEventListener('click', () => {
+            scratchpadColor = dot.dataset.penColor;
+            container.querySelectorAll('[data-pen-color]').forEach((d) => d.classList.remove('active'));
+            dot.classList.add('active');
+          });
+        });
+      }
+    }
 
     // Wire events
     container.querySelectorAll('[data-option]').forEach((btn) => {
