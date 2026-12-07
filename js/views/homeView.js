@@ -20,16 +20,46 @@ const ACCENT_GRADIENTS = {
 };
 
 export function renderHomeView(container, subjects) {
-  const totalQuizzes = subjects.reduce((sum, s) => sum + s.quizCount, 0);
-  const totalQuestions = subjects.reduce((sum, s) => sum + s.totalQuestions, 0);
+  const activeSubjects = subjects.filter((s) => !s.comingSoon);
+  const totalQuizzes = activeSubjects.reduce((sum, s) => sum + s.quizCount, 0);
+  const totalQuestions = activeSubjects.reduce((sum, s) => sum + s.totalQuestions, 0);
+
+  const lockIconSvg = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
 
   const cardsHtml = subjects
     .map((subject) => {
       const iconSvg = SUBJECT_ICONS[subject.icon] || SUBJECT_ICONS.academic;
-      const quizIds = subject.quizzesMeta.map((q) => q.id);
-      const completion = storageService.getSubjectCompletion(subject.id, quizIds);
       const accent = subject.accent || '#2563eb';
       const grad = ACCENT_GRADIENTS[subject.id] || 'linear-gradient(135deg, #2563eb 0%, #7c3aed 100%)';
+
+      if (subject.comingSoon) {
+        return `
+          <div class="subject-card is-locked" aria-disabled="true" style="--card-accent: ${accent}; --card-accent-grad: ${grad};">
+            <div class="subject-card-top">
+              <div class="subject-icon-wrap" aria-hidden="true">${iconSvg}</div>
+              <div class="subject-badges">
+                <span class="course-code-badge" dir="ltr">${subject.code}</span>
+                <span class="coming-soon-badge">
+                  ${lockIconSvg}
+                  <span>قريبًا</span>
+                </span>
+              </div>
+            </div>
+
+            <h2 class="subject-title-en" dir="ltr">${subject.titleEn}</h2>
+            <div class="subject-title-ar">${subject.titleAr}</div>
+            <p class="subject-desc">${subject.descriptionAr}</p>
+
+            <div class="subject-cta is-locked-cta">
+              ${lockIconSvg}
+              <span>قريبًا — جاري تجهيز الاختبارات</span>
+            </div>
+          </div>
+        `;
+      }
+
+      const quizIds = subject.quizzesMeta.map((q) => q.id);
+      const completion = storageService.getSubjectCompletion(subject.id, quizIds);
       const langLabel = subject.language === 'ar' ? 'اختبارات عربية' : 'English + شرح عربي';
 
       return `

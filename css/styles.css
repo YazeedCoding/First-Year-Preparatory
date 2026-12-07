@@ -587,6 +587,51 @@ button {
   box-shadow: var(--shadow-brand);
 }
 
+/* Locked / Coming Soon Subject Card */
+.subject-card.is-locked {
+  opacity: 0.78;
+  cursor: not-allowed;
+  user-select: none;
+  background: var(--bg-surface-alt);
+  border-style: dashed;
+}
+
+.subject-card.is-locked::before {
+  background: linear-gradient(135deg, #94a3b8 0%, #64748b 100%);
+}
+
+.subject-card.is-locked:hover {
+  transform: none;
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-subtle);
+}
+
+.subject-card.is-locked .subject-icon-wrap {
+  filter: grayscale(0.45);
+}
+
+.coming-soon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-full);
+  background: var(--secondary-soft);
+  color: var(--secondary);
+  border: 1px solid color-mix(in srgb, var(--secondary) 32%, transparent);
+}
+
+.subject-card.is-locked .subject-cta.is-locked-cta,
+.subject-card.is-locked:hover .subject-cta.is-locked-cta {
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  border: 1px dashed var(--border-strong);
+  box-shadow: none;
+  margin-top: auto;
+}
+
 /* ==========================================================================
    Shared Buttons & Badges
    ========================================================================== */

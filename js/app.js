@@ -126,6 +126,11 @@ async function handleRoute() {
         navigate('/');
         return;
       }
+      if (subject.comingSoon) {
+        showToast('هذه المادة قيد التجهيز وستتوفر قريبًا');
+        navigate('/');
+        return;
+      }
       const quizzesMeta = await dataService.getSubjectQuizzesMeta(subject.id);
       renderSubjectView(appEl, subject, quizzesMeta, {
         onStartQuiz: async (subjectId, quizId, opts) => {
@@ -154,6 +159,12 @@ async function handleRoute() {
 
     if (route.name === 'quiz') {
       appEl.innerHTML = `<div class="loading-screen"><div class="spinner"></div><p>جاري تحميل الاختبار...</p></div>`;
+      const subjCheck = await dataService.getSubjectById(route.subjectId);
+      if (subjCheck?.comingSoon) {
+        showToast('هذه المادة قيد التجهيز وستتوفر قريبًا.');
+        navigate('/');
+        return;
+      }
       const quiz = await dataService.getQuiz(route.subjectId, route.quizId);
       const opts =
         pendingQuizLaunch &&

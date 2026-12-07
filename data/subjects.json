@@ -31,6 +31,7 @@
       "descriptionAr": "مفاهيم الحاسب الآلي، أنظمة العد، الشبكات، ومبادئ الذكاء الاصطناعي وتعلم الآلة بأسئلة إنجليزية وشرح ثنائي اللغة.",
       "language": "en",
       "bilingualExplanations": true,
+      "comingSoon": true,
       "accent": "#7c3aed",
       "icon": "cs",
       "quizzes": [
@@ -65,6 +66,7 @@
       "descriptionAr": "إدارة الوقت الجامعي، استراتيجيات المذاكرة الفعّالة، البحث العلمي، التلخيص، وتجنب الانتحال الأكاديمي.",
       "language": "ar",
       "bilingualExplanations": false,
+      "comingSoon": true,
       "accent": "#0284c7",
       "icon": "academic",
       "quizzes": [
