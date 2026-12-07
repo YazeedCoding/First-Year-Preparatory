@@ -14,7 +14,6 @@ import { parseRoute, navigate } from './router.js';
 const appEl = document.getElementById('app');
 const resumeSlot = document.getElementById('resume-banner-slot');
 const toastContainer = document.getElementById('toast-container');
-const themeToggleBtn = document.getElementById('theme-toggle');
 const navHomeLink = document.getElementById('nav-home-link');
 
 let activeQuizCleanup = null;
@@ -29,14 +28,7 @@ function showToast(message) {
 }
 
 function initTheme() {
-  const saved = storageService.getTheme();
-  document.documentElement.setAttribute('data-theme', saved);
-  themeToggleBtn.addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme') || 'light';
-    const next = current === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    storageService.setTheme(next);
-  });
+  document.documentElement.setAttribute('data-theme', 'dark');
 }
 
 function renderResumeBanner() {
