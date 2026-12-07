@@ -20,17 +20,18 @@ const ACCENT_GRADIENTS = {
 };
 
 export function renderHomeView(container, subjects) {
-  const totalQuizzes = subjects.reduce((sum, s) => sum + s.quizCount, 0);
-  const totalQuestions = subjects.reduce((sum, s) => sum + s.totalQuestions, 0);
+  const activeSubjects = subjects.filter((s) => !s.comingSoon);
+  const totalQuizzes = activeSubjects.reduce((sum, s) => sum + s.quizCount, 0);
+  const totalQuestions = activeSubjects.reduce((sum, s) => sum + s.totalQuestions, 0);
+
+  const lockIconSvg = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
 
   const cardsHtml = subjects
     .map((subject) => {
       const iconSvg = SUBJECT_ICONS[subject.icon] || SUBJECT_ICONS.academic;
-      const quizIds = subject.quizzesMeta.map((q) => q.id);
-      const completion = storageService.getSubjectCompletion(subject.id, quizIds);
       const accent = subject.accent || '#2563eb';
       const grad = ACCENT_GRADIENTS[subject.id] || 'linear-gradient(135deg, #2563eb 0%, #7c3aed 100%)';
-      const langLabel = subject.language === 'ar' ? 'عربي' : 'English';
+      const langLabel = subject.language === 'ar' ? 'اختبارات عربية' : 'English + شرح عربي';
 
       return `
         <a href="#/subject/${subject.id}" class="subject-card" style="--card-accent: ${accent}; --card-accent-grad: ${grad};">
