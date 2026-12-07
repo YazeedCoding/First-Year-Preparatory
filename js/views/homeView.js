@@ -31,7 +31,36 @@ export function renderHomeView(container, subjects) {
       const iconSvg = SUBJECT_ICONS[subject.icon] || SUBJECT_ICONS.academic;
       const accent = subject.accent || '#2563eb';
       const grad = ACCENT_GRADIENTS[subject.id] || 'linear-gradient(135deg, #2563eb 0%, #7c3aed 100%)';
-      const langLabel = subject.language === 'ar' ? 'اختبارات عربية' : 'English + شرح عربي';
+
+      if (subject.comingSoon) {
+        return `
+          <div class="subject-card is-locked" aria-disabled="true" style="--card-accent: ${accent}; --card-accent-grad: ${grad};">
+            <div class="subject-card-top">
+              <div class="subject-icon-wrap" aria-hidden="true">${iconSvg}</div>
+              <div class="subject-badges">
+                <span class="course-code-badge" dir="ltr">${subject.code}</span>
+                <span class="coming-soon-badge">
+                  ${lockIconSvg}
+                  <span>قريبًا</span>
+                </span>
+              </div>
+            </div>
+
+            <h2 class="subject-title-en" dir="ltr">${subject.titleEn}</h2>
+            <div class="subject-title-ar">${subject.titleAr}</div>
+            <p class="subject-desc">${subject.descriptionAr}</p>
+
+            <div class="subject-cta is-locked-cta">
+              ${lockIconSvg}
+              <span>قريبًا — جاري تجهيز الاختبارات</span>
+            </div>
+          </div>
+        `;
+      }
+
+      const quizIds = subject.quizzesMeta.map((q) => q.id);
+      const completion = storageService.getSubjectCompletion(subject.id, quizIds);
+      const langLabel = subject.language === 'ar' ? 'عربي' : 'English';
 
       return `
         <a href="#/subject/${subject.id}" class="subject-card" style="--card-accent: ${accent}; --card-accent-grad: ${grad};">
