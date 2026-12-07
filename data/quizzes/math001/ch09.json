@@ -1,0 +1,446 @@
+{
+  "id": "math001-ch09",
+  "subjectId": "math001",
+  "chapterNumber": 9,
+  "titleEn": "Chapter 9: More on Inequalities",
+  "titleAr": "الفصل التاسع: المزيد حول المتباينات والقيمة المطلقة",
+  "description": "Comprehensive exam-style practice covering sets, linear inequalities, interval notation, intersections and unions, compound inequalities, absolute-value equations and inequalities, and systems of linear inequalities in two variables.",
+  "language": "en",
+  "timeLimitMinutes": 35,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "ch09-q01",
+      "type": "mcq",
+      "topic": "9.1 Sets, Inequalities, and Interval Notation",
+      "text": "Which of the following numbers is NOT a solution to the inequality $3y + 2 > 7$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$2$",
+        "$1$"
+      ],
+      "correctIndex": 3,
+      "hint": "Substitute each value for $y$ and check which one makes $3y + 2 > 7$ false.",
+      "explanationEn": "Testing $y = 1$: $3(1) + 2 = 5$, and $5 > 7$ is false. For $y = 2, 3, 6$, we get $8 > 7$, $11 > 7$, and $20 > 7$, which are all true. Thus $1$ is not a solution.",
+      "explanationAr": "باختبار $y = 1$: $3(1) + 2 = 5$ والعبارة $5 > 7$ خاطئة. أما القيم $2, 3, 6$ فتجعل المتباينة صحيحة. إذن $1$ ليس حلاً."
+    },
+    {
+      "id": "ch09-q02",
+      "type": "mcq",
+      "topic": "9.1 Sets, Inequalities, and Interval Notation",
+      "text": "Write the set $\\{x \\mid -4 \\le x < 9\\}$ in interval notation.",
+      "options": [
+        "$[-4, 9)$",
+        "$(-4, 9]$",
+        "$[-4, 9]$",
+        "$(-4, 9)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use a bracket $[$ when the endpoint is included ($\\le$) and a parenthesis $)$ when it is excluded ($<$).",
+      "explanationEn": "Since $-4$ is included ($-4 \\le x$), we use a square bracket at $-4$. Since $9$ is excluded ($x < 9$), we use a parenthesis at $9$. Therefore, the interval notation is $[-4, 9)$.",
+      "explanationAr": "بما أن $-4$ مشمولة في الفترة ($\\le$) نضع قوساً مربعاً $[$، وبما أن $9$ غير مشمولة ($<$) نضع قوساً دائرياً $)$. إذن الفترة هي $[-4, 9)$."
+    },
+    {
+      "id": "ch09-q03",
+      "type": "mcq",
+      "topic": "9.1 Sets, Inequalities, and Interval Notation",
+      "text": "Write the interval $(-\\infty, 6]$ in set-builder notation.",
+      "options": [
+        "$\\{x \\mid x < 6\\}$",
+        "$\\{x \\mid x \\le 6\\}$",
+        "$\\{x \\mid x \\ge 6\\}$",
+        "$\\{x \\mid x > 6\\}$"
+      ],
+      "correctIndex": 1,
+      "hint": "The interval extends to $-\\infty$ on the left and includes $6$ on the right.",
+      "explanationEn": "The interval $(-\\infty, 6]$ represents all real numbers less than or equal to $6$, which is written in set-builder notation as $\\{x \\mid x \\le 6\\}$.",
+      "explanationAr": "الفترة $(-\\infty, 6]$ تمثل جميع الأعداد الحقيقية الأصغر من أو تساوي $6$، وتُكتب بالصيغة المميزة $\\{x \\mid x \\le 6\\}$."
+    },
+    {
+      "id": "ch09-q04",
+      "type": "mcq",
+      "topic": "9.1 Sets, Inequalities, and Interval Notation",
+      "text": "Solve the inequality $3x - 3 > x + 7$ and express the solution set in interval notation.",
+      "options": [
+        "$[5, \\infty)$",
+        "$(-\\infty, 5)$",
+        "$(5, \\infty)$",
+        "$(2, \\infty)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Add $3$ to both sides, subtract $x$ from both sides, then divide by $2$.",
+      "explanationEn": "$3x - 3 > x + 7$\n$3x - x > 7 + 3$\n$2x > 10$\n$x > 5$.\nIn interval notation, this is $(5, \\infty)$.",
+      "explanationAr": "$3x - 3 > x + 7 \\implies 2x > 10 \\implies x > 5$.\nبصيغة الفترة يكون الحل $(5, \\infty)$."
+    },
+    {
+      "id": "ch09-q05",
+      "type": "mcq",
+      "topic": "9.1 Sets, Inequalities, and Interval Notation",
+      "text": "Solve the inequality $5(x - 3) - 7x \\ge 4(x - 3) + 9$ and write the solution in interval notation.",
+      "options": [
+        "$[-2, \\infty)$",
+        "$(-\\infty, -2)$",
+        "$[2, \\infty)$",
+        "$(-\\infty, -2]$"
+      ],
+      "correctIndex": 3,
+      "hint": "Expand parentheses on both sides, combine like terms, and remember to reverse the inequality sign if dividing by a negative number.",
+      "explanationEn": "Expand and simplify both sides:\n$5x - 15 - 7x \\ge 4x - 12 + 9$\n$-2x - 15 \\ge 4x - 3$\n$-6x \\ge 12$\nDivide both sides by $-6$ (reversing the inequality sign):\n$x \\le -2$, which is $(-\\infty, -2]$.",
+      "explanationAr": "نفك الأقواس ونبسط:\n$5x - 15 - 7x \\ge 4x - 12 + 9 \\implies -2x - 15 \\ge 4x - 3 \\implies -6x \\ge 12$.\nبقسمة الطرفين على $-6$ مع عكس إشارة المتباينة: $x \\le -2$، أي $(-\\infty, -2]$."
+    },
+    {
+      "id": "ch09-q06",
+      "type": "mcq",
+      "topic": "9.1 Sets, Inequalities, and Interval Notation",
+      "text": "A student scored $74$ and $82$ on her first two exams. What score $x$ must she earn on the third exam to achieve an average of at least $80$?",
+      "options": [
+        "$x \\ge 84$",
+        "$x > 84$",
+        "$x \\ge 82$",
+        "$x \\ge 78$"
+      ],
+      "correctIndex": 0,
+      "hint": "Set up the inequality $\\frac{74 + 82 + x}{3} \\ge 80$.",
+      "explanationEn": "The average of the three scores must be at least $80$:\n$\\frac{74 + 82 + x}{3} \\ge 80 \\implies 156 + x \\ge 240 \\implies x \\ge 84$.",
+      "explanationAr": "يجب أن يكون متوسط الدرجات الثلاث على الأقل $80$:\n$\\frac{74 + 82 + x}{3} \\ge 80 \\implies 156 + x \\ge 240 \\implies x \\ge 84$."
+    },
+    {
+      "id": "ch09-q07",
+      "type": "mcq",
+      "topic": "9.2 Intersections, Unions, and Compound Inequalities",
+      "text": "Find the intersection $\\{a, b, c, d, e, f\\} \\cap \\{a, e, i, o, u\\}$.",
+      "options": [
+        "$\\{a, b, c, d, e, f, i, o, u\\}$",
+        "$\\{a, e\\}$",
+        "$\\{i, o, u\\}$",
+        "$\\emptyset$"
+      ],
+      "correctIndex": 1,
+      "hint": "The intersection $\\cap$ contains only the elements common to BOTH sets.",
+      "explanationEn": "Only the letters $a$ and $e$ appear in both sets, so the intersection is $\\{a, e\\}$.",
+      "explanationAr": "التقاطع $\\cap$ يشمل العناصر المشتركة بين المجموعتين فقط، وهما الحرفان $a$ و $e$، إذن الناتج هو $\\{a, e\\}$."
+    },
+    {
+      "id": "ch09-q08",
+      "type": "mcq",
+      "topic": "9.2 Intersections, Unions, and Compound Inequalities",
+      "text": "Find the intersection of the two intervals: $[1, 6] \\cap (2, 7)$.",
+      "options": [
+        "$[1, 7)$",
+        "$[2, 6]$",
+        "$(2, 6]$",
+        "$(1, 6)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Identify the overlapping region on the number line and check whether endpoints $2$ and $6$ belong to both intervals.",
+      "explanationEn": "Numbers in both $[1, 6]$ and $(2, 7)$ must be strictly greater than $2$ and less than or equal to $6$. Thus $[1, 6] \\cap (2, 7) = (2, 6]$.",
+      "explanationAr": "الأعداد المشتركة بين الفترتين $[1, 6]$ و $(2, 7)$ هي الأعداد الأكبر تماماً من $2$ والأصغر من أو تساوي $6$، أي $(2, 6]$."
+    },
+    {
+      "id": "ch09-q09",
+      "type": "mcq",
+      "topic": "9.2 Intersections, Unions, and Compound Inequalities",
+      "text": "Find the union of the two intervals: $[1, 6] \\cup (2, 7)$.",
+      "options": [
+        "$(2, 6]$",
+        "$(1, 7)$",
+        "$[1, 7]$",
+        "$[1, 7)$"
+      ],
+      "correctIndex": 3,
+      "hint": "The union $\\cup$ combines all numbers in either or both intervals.",
+      "explanationEn": "Because $[1, 6]$ and $(2, 7)$ overlap, their union covers everything from $1$ (included) up to $7$ (excluded), giving $[1, 7)$.",
+      "explanationAr": "بما أن الفترتين متداخلتان، فإن اتحادهما يغطي جميع الأعداد من $1$ (مشمولة) إلى $7$ (غير مشمولة)، أي $[1, 7)$."
+    },
+    {
+      "id": "ch09-q10",
+      "type": "mcq",
+      "topic": "9.2 Intersections, Unions, and Compound Inequalities",
+      "text": "Solve the compound inequality: $2x + 1 \\ge -3 \\text{ and } 3x < 12$.",
+      "options": [
+        "$[-2, 4)$",
+        "$(-2, 4]$",
+        "$(-\\infty, -2] \\cup (4, \\infty)$",
+        "$(-\\infty, 4)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Solve each inequality separately, then take the intersection because of the word 'and'.",
+      "explanationEn": "First inequality: $2x + 1 \\ge -3 \\implies 2x \\ge -4 \\implies x \\ge -2$, which is $[-2, \\infty)$.\nSecond inequality: $3x < 12 \\implies x < 4$, which is $(-\\infty, 4)$.\nTaking the intersection: $[-2, \\infty) \\cap (-\\infty, 4) = [-2, 4)$.",
+      "explanationAr": "المتباينة الأولى: $2x \\ge -4 \\implies x \\ge -2$ أي $[-2, \\infty)$.\nالثانية: $3x < 12 \\implies x < 4$ أي $(-\\infty, 4)$.\nلوجود أداة الربط (and) نأخذ التقاطع: $[-2, 4)$."
+    },
+    {
+      "id": "ch09-q11",
+      "type": "mcq",
+      "topic": "9.2 Intersections, Unions, and Compound Inequalities",
+      "text": "Solve the compound inequality: $5 + x > 10 \\text{ and } x - 4 < -3$.",
+      "options": [
+        "$(1, 5)$",
+        "$\\emptyset$",
+        "$(-\\infty, 1) \\cup (5, \\infty)$",
+        "$(-\\infty, \\infty)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Solve each part first, then check whether the two solution intervals overlap.",
+      "explanationEn": "$5 + x > 10 \\implies x > 5$, and $x - 4 < -3 \\implies x < 1$.\nNo real number can be both greater than $5$ and less than $1$. Thus $(5, \\infty) \\cap (-\\infty, 1) = \\emptyset$.",
+      "explanationAr": "الأولى تعطي $x > 5$ والثانية تعطي $x < 1$. لا يوجد عدد حقيقي أكبر من $5$ وأصغر من $1$ في الوقت نفسه، إذن مجموعة الحل هي المجموعة الخالية $\\emptyset$."
+    },
+    {
+      "id": "ch09-q12",
+      "type": "mcq",
+      "topic": "9.2 Intersections, Unions, and Compound Inequalities",
+      "text": "Solve the compound inequality $-5 < 1 - 2x \\le 9$ and write the answer in interval notation.",
+      "options": [
+        "$(-4, 3]$",
+        "$[-3, 4)$",
+        "$[-4, 3)$",
+        "$(3, 4]$"
+      ],
+      "correctIndex": 2,
+      "hint": "Subtract $1$ from all three parts, then divide by $-2$ and reverse BOTH inequality signs.",
+      "explanationEn": "Subtract $1$ from all parts:\n$-6 < -2x \\le 8$.\nDivide all parts by $-2$ and reverse the inequality symbols:\n$3 > x \\ge -4$, which is $-4 \\le x < 3$.\nIn interval notation, this is $[-4, 3)$.",
+      "explanationAr": "نطرح $1$ من جميع الأطراف: $-6 < -2x \\le 8$.\nنقسم جميع الأطراف على $-2$ مع عكس إشارتي المتباينة:\n$3 > x \\ge -4$ أي $-4 \\le x < 3$، وبصيغة الفترة $[-4, 3)$."
+    },
+    {
+      "id": "ch09-q13",
+      "type": "mcq",
+      "topic": "9.2 Intersections, Unions, and Compound Inequalities",
+      "text": "Solve the compound inequality: $2x + 1 \\ge 3 \\text{ or } 3x < -3$.",
+      "options": [
+        "$[-1, 1)$",
+        "$\\emptyset$",
+        "$(-\\infty, -1] \\cup (1, \\infty)$",
+        "$(-\\infty, -1) \\cup [1, \\infty)$"
+      ],
+      "correctIndex": 3,
+      "hint": "The word 'or' corresponds to the union ($\\cup$) of the two solution sets.",
+      "explanationEn": "First inequality: $2x + 1 \\ge 3 \\implies 2x \\ge 2 \\implies x \\ge 1$, giving $[1, \\infty)$.\nSecond inequality: $3x < -3 \\implies x < -1$, giving $(-\\infty, -1)$.\nThe union is $(-\\infty, -1) \\cup [1, \\infty)$.",
+      "explanationAr": "الأولى تعطي $x \\ge 1$ أي $[1, \\infty)$، والثانية تعطي $x < -1$ أي $(-\\infty, -1)$.\nلوجود أداة الربط (or) نأخذ الاتحاد: $(-\\infty, -1) \\cup [1, \\infty)$."
+    },
+    {
+      "id": "ch09-q14",
+      "type": "mcq",
+      "topic": "9.3 Absolute-Value Equations and Inequalities",
+      "text": "Simplify $|5a^2 b|$, leaving as little as possible inside the absolute-value bars.",
+      "options": [
+        "$5a^2|b|$",
+        "$5a^2 b$",
+        "$5|a^2|b$",
+        "$-5a^2|b|$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use $|xy| = |x| \\cdot |y|$ and note that $5 > 0$ and $a^2 \\ge 0$ for all real numbers $a$.",
+      "explanationEn": "By the product property of absolute value:\n$|5a^2 b| = |5| \\cdot |a^2| \\cdot |b| = 5a^2|b|$, since $5 > 0$ and $a^2 \\ge 0$, while $b$ could be negative.",
+      "explanationAr": "باستخدام خاصية الضرب للقيمة المطلقة:\n$|5a^2 b| = |5| \\cdot |a^2| \\cdot |b| = 5a^2|b|$ لأن $5 > 0$ و $a^2 \\ge 0$ دائماً، بينما قد يكون $b$ سالباً."
+    },
+    {
+      "id": "ch09-q15",
+      "type": "mcq",
+      "topic": "9.3 Absolute-Value Equations and Inequalities",
+      "text": "Find the distance between $-12$ and $-56$ on the number line.",
+      "options": [
+        "$-44$",
+        "$44$",
+        "$68$",
+        "$-68$"
+      ],
+      "correctIndex": 1,
+      "hint": "The distance between $a$ and $b$ is $|a - b|$.",
+      "explanationEn": "Distance $= |-12 - (-56)| = |-12 + 56| = |44| = 44$.",
+      "explanationAr": "المسافة بين عددين هي $|a - b|$:\n$|-12 - (-56)| = |-12 + 56| = |44| = 44$."
+    },
+    {
+      "id": "ch09-q16",
+      "type": "mcq",
+      "topic": "9.3 Absolute-Value Equations and Inequalities",
+      "text": "Solve the absolute-value equation: $2|5x - 1| - 3 = 9$.",
+      "options": [
+        "$\\left\\{\\frac{7}{5}\\right\\}$",
+        "$\\left\\{-\\frac{7}{5}, 1\\right\\}$",
+        "$\\left\\{-1, \\frac{7}{5}\\right\\}$",
+        "$\\{-1, 7\\}$"
+      ],
+      "correctIndex": 2,
+      "hint": "First isolate $|5x - 1|$ before splitting into two equations.",
+      "explanationEn": "Isolate the absolute value:\n$2|5x - 1| = 12 \\implies |5x - 1| = 6$.\nSplit into two cases:\n$5x - 1 = 6 \\implies 5x = 7 \\implies x = \\frac{7}{5}$, or\n$5x - 1 = -6 \\implies 5x = -5 \\implies x = -1$.\nThe solution set is $\\left\\{-1, \\frac{7}{5}\\right\\}$.",
+      "explanationAr": "نعزل القيمة المطلقة أولاً:\n$2|5x - 1| = 12 \\implies |5x - 1| = 6$.\nإما $5x - 1 = 6 \\implies x = \\frac{7}{5}$، أو $5x - 1 = -6 \\implies x = -1$.\nإذن مجموعة الحل هي $\\left\\{-1, \\frac{7}{5}\\right\\}$."
+    },
+    {
+      "id": "ch09-q17",
+      "type": "mcq",
+      "topic": "9.3 Absolute-Value Equations and Inequalities",
+      "text": "Solve the equation $|3 - 4x| + 5 = 2$.",
+      "options": [
+        "$\\left\\{0, \\frac{3}{2}\\right\\}$",
+        "$\\left\\{\\frac{3}{4}\\right\\}$",
+        "$\\{0\\}$",
+        "$\\emptyset$ (No solution)"
+      ],
+      "correctIndex": 3,
+      "hint": "Subtract $5$ from both sides and check the sign of the right-hand side.",
+      "explanationEn": "Subtract $5$ from both sides: $|3 - 4x| = -3$.\nSince an absolute value is always nonnegative ($\\ge 0$), it can never equal $-3$. Therefore, there is no solution ($\\emptyset$).",
+      "explanationAr": "بطرح $5$ من الطرفين نحصل على $|3 - 4x| = -3$. وبما أن القيمة المطلقة لا يمكن أن تكون سالبة أبداً، فلا يوجد حل ($\\emptyset$)."
+    },
+    {
+      "id": "ch09-q18",
+      "type": "mcq",
+      "topic": "9.3 Absolute-Value Equations and Inequalities",
+      "text": "Solve the equation with two absolute values: $|3x - 5| = |8 + 4x|$.",
+      "options": [
+        "$\\left\\{-13, -\\frac{3}{7}\\right\\}$",
+        "$\\left\\{13, \\frac{3}{7}\\right\\}$",
+        "$\\left\\{-13, \\frac{3}{7}\\right\\}$",
+        "$\\left\\{-3, -\\frac{13}{7}\\right\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use the two cases for $|A| = |B|$: $A = B$ or $A = -B$.",
+      "explanationEn": "Case 1: $3x - 5 = 8 + 4x \\implies -13 = x$.\nCase 2: $3x - 5 = -(8 + 4x) \\implies 3x - 5 = -8 - 4x \\implies 7x = -3 \\implies x = -\\frac{3}{7}$.\nThe solution set is $\\left\\{-13, -\\frac{3}{7}\\right\\}$.",
+      "explanationAr": "الحالة الأولى: $3x - 5 = 8 + 4x \\implies x = -13$.\nالحالة الثانية: $3x - 5 = -(8 + 4x) \\implies 3x - 5 = -8 - 4x \\implies 7x = -3 \\implies x = -\\frac{3}{7}$.\nإذن مجموعة الحل هي $\\left\\{-13, -\\frac{3}{7}\\right\\}$."
+    },
+    {
+      "id": "ch09-q19",
+      "type": "mcq",
+      "topic": "9.3 Absolute-Value Equations and Inequalities",
+      "text": "Solve the absolute-value inequality $|3x + 7| < 8$ and express the answer in interval notation.",
+      "options": [
+        "$\\left(-\\infty, -5\\right) \\cup \\left(\\frac{1}{3}, \\infty\\right)$",
+        "$\\left(-5, \\frac{1}{3}\\right)$",
+        "$\\left[-5, \\frac{1}{3}\\right]$",
+        "$\\left(-\\frac{1}{3}, 5\\right)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Rewrite $|X| < p$ as the compound inequality $-p < X < p$.",
+      "explanationEn": "Rewrite $|3x + 7| < 8$ as:\n$-8 < 3x + 7 < 8$.\nSubtract $7$ from all parts: $-15 < 3x < 1$.\nDivide by $3$: $-5 < x < \\frac{1}{3}$.\nIn interval notation, this is $\\left(-5, \\frac{1}{3}\\right)$.",
+      "explanationAr": "نحول المتباينة إلى متباينة مركبة:\n$-8 < 3x + 7 < 8$.\nنطرح $7$ من الأطراف: $-15 < 3x < 1$، ثم نقسم على $3$: $-5 < x < \\frac{1}{3}$.\nإذن الحل هو $\\left(-5, \\frac{1}{3}\\right)$."
+    },
+    {
+      "id": "ch09-q20",
+      "type": "mcq",
+      "topic": "9.3 Absolute-Value Equations and Inequalities",
+      "text": "Solve the absolute-value inequality $|2x - 3| \\ge 5$ and write the solution in interval notation.",
+      "options": [
+        "$[-1, 4]$",
+        "$(-\\infty, -1) \\cup (4, \\infty)$",
+        "$(-\\infty, -1] \\cup [4, \\infty)$",
+        "$(-\\infty, -4] \\cup [1, \\infty)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Rewrite $|X| \\ge p$ as $X \\le -p \\text{ or } X \\ge p$.",
+      "explanationEn": "Split into two inequalities:\n$2x - 3 \\le -5 \\implies 2x \\le -2 \\implies x \\le -1$, or\n$2x - 3 \\ge 5 \\implies 2x \\ge 8 \\implies x \\ge 4$.\nIn interval notation, the solution set is $(-\\infty, -1] \\cup [4, \\infty)$.",
+      "explanationAr": "نقسم المتباينة إلى حالتين:\n$2x - 3 \\le -5 \\implies x \\le -1$، أو $2x - 3 \\ge 5 \\implies x \\ge 4$.\nبصيغة الفترات يكون الحل $(-\\infty, -1] \\cup [4, \\infty)$."
+    },
+    {
+      "id": "ch09-q21",
+      "type": "mcq",
+      "topic": "9.3 Absolute-Value Equations and Inequalities",
+      "text": "Solve the absolute-value inequality $|2x - 4| \\ge -3$.",
+      "options": [
+        "$\\emptyset$ (No solution)",
+        "$\\{2\\}$",
+        "$\\left[\\frac{1}{2}, \\frac{7}{2}\\right]$",
+        "$(-\\infty, \\infty)$ (All real numbers)"
+      ],
+      "correctIndex": 3,
+      "hint": "Remember that an absolute value is always greater than or equal to $0$.",
+      "explanationEn": "Because $|2x - 4| \\ge 0$ for every real number $x$, and $0 > -3$, the inequality $|2x - 4| \\ge -3$ is true for all real numbers. The solution set is $(-\\infty, \\infty)$.",
+      "explanationAr": "بما أن القيمة المطلقة دائماً أكبر من أو تساوي صفراً ($|2x - 4| \\ge 0 > -3$)، فإن المتباينة صحيحة لجميع الأعداد الحقيقية $(-\\infty, \\infty)$."
+    },
+    {
+      "id": "ch09-q22",
+      "type": "mcq",
+      "topic": "9.4 Systems of Inequalities in Two Variables",
+      "text": "Which ordered pair is a solution of the linear inequality $3x - 2y > 12$?",
+      "options": [
+        "$(6, 2)$",
+        "$(5, 2)$",
+        "$(4, 0)$",
+        "$(2, -3)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute $(x, y)$ into $3x - 2y$ and check which result is strictly greater than $12$.",
+      "explanationEn": "Test $(6, 2)$: $3(6) - 2(2) = 18 - 4 = 14 > 12$ (True).\nThe other points give $11$, $12$, and $12$, none of which is strictly greater than $12$.",
+      "explanationAr": "باختبار النقطة $(6, 2)$: $3(6) - 2(2) = 18 - 4 = 14 > 12$ (صحيحة). أما باقي النقاط فتعطي $11$ أو $12$ وليست أكبر تماماً من $12$."
+    },
+    {
+      "id": "ch09-q23",
+      "type": "mcq",
+      "topic": "9.4 Systems of Inequalities in Two Variables",
+      "text": "When graphing the linear inequality $y < \\frac{1}{2}x - 1$, how should the boundary line be drawn and which region should be shaded?",
+      "options": [
+        "Solid line; shade above the line",
+        "Dashed line; shade below the line",
+        "Dashed line; shade above the line",
+        "Solid line; shade below the line"
+      ],
+      "correctIndex": 1,
+      "hint": "Strict inequalities ($<$ or $>$) use a dashed line. Test $(0, 0)$ to decide which side to shade.",
+      "explanationEn": "Because the symbol is $<$ (strict inequality), the boundary line $y = \\frac{1}{2}x - 1$ is drawn dashed. Testing $(0, 0)$ gives $0 < -1$ (False), so we shade the half-plane not containing $(0, 0)$, which is below the line.",
+      "explanationAr": "بما أن الإشارة هي $<$ (بدون مساواة)، يُرسم الخط الحدودي متقطعاً. وباختبار نقطة الأصل $(0, 0)$ نحصل على $0 < -1$ (خاطئة)، فنُظلل المنطقة التي لا تحتوي $(0, 0)$ أي أسفل المستقيم."
+    },
+    {
+      "id": "ch09-q24",
+      "type": "mcq",
+      "topic": "9.4 Systems of Inequalities in Two Variables",
+      "text": "When graphing $2x + 3y \\ge 6$, how should the boundary line be drawn and which half-plane should be shaded?",
+      "options": [
+        "Dashed line; shade above the line",
+        "Solid line; shade below the line",
+        "Solid line; shade above the line",
+        "Dashed line; shade below the line"
+      ],
+      "correctIndex": 2,
+      "hint": "The symbol $\\ge$ includes the boundary line. Test the point $(0, 0)$.",
+      "explanationEn": "Because the symbol is $\\ge$, the boundary line $2x + 3y = 6$ is solid. Testing $(0, 0)$ gives $2(0) + 3(0) \\ge 6 \\implies 0 \\ge 6$ (False), so we shade the opposite half-plane (above the line).",
+      "explanationAr": "لوجود علامة المساواة في $\\ge$ يُرسم المستقيم متصلاً. وباختبار $(0, 0)$ نحصل على $0 \\ge 6$ (خاطئة)، لذا نظلل النصف العلوي من المستوى (فوق المستقيم)."
+    },
+    {
+      "id": "ch09-q25",
+      "type": "mcq",
+      "topic": "9.4 Systems of Inequalities in Two Variables",
+      "text": "Which statement correctly describes the graph of the inequality $x < 2$ in the coordinate plane?",
+      "options": [
+        "A solid vertical line at $x = 2$, shaded to the left",
+        "A dashed horizontal line at $y = 2$, shaded below",
+        "A dashed vertical line at $x = 2$, shaded to the right",
+        "A dashed vertical line at $x = 2$, shaded to the left"
+      ],
+      "correctIndex": 3,
+      "hint": "$x = 2$ is a vertical line, and $(0, 0)$ satisfies $0 < 2$.",
+      "explanationEn": "The boundary $x = 2$ is a vertical line drawn dashed because of $<$. Testing $(0, 0)$ gives $0 < 2$ (True), so we shade to the left of $x = 2$.",
+      "explanationAr": "المستقيم $x = 2$ خط رأسي يُرسم متقطعاً بسبب الإشارة $<$. وبما أن $(0, 0)$ تحقق $0 < 2$، نظلل المنطقة الواقعة إلى يسار المستقيم."
+    },
+    {
+      "id": "ch09-q26",
+      "type": "mcq",
+      "topic": "9.4 Systems of Inequalities in Two Variables",
+      "text": "Which ordered pair is in the solution set of the system $\\begin{cases} x + 2 \\ge 0 \\\\ x - 3y < 6 \\end{cases}$?",
+      "options": [
+        "$(-1, 0)$",
+        "$(-3, 0)$",
+        "$(6, 0)$",
+        "$(3, -2)$"
+      ],
+      "correctIndex": 0,
+      "hint": "A solution to a system of inequalities must satisfy BOTH inequalities simultaneously.",
+      "explanationEn": "Test $(-1, 0)$:\nFirst inequality: $-1 + 2 = 1 \\ge 0$ (True).\nSecond inequality: $-1 - 3(0) = -1 < 6$ (True).\nSince both inequalities hold, $(-1, 0)$ is a solution.",
+      "explanationAr": "نختبر النقطة $(-1, 0)$ في المتباينتين:\nالأولى: $-1 + 2 = 1 \\ge 0$ (صحيحة).\nالثانية: $-1 - 3(0) = -1 < 6$ (صحيحة).\nإذن $(-1, 0)$ تقع في منطقة الحل."
+    },
+    {
+      "id": "ch09-q27",
+      "type": "mcq",
+      "topic": "9.4 Systems of Inequalities in Two Variables",
+      "text": "Consider the system of inequalities $\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 6 \\\\ y \\le 4 \\end{cases}$. What are the coordinates of the vertex formed by the intersection of the boundary lines $x + y = 6$ and $y = 4$?",
+      "options": [
+        "$(4, 2)$",
+        "$(2, 4)$",
+        "$(6, 4)$",
+        "$(0, 4)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Solve the system of boundary equations $x + y = 6$ and $y = 4$.",
+      "explanationEn": "Substitute $y = 4$ into $x + y = 6$:\n$x + 4 = 6 \\implies x = 2$.\nThe intersection point is $(2, 4)$, which also satisfies $x \\ge 0$ and $y \\ge 0$, so $(2, 4)$ is a vertex of the solution region.",
+      "explanationAr": "نعوض $y = 4$ في المعادلة $x + y = 6$ فنحصل على $x = 2$. إذن نقطة التقاطع هي $(2, 4)$ وهي تحقق جميع المتباينات وتمثل أحد رؤوس منطقة الحل."
+    }
+  ]
+}

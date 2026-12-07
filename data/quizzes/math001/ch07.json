@@ -1,0 +1,446 @@
+{
+  "id": "math001-ch07",
+  "subjectId": "math001",
+  "chapterNumber": 7,
+  "titleEn": "Chapter 7: Graphs, Functions, and Applications",
+  "titleAr": "الفصل السابع: الدوال والتمثيل البياني وتطبيقاتها",
+  "description": "Comprehensive exam-style practice covering functions and graphs, domain and range, linear functions and slopes, intercepts, parallel and perpendicular lines, and finding equations of lines.",
+  "language": "en",
+  "timeLimitMinutes": 35,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "ch07-q01",
+      "type": "mcq",
+      "topic": "7.1 Functions and Graphs",
+      "text": "Which of the following sets of ordered pairs represents a function?",
+      "options": [
+        "$\\{(1, 3), (2, 3), (4, 9)\\}$",
+        "$\\{(9, -3), (9, 3), (4, 2)\\}$",
+        "$\\{(4, 6), (2, 7), (4, 0)\\}$",
+        "$\\{(-1, 5), (0, 2), (-1, -5)\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "In a function, each first coordinate (input $x$) can correspond to only one second coordinate (output $y$).",
+      "explanationEn": "A set of ordered pairs is a function if no two distinct pairs have the same first coordinate. In $\\{(1, 3), (2, 3), (4, 9)\\}$, all $x$-values ($1, 2, 4$) are distinct, so it is a function. Repeating a $y$-value ($3$) is allowed.",
+      "explanationAr": "تكون مجموعة الأزواج المرتبة دالة إذا لم يتكرر أي إحداثي أول ($x$) مع قيم مختلفة للإحداثي الثاني ($y$). في المجموعة $\\{(1, 3), (2, 3), (4, 9)\\}$ جميع قيم $x$ مختلفة ($1, 2, 4$)، لذا فهي دالة (وتكرار قيمة $y$ مسموح)."
+    },
+    {
+      "id": "ch07-q02",
+      "type": "mcq",
+      "topic": "7.1 Functions and Graphs",
+      "text": "Given $f(x) = 2x^2 - 5x + 1$, find $f(-3)$.",
+      "options": [
+        "$4$",
+        "$34$",
+        "$-2$",
+        "$22$"
+      ],
+      "correctIndex": 1,
+      "hint": "Substitute $x = -3$ carefully using parentheses: $f(-3) = 2(-3)^2 - 5(-3) + 1$.",
+      "explanationEn": "Substitute $x = -3$ into the function:\n$f(-3) = 2(-3)^2 - 5(-3) + 1 = 2(9) + 15 + 1 = 18 + 15 + 1 = 34$.",
+      "explanationAr": "نعوض عن $x = -3$ في الدالة:\n$f(-3) = 2(-3)^2 - 5(-3) + 1 = 2(9) + 15 + 1 = 18 + 15 + 1 = 34$."
+    },
+    {
+      "id": "ch07-q03",
+      "type": "mcq",
+      "topic": "7.1 Functions and Graphs",
+      "text": "Given $h(x) = 5x - 3$, find $h(m + 2)$.",
+      "options": [
+        "$5m - 1$",
+        "$5m + 2$",
+        "$5m + 7$",
+        "$5m + 10$"
+      ],
+      "correctIndex": 2,
+      "hint": "Replace $x$ with $(m + 2)$ and apply the distributive property.",
+      "explanationEn": "Substitute $m + 2$ for $x$:\n$h(m + 2) = 5(m + 2) - 3 = 5m + 10 - 3 = 5m + 7$.",
+      "explanationAr": "نستبدل $x$ بالمقدار $(m + 2)$ ثم نوزع:\n$h(m + 2) = 5(m + 2) - 3 = 5m + 10 - 3 = 5m + 7$."
+    },
+    {
+      "id": "ch07-q04",
+      "type": "mcq",
+      "topic": "7.1 Functions and Graphs",
+      "text": "If $g(t) = 4t + 5$ and $h(x) = 3x - 1$, find $g(h(2))$.",
+      "options": [
+        "$13$",
+        "$20$",
+        "$38$",
+        "$25$"
+      ],
+      "correctIndex": 3,
+      "hint": "Evaluate the inner function $h(2)$ first, then substitute that result into $g(t)$.",
+      "explanationEn": "First compute $h(2) = 3(2) - 1 = 6 - 1 = 5$.\nThen substitute $5$ into $g$:\n$g(h(2)) = g(5) = 4(5) + 5 = 20 + 5 = 25$.",
+      "explanationAr": "نحسب أولاً قيمة الدالة الداخلية: $h(2) = 3(2) - 1 = 5$.\nثم نعوض بالنتيجة في الدالة $g$:\n$g(h(2)) = g(5) = 4(5) + 5 = 20 + 5 = 25$."
+    },
+    {
+      "id": "ch07-q05",
+      "type": "mcq",
+      "topic": "7.1 Functions and Graphs",
+      "text": "According to the vertical-line test, if a vertical line intersects a graph at more than one point, what can we conclude?",
+      "options": [
+        "The graph does not represent a function, but it still represents a relation.",
+        "The graph represents a linear function.",
+        "The graph represents neither a function nor a relation.",
+        "The graph represents a constant function."
+      ],
+      "correctIndex": 0,
+      "hint": "When a vertical line crosses a graph twice, one $x$-value is paired with two different $y$-values.",
+      "explanationEn": "If a vertical line crosses a graph more than once, at least one input $x$ corresponds to more than one output $y$. Therefore, the graph is not a function, though it still represents a relation.",
+      "explanationAr": "إذا قطع خط رأسي التمثيل البياني في أكثر من نقطة، فهذا يعني أن قيمة واحدة لـ $x$ تقابل أكثر من قيمة لـ $y$؛ وبالتالي لا يمثل التمثيل البياني دالة، ولكنه يظل يمثل علاقة."
+    },
+    {
+      "id": "ch07-q06",
+      "type": "mcq",
+      "topic": "7.1 Functions and Graphs",
+      "text": "Let the function $f$ be given by $f = \\{(-1, -3), (2, 5), (4, 2), (0, 4), (3, 2)\\}$. Find all values of $x$ such that $f(x) = 2$.",
+      "options": [
+        "$x = 5$",
+        "$x = 3$ and $x = 4$",
+        "$x = 2$ only",
+        "$x = -1$ and $x = 0$"
+      ],
+      "correctIndex": 1,
+      "hint": "Look for all ordered pairs $(x, y)$ in $f$ whose second coordinate is $2$.",
+      "explanationEn": "We want all inputs $x$ for which the output $y = f(x)$ equals $2$. Looking at the ordered pairs, $(4, 2)$ and $(3, 2)$ have second coordinate $2$, so $x = 3$ and $x = 4$.",
+      "explanationAr": "نبحث عن جميع قيم $x$ التي يكون عندها الإحداثي الثاني $y = 2$. بالنظر إلى الأزواج المرتبة نجد $(4, 2)$ و $(3, 2)$، إذن $x = 3$ و $x = 4$."
+    },
+    {
+      "id": "ch07-q07",
+      "type": "mcq",
+      "topic": "7.2 Finding Domain and Range",
+      "text": "Find the domain and range of the function $f = \\{(-4, 2), (0, 5), (3, -1), (6, 2)\\}$.",
+      "options": [
+        "Domain: $\\{-1, 2, 5\\}$; Range: $\\{-4, 0, 3, 6\\}$",
+        "Domain: $\\{-4, 0, 3, 6\\}$; Range: $\\{-1, 2, 5\\}$",
+        "Domain: $\\{-4, 2, 6\\}$; Range: $\\{0, 3, 5\\}$",
+        "Domain: $(-\\infty, \\infty)$; Range: $[-1, 5]$"
+      ],
+      "correctIndex": 1,
+      "hint": "The domain is the set of all first coordinates, and the range is the set of all second coordinates.",
+      "explanationEn": "The domain consists of all first coordinates ($x$-values): $\\{-4, 0, 3, 6\\}$.\nThe range consists of all distinct second coordinates ($y$-values): $\\{-1, 2, 5\\}$.",
+      "explanationAr": "المجال هو مجموعة جميع الإحداثيات الأولى ($x$): $\\{-4, 0, 3, 6\\}$.\nالمدى هو مجموعة جميع الإحداثيات الثانية ($y$) دون تكرار: $\\{-1, 2, 5\\}$."
+    },
+    {
+      "id": "ch07-q08",
+      "type": "mcq",
+      "topic": "7.2 Finding Domain and Range",
+      "text": "Find the domain of the rational function $f(x) = \\frac{2x - 3}{6x - 12}$.",
+      "options": [
+        "$\\{x \\mid x \\neq 2\\}$",
+        "$\\{x \\mid x \\neq \\frac{3}{2}\\}$",
+        "$\\{x \\mid x \\neq -2\\}$",
+        "$(-\\infty, \\infty)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Set the denominator equal to zero and exclude that $x$-value from the domain.",
+      "explanationEn": "A rational function is undefined when its denominator is $0$:\n$6x - 12 = 0 \\implies 6x = 12 \\implies x = 2$.\nThus, the domain is all real numbers except $2$, written $\\{x \\mid x \\neq 2\\}$.",
+      "explanationAr": "الدالة الكسرية غير معرفة عندما يساوي المقام صفراً:\n$6x - 12 = 0 \\implies 6x = 12 \\implies x = 2$.\nإذن المجال هو جميع الأعداد الحقيقية ما عدا $2$: $\\{x \\mid x \\neq 2\\}$."
+    },
+    {
+      "id": "ch07-q09",
+      "type": "mcq",
+      "topic": "7.2 Finding Domain and Range",
+      "text": "Find the domain of $g(x) = \\frac{x + 5}{(x + 2)(x - 1)}$.",
+      "options": [
+        "$\\{x \\mid x \\neq 2 \\text{ and } x \\neq -1\\}$",
+        "$\\{x \\mid x \\neq -5\\}$",
+        "$\\{x \\mid x \\neq -2 \\text{ and } x \\neq 1\\}$",
+        "$\\{x \\mid x \\neq -2, x \\neq 1, \\text{ and } x \\neq -5\\}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Only the zeros of the denominator are excluded from the domain.",
+      "explanationEn": "Set the denominator equal to zero:\n$(x + 2)(x - 1) = 0 \\implies x + 2 = 0 \\text{ or } x - 1 = 0 \\implies x = -2 \\text{ or } x = 1$.\nTherefore, the domain is $\\{x \\mid x \\neq -2 \\text{ and } x \\neq 1\\}$.",
+      "explanationAr": "نساوي المقام بالصفر:\n$(x + 2)(x - 1) = 0 \\implies x = -2$ أو $x = 1$.\nلذلك فإن المجال هو $\\{x \\mid x \\neq -2 \\text{ and } x \\neq 1\\}$."
+    },
+    {
+      "id": "ch07-q10",
+      "type": "mcq",
+      "topic": "7.2 Finding Domain and Range",
+      "text": "Find the domain of the function $f(x) = \\frac{2x + 1}{x^2 + 25}$.",
+      "options": [
+        "$\\{x \\mid x \\neq 5 \\text{ and } x \\neq -5\\}$",
+        "$\\{x \\mid x \\neq -25\\}$",
+        "$[25, \\infty)$",
+        "$(-\\infty, \\infty)$"
+      ],
+      "correctIndex": 3,
+      "hint": "Can $x^2 + 25$ ever equal $0$ for any real number $x$?",
+      "explanationEn": "Since $x^2 \\ge 0$ for every real number $x$, we have $x^2 + 25 \\ge 25 > 0$. The denominator is never zero, so the domain is all real numbers, $(-\\infty, \\infty)$.",
+      "explanationAr": "بما أن $x^2 \\ge 0$ لكل عدد حقيقي $x$، فإن $x^2 + 25 \\ge 25 > 0$ ولا يمكن أن يساوي المقام صفراً أبداً. إذن المجال هو جميع الأعداد الحقيقية $(-\\infty, \\infty)$."
+    },
+    {
+      "id": "ch07-q11",
+      "type": "mcq",
+      "topic": "7.2 Finding Domain and Range",
+      "text": "What are the domain and range of the constant function $f(x) = 7$?",
+      "options": [
+        "Domain: $(-\\infty, \\infty)$; Range: $\\{7\\}$",
+        "Domain: $\\{7\\}$; Range: $(-\\infty, \\infty)$",
+        "Domain: $(-\\infty, \\infty)$; Range: $(-\\infty, \\infty)$",
+        "Domain: $[0, \\infty)$; Range: $[7, \\infty)$"
+      ],
+      "correctIndex": 0,
+      "hint": "A constant function accepts any real input $x$, but always produces the same output.",
+      "explanationEn": "For $f(x) = 7$, any real number $x$ can be used as an input, so the domain is $(-\\infty, \\infty)$. Because the output is always $7$, the range is the single-element set $\\{7\\}$.",
+      "explanationAr": "في الدالة الثابتة $f(x) = 7$، يمكن تعويض أي عدد حقيقي مكان $x$ فيكون المجال $(-\\infty, \\infty)$، ودائماً يكون الناتج هو $7$ فقط، لذا يكون المدى $\\{7\\}$."
+    },
+    {
+      "id": "ch07-q12",
+      "type": "mcq",
+      "topic": "7.2 Finding Domain and Range",
+      "text": "What is the range of the quadratic function $f(x) = x^2 + 3$?",
+      "options": [
+        "$(-\\infty, \\infty)$",
+        "$[3, \\infty)$",
+        "$(-\\infty, 3]$",
+        "$[0, \\infty)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Since $x^2 \\ge 0$ for all real $x$, find the smallest possible value of $x^2 + 3$.",
+      "explanationEn": "For all real numbers $x$, $x^2 \\ge 0$. Adding $3$ to both sides gives $x^2 + 3 \\ge 3$. The vertex is $(0, 3)$ and the parabola opens upward, so the range is $[3, \\infty)$.",
+      "explanationAr": "بما أن $x^2 \\ge 0$ لجميع الأعداد الحقيقية $x$، فإن $x^2 + 3 \\ge 3$. رأس القطع المكافئ هو $(0, 3)$ ومفتوح للأعلى، إذن المدى هو $[3, \\infty)$."
+    },
+    {
+      "id": "ch07-q13",
+      "type": "mcq",
+      "topic": "7.3 Linear Functions: Graphs and Slopes",
+      "text": "Find the slope of the line passing through the points $(-2, 5)$ and $(4, -7)$.",
+      "options": [
+        "$2$",
+        "$-\\frac{1}{2}$",
+        "$-2$",
+        "$-\\frac{1}{3}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Use the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+      "explanationEn": "Using $m = \\frac{y_2 - y_1}{x_2 - x_1}$:\n$m = \\frac{-7 - 5}{4 - (-2)} = \\frac{-12}{4 + 2} = \\frac{-12}{6} = -2$.",
+      "explanationAr": "باستخدام قانون الميل $m = \\frac{y_2 - y_1}{x_2 - x_1}$:\n$m = \\frac{-7 - 5}{4 - (-2)} = \\frac{-12}{6} = -2$."
+    },
+    {
+      "id": "ch07-q14",
+      "type": "mcq",
+      "topic": "7.3 Linear Functions: Graphs and Slopes",
+      "text": "Determine the slope and $y$-intercept of the line given by $f(x) = \\frac{3}{5}x - 4$.",
+      "options": [
+        "Slope $= -4$; $y$-intercept $= \\left(0, \\frac{3}{5}\\right)$",
+        "Slope $= \\frac{3}{5}$; $y$-intercept $= (0, 4)$",
+        "Slope $= \\frac{5}{3}$; $y$-intercept $= (0, -4)$",
+        "Slope $= \\frac{3}{5}$; $y$-intercept $= (0, -4)$"
+      ],
+      "correctIndex": 3,
+      "hint": "Compare the equation with the slope-intercept form $f(x) = mx + b$.",
+      "explanationEn": "In slope-intercept form $f(x) = mx + b$, the coefficient of $x$ is the slope $m = \\frac{3}{5}$, and the constant term is $b = -4$, giving the $y$-intercept $(0, -4)$.",
+      "explanationAr": "بالمقارنة مع صيغة الميل والمقطع $f(x) = mx + b$، نجد أن الميل $m = \\frac{3}{5}$ والمقطع الصادي هو $(0, -4)$."
+    },
+    {
+      "id": "ch07-q15",
+      "type": "mcq",
+      "topic": "7.3 Linear Functions: Graphs and Slopes",
+      "text": "Find the slope and $y$-intercept of the line $4x - 7y = 14$.",
+      "options": [
+        "Slope $= \\frac{4}{7}$; $y$-intercept $= (0, -2)$",
+        "Slope $= -\\frac{4}{7}$; $y$-intercept $= (0, 2)$",
+        "Slope $= \\frac{7}{4}$; $y$-intercept $= (0, -2)$",
+        "Slope $= 4$; $y$-intercept $= (0, 14)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Solve the equation for $y$ first to put it in $y = mx + b$ form.",
+      "explanationEn": "Solve for $y$:\n$4x - 7y = 14 \\implies -7y = -4x + 14 \\implies y = \\frac{4}{7}x - 2$.\nThus, the slope is $\\frac{4}{7}$ and the $y$-intercept is $(0, -2)$.",
+      "explanationAr": "نحل المعادلة بدلالة $y$:\n$4x - 7y = 14 \\implies -7y = -4x + 14 \\implies y = \\frac{4}{7}x - 2$.\nإذن الميل هو $\\frac{4}{7}$ والمقطع الصادي هو $(0, -2)$."
+    },
+    {
+      "id": "ch07-q16",
+      "type": "mcq",
+      "topic": "7.3 Linear Functions: Graphs and Slopes",
+      "text": "How does the graph of $g(x) = 3x - 5$ compare to the graph of $f(x) = 3x$?",
+      "options": [
+        "It is shifted $5$ units up.",
+        "It is shifted $5$ units down.",
+        "It is shifted $5$ units to the right.",
+        "It has a steeper slope."
+      ],
+      "correctIndex": 1,
+      "hint": "Both lines have the same slope $m = 3$; look at the change in the $y$-intercept.",
+      "explanationEn": "Subtracting $5$ from $f(x) = 3x$ lowers every $y$-coordinate by $5$ units, translating the graph $5$ units down.",
+      "explanationAr": "طرح $5$ من الدالة $f(x) = 3x$ يؤدي إلى إزاحة التمثيل البياني بمقدار $5$ وحدات إلى الأسفل مع بقاء الميل نفسه."
+    },
+    {
+      "id": "ch07-q17",
+      "type": "mcq",
+      "topic": "7.3 Linear Functions: Graphs and Slopes",
+      "text": "A wheelchair ramp rises $3$ feet vertically over a horizontal distance (run) of $12$ feet. What is the slope of the ramp?",
+      "options": [
+        "$4$",
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{4}$",
+        "$9$"
+      ],
+      "correctIndex": 2,
+      "hint": "Recall that $\\text{slope} = \\frac{\\text{rise}}{\\text{run}}$.",
+      "explanationEn": "Using $\\text{slope} = \\frac{\\text{rise}}{\\text{run}} = \\frac{3}{12} = \\frac{1}{4}$.",
+      "explanationAr": "باستخدام قانون الميل: $\\text{الميل} = \\frac{\\text{الارتفاع الرأسي}}{\\text{المسافة الأفقية}} = \\frac{3}{12} = \\frac{1}{4}$."
+    },
+    {
+      "id": "ch07-q18",
+      "type": "mcq",
+      "topic": "7.4 More on Graphing Linear Functions",
+      "text": "Find the $x$-intercept and $y$-intercept of the line $3x - 4y = 12$.",
+      "options": [
+        "$x$-intercept: $(0, 4)$; $y$-intercept: $(-3, 0)$",
+        "$x$-intercept: $(-4, 0)$; $y$-intercept: $(0, 3)$",
+        "$x$-intercept: $(3, 0)$; $y$-intercept: $(0, -4)$",
+        "$x$-intercept: $(4, 0)$; $y$-intercept: $(0, -3)$"
+      ],
+      "correctIndex": 3,
+      "hint": "Let $y = 0$ to find the $x$-intercept, and let $x = 0$ to find the $y$-intercept.",
+      "explanationEn": "For the $x$-intercept, set $y = 0$: $3x = 12 \\implies x = 4$, giving $(4, 0)$.\nFor the $y$-intercept, set $x = 0$: $-4y = 12 \\implies y = -3$, giving $(0, -3)$.",
+      "explanationAr": "لإيجاد المقطع السيني نضع $y = 0$: $3x = 12 \\implies x = 4$ أي $(4, 0)$.\nولإيجاد المقطع الصادي نضع $x = 0$: $-4y = 12 \\implies y = -3$ أي $(0, -3)$."
+    },
+    {
+      "id": "ch07-q19",
+      "type": "mcq",
+      "topic": "7.4 More on Graphing Linear Functions",
+      "text": "Which statement correctly describes the graph of $x = -6$?",
+      "options": [
+        "It is a vertical line with undefined slope and is not a function.",
+        "It is a horizontal line with slope $0$ and is a constant function.",
+        "It is a vertical line with slope $0$ and is a function.",
+        "It is a horizontal line with undefined slope."
+      ],
+      "correctIndex": 0,
+      "hint": "Equations of the form $x = a$ have constant $x$-coordinates.",
+      "explanationEn": "The graph of $x = -6$ consists of all points $(-6, y)$, forming a vertical line through $(-6, 0)$. A vertical line has an undefined slope and fails the vertical-line test, so it is not a function.",
+      "explanationAr": "المعادلة $x = -6$ تمثل خطاً رأسياً يمر بالنقطة $(-6, 0)$، وميله غير معرّف، ولا يمثل دالة لأنه يفشل في اختبار الخط الرأسي."
+    },
+    {
+      "id": "ch07-q20",
+      "type": "mcq",
+      "topic": "7.4 More on Graphing Linear Functions",
+      "text": "What are the slope and $y$-intercept of the line $y = 5$?",
+      "options": [
+        "Undefined slope; no $y$-intercept",
+        "Slope $= 0$; $y$-intercept $= (0, 5)$",
+        "Slope $= 5$; $y$-intercept $= (0, 0)$",
+        "Slope $= 1$; $y$-intercept $= (0, 5)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Rewrite $y = 5$ as $y = 0x + 5$.",
+      "explanationEn": "The equation $y = 5$ can be written as $y = 0x + 5$, which is a horizontal line with slope $m = 0$ and $y$-intercept $(0, 5)$.",
+      "explanationAr": "يمكن كتابة المعادلة $y = 5$ على الصورة $y = 0x + 5$، وهي خط أفقي ميله $0$ ومقطعه الصادي $(0, 5)$."
+    },
+    {
+      "id": "ch07-q21",
+      "type": "mcq",
+      "topic": "7.4 More on Graphing Linear Functions",
+      "text": "Determine whether the graphs of $y = -2x - 3$ and $8x + 4y = -6$ are parallel, perpendicular, or neither.",
+      "options": [
+        "Perpendicular",
+        "Neither parallel nor perpendicular",
+        "Parallel",
+        "The same line (coincident)"
+      ],
+      "correctIndex": 2,
+      "hint": "Solve the second equation for $y$ and compare both slopes and $y$-intercepts.",
+      "explanationEn": "Rewrite $8x + 4y = -6$ in slope-intercept form:\n$4y = -8x - 6 \\implies y = -2x - \\frac{3}{2}$.\nBoth lines have slope $m = -2$ and different $y$-intercepts ($-3 \\neq -\\frac{3}{2}$), so they are parallel.",
+      "explanationAr": "نكتب المعادلة الثانية بصيغة الميل والمقطع:\n$4y = -8x - 6 \\implies y = -2x - \\frac{3}{2}$.\nبما أن للمستقيمين نفس الميل ($-2$) ومقطعين صاديين مختلفين ($-3 \\neq -\\frac{3}{2}$)، فهما متوازيان."
+    },
+    {
+      "id": "ch07-q22",
+      "type": "mcq",
+      "topic": "7.4 More on Graphing Linear Functions",
+      "text": "Determine whether the graphs of $y = 4x + 1$ and $x + 4y = 8$ are parallel, perpendicular, or neither.",
+      "options": [
+        "Parallel",
+        "Neither parallel nor perpendicular",
+        "The same line (coincident)",
+        "Perpendicular"
+      ],
+      "correctIndex": 3,
+      "hint": "Two lines are perpendicular if the product of their slopes is $-1$.",
+      "explanationEn": "The first line has slope $m_1 = 4$. Solving the second equation for $y$ gives:\n$4y = -x + 8 \\implies y = -\\frac{1}{4}x + 2$, so $m_2 = -\\frac{1}{4}$.\nSince $m_1 \\cdot m_2 = 4 \\cdot \\left(-\\frac{1}{4}\\right) = -1$, the lines are perpendicular.",
+      "explanationAr": "ميل المستقيم الأول $m_1 = 4$. وبحل المعادلة الثانية لـ $y$ نحصل على $y = -\\frac{1}{4}x + 2$ أي $m_2 = -\\frac{1}{4}$.\nبما أن $4 \\cdot \\left(-\\frac{1}{4}\\right) = -1$، فإن المستقيمين متعامدان."
+    },
+    {
+      "id": "ch07-q23",
+      "type": "mcq",
+      "topic": "7.5 Finding Equations of Lines; Applications",
+      "text": "Find the slope-intercept equation of the line with slope $3$ that passes through the point $(2, 7)$.",
+      "options": [
+        "$y = 3x + 1$",
+        "$y = 3x + 7$",
+        "$y = 3x - 1$",
+        "$y = 3x + 13$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use the point-slope formula $y - y_1 = m(x - x_1)$.",
+      "explanationEn": "Using point-slope form with $m = 3$ and $(x_1, y_1) = (2, 7)$:\n$y - 7 = 3(x - 2) \\implies y - 7 = 3x - 6 \\implies y = 3x + 1$.",
+      "explanationAr": "باستخدام معادلة النقطة والميل $y - y_1 = m(x - x_1)$:\n$y - 7 = 3(x - 2) \\implies y - 7 = 3x - 6 \\implies y = 3x + 1$."
+    },
+    {
+      "id": "ch07-q24",
+      "type": "mcq",
+      "topic": "7.5 Finding Equations of Lines; Applications",
+      "text": "Find the equation of the line passing through the points $(2, 2)$ and $(-6, -4)$.",
+      "options": [
+        "$y = \\frac{4}{3}x - \\frac{2}{3}$",
+        "$y = \\frac{3}{4}x + \\frac{1}{2}$",
+        "$y = \\frac{3}{4}x - \\frac{1}{2}$",
+        "$y = -\\frac{3}{4}x + \\frac{7}{2}$"
+      ],
+      "correctIndex": 1,
+      "hint": "First calculate the slope $m$ using the two points, then substitute one point into $y - y_1 = m(x - x_1)$.",
+      "explanationEn": "First find the slope:\n$m = \\frac{-4 - 2}{-6 - 2} = \\frac{-6}{-8} = \\frac{3}{4}$.\nUsing $(2, 2)$ in point-slope form:\n$y - 2 = \\frac{3}{4}(x - 2) = \\frac{3}{4}x - \\frac{3}{2} \\implies y = \\frac{3}{4}x - \\frac{3}{2} + 2 = \\frac{3}{4}x + \\frac{1}{2}$.",
+      "explanationAr": "أولاً نجد الميل:\n$m = \\frac{-4 - 2}{-6 - 2} = \\frac{-6}{-8} = \\frac{3}{4}$.\nثم نعوض بالنقطة $(2, 2)$:\n$y - 2 = \\frac{3}{4}(x - 2) \\implies y = \\frac{3}{4}x - \\frac{3}{2} + 2 = \\frac{3}{4}x + \\frac{1}{2}$."
+    },
+    {
+      "id": "ch07-q25",
+      "type": "mcq",
+      "topic": "7.5 Finding Equations of Lines; Applications",
+      "text": "Find the equation of the line containing the point $(1, -5)$ and parallel to the line $y = -3x + 4$.",
+      "options": [
+        "$y = -3x - 8$",
+        "$y = \\frac{1}{3}x - \\frac{16}{3}$",
+        "$y = -3x - 2$",
+        "$y = -3x + 2$"
+      ],
+      "correctIndex": 2,
+      "hint": "A parallel line has the same slope $m = -3$. Use $(1, -5)$ in point-slope form.",
+      "explanationEn": "The given line has slope $m = -3$, so the parallel line also has slope $m = -3$.\nUsing $(1, -5)$:\n$y - (-5) = -3(x - 1) \\implies y + 5 = -3x + 3 \\implies y = -3x - 2$.",
+      "explanationAr": "بما أن المستقيم المطلوب موازٍ للمستقيم المعطى، فإن ميله يساوي $-3$.\nبالتعويض بالنقطة $(1, -5)$:\n$y + 5 = -3(x - 1) \\implies y + 5 = -3x + 3 \\implies y = -3x - 2$."
+    },
+    {
+      "id": "ch07-q26",
+      "type": "mcq",
+      "topic": "7.5 Finding Equations of Lines; Applications",
+      "text": "Find the equation of the line passing through $(7, 1)$ and perpendicular to $7x - 2y = -2$.",
+      "options": [
+        "$y = \\frac{7}{2}x - \\frac{47}{2}$",
+        "$y = \\frac{2}{7}x - 1$",
+        "$y = -\\frac{2}{7}x - 1$",
+        "$y = -\\frac{2}{7}x + 3$"
+      ],
+      "correctIndex": 3,
+      "hint": "Find the slope of $7x - 2y = -2$, then take its negative reciprocal.",
+      "explanationEn": "Rewrite $7x - 2y = -2$ as $-2y = -7x - 2 \\implies y = \\frac{7}{2}x + 1$, so its slope is $\\frac{7}{2}$.\nThe perpendicular slope is $m = -\\frac{2}{7}$.\nUsing $(7, 1)$:\n$y - 1 = -\\frac{2}{7}(x - 7) \\implies y - 1 = -\\frac{2}{7}x + 2 \\implies y = -\\frac{2}{7}x + 3$.",
+      "explanationAr": "نكتب المستقيم المعطى بصيغة الميل والمقطع: $y = \\frac{7}{2}x + 1$، فميله $\\frac{7}{2}$.\nميل المستقيم العمودي هو المقلوب السالب: $m = -\\frac{2}{7}$.\nبالتعويض بالنقطة $(7, 1)$:\n$y - 1 = -\\frac{2}{7}(x - 7) \\implies y - 1 = -\\frac{2}{7}x + 2 \\implies y = -\\frac{2}{7}x + 3$."
+    },
+    {
+      "id": "ch07-q27",
+      "type": "mcq",
+      "topic": "7.5 Finding Equations of Lines; Applications",
+      "text": "A car rental company charges a flat fee of $\\$40$ plus $\\$0.25$ per kilometer driven. Write the linear cost function $C(x)$ for driving $x$ kilometers and find $C(120)$.",
+      "options": [
+        "$C(x) = 0.25x + 40$; $C(120) = \\$70$",
+        "$C(x) = 40x + 0.25$; $C(120) = \\$4800.25$",
+        "$C(x) = 0.25x + 40$; $C(120) = \\$60$",
+        "$C(x) = 0.25x - 40$; $C(120) = \\$10$"
+      ],
+      "correctIndex": 0,
+      "hint": "The rate per kilometer ($0.25$) is the slope $m$, and the flat fee ($40$) is the $y$-intercept $b$.",
+      "explanationEn": "With slope $m = 0.25$ and fixed cost $b = 40$, the linear function is $C(x) = 0.25x + 40$.\nEvaluating at $x = 120$:\n$C(120) = 0.25(120) + 40 = 30 + 40 = \\$70$.",
+      "explanationAr": "معدل التكلفة لكل كيلومتر هو الميل $m = 0.25$، والرسوم الثابتة هي المقطع الصادي $b = 40$، فتكون الدالة $C(x) = 0.25x + 40$.\nعند $x = 120$: $C(120) = 0.25(120) + 40 = 30 + 40 = \\$70$."
+    }
+  ]
+}

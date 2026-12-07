@@ -1,0 +1,25 @@
+{
+  "id": "subject-ch01",
+  "subjectId": "math001",
+  "chapterNumber": 1,
+  "titleEn": "Chapter 1: Sample Title",
+  "titleAr": "الفصل الأول: عنوان تجريبي",
+  "description": "وصف مختصر لما يغطيه هذا الفصل.",
+  "language": "en",
+  "timeLimitMinutes": 30,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "ch01-q01",
+      "type": "mcq",
+      "topic": "1.1 Section Name",
+      "text": "Evaluate $2x + 5$ when $x = 3$.",
+      "options": ["$8$", "$10$", "$11$", "$13$"],
+      "correctIndex": 2,
+      "hint": "Substitute $x = 3$ and multiply before adding.",
+      "explanationEn": "Substitute $x = 3$: $2(3) + 5 = 6 + 5 = 11$.",
+      "explanationAr": "نعوّض $x = 3$ فنجد: $2(3) + 5 = 6 + 5 = 11$."
+    }
+  ]
+}

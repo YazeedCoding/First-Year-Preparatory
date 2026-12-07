@@ -1,0 +1,446 @@
+{
+  "id": "math001-ch05",
+  "subjectId": "math001",
+  "chapterNumber": 5,
+  "titleEn": "Chapter 5: Polynomials: Factoring",
+  "titleAr": "الفصل الخامس: تحليل كثيرات الحدود",
+  "description": "اختبار شامل يغطي العامل المشترك الأكبر، التحليل بالتجميع، المربع الكامل والفرق بين مربعين، تحليل ثلاثيات الحدود، حل المعادلات التربيعية بالتحليل، وتطبيقاتها.",
+  "language": "en",
+  "timeLimitMinutes": 35,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "ch05-q01",
+      "type": "mcq",
+      "topic": "5.1 Introduction to Factoring",
+      "text": "Find the greatest common factor (GCF) of the monomials $30x^3$, $-48x^4$, $54x^5$, and $12x^2$.",
+      "options": [
+        "$6x^2$",
+        "$12x^2$",
+        "$6x^5$",
+        "$3x^2$"
+      ],
+      "correctIndex": 0,
+      "hint": "Find the largest integer that divides $30, 48, 54,$ and $12$, and pair it with the smallest exponent of $x$.",
+      "explanationEn": "The GCF of the coefficients $30, 48, 54,$ and $12$ is $6$. The smallest power of $x$ common to all four terms is $x^2$. Therefore, the GCF is $6x^2$.",
+      "explanationAr": "العامل المشترك الأكبر للمعاملات $30, 48, 54, 12$ هو $6$، وأصغر أس مشترك للمتغير $x$ هو $x^2$. إذن العامل المشترك الأكبر هو $6x^2$."
+    },
+    {
+      "id": "ch05-q02",
+      "type": "mcq",
+      "topic": "5.1 Introduction to Factoring",
+      "text": "Factor completely by factoring out the GCF: $12x^5 - 21x^4 + 24x^3$.",
+      "options": [
+        "$3x^2(4x^3 - 7x^2 + 8x)$",
+        "$3x^3(4x^2 - 7x + 8)$",
+        "$6x^3(2x^2 - 7x + 4)$",
+        "$3x^3(4x^2 + 7x + 8)$"
+      ],
+      "correctIndex": 1,
+      "hint": "The GCF of $12, 21,$ and $24$ is $3$, and the lowest power of $x$ is $x^3$.",
+      "explanationEn": "The GCF is $3x^3$. Dividing each term by $3x^3$ yields $3x^3(4x^2 - 7x + 8)$.",
+      "explanationAr": "العامل المشترك الأكبر هو $3x^3$. بقسمة كل حد على $3x^3$ نحصل على $3x^3(4x^2 - 7x + 8)$."
+    },
+    {
+      "id": "ch05-q03",
+      "type": "mcq",
+      "topic": "5.1 Introduction to Factoring",
+      "text": "Factor out the GCF from $8x^5y^3 + 4x^2y^2 - 20x^3y$.",
+      "options": [
+        "$4x^2y(2x^3y^2 + y + 5x)$",
+        "$4x^2y^2(2x^3y + 1 - 5x)$",
+        "$4x^2y(2x^3y^2 + y - 5x)$",
+        "$2x^2y(4x^3y^2 + 2y - 10x)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Find the GCF of the coefficients ($8, 4, 20$) and take the smallest exponent of each variable $x$ and $y$.",
+      "explanationEn": "The GCF is $4x^2y$. Factoring $4x^2y$ out of each term gives $4x^2y(2x^3y^2 + y - 5x)$.",
+      "explanationAr": "العامل المشترك الأكبر هو $4x^2y$. بإخراج $4x^2y$ عاملاً مشتركاً ينتج $4x^2y(2x^3y^2 + y - 5x)$."
+    },
+    {
+      "id": "ch05-q04",
+      "type": "mcq",
+      "topic": "5.1 Introduction to Factoring",
+      "text": "Factor by grouping: $3x^3 + 9x^2 + x + 3$.",
+      "options": [
+        "$3x^2(x + 3)$",
+        "$(3x^2 + 3)(x + 1)$",
+        "$(3x^2 - 1)(x + 3)$",
+        "$(3x^2 + 1)(x + 3)$"
+      ],
+      "correctIndex": 3,
+      "hint": "Group the first two terms and the last two terms, and remember to write $+1(x + 3)$ for the second group.",
+      "explanationEn": "Group the terms: $(3x^3 + 9x^2) + (x + 3) = 3x^2(x + 3) + 1(x + 3) = (3x^2 + 1)(x + 3)$.",
+      "explanationAr": "نجمع أول حدين وآخر حدين: $(3x^3 + 9x^2) + (x + 3) = 3x^2(x + 3) + 1(x + 3) = (3x^2 + 1)(x + 3)$."
+    },
+    {
+      "id": "ch05-q05",
+      "type": "mcq",
+      "topic": "5.1 Introduction to Factoring",
+      "text": "Factor by grouping: $3x^4 + 2x - 27x^3 - 18$.",
+      "options": [
+        "$(x - 9)(3x^3 + 2)$",
+        "$(x + 9)(3x^3 - 2)$",
+        "$(x - 9)(3x^3 - 2)$",
+        "$(3x - 9)(x^3 + 2)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Factor $x$ from the first two terms and $-9$ from the last two terms.",
+      "explanationEn": "Group the terms: $(3x^4 + 2x) + (-27x^3 - 18) = x(3x^3 + 2) - 9(3x^3 + 2) = (x - 9)(3x^3 + 2)$.",
+      "explanationAr": "بالتجميع: $(3x^4 + 2x) + (-27x^3 - 18) = x(3x^3 + 2) - 9(3x^3 + 2) = (x - 9)(3x^3 + 2)$."
+    },
+    {
+      "id": "ch05-q06",
+      "type": "mcq",
+      "topic": "5.2 Factoring Trinomial Squares and Differences of Squares",
+      "text": "Which of the following is a perfect-square trinomial?",
+      "options": [
+        "$t^2 - 9t - 36$",
+        "$x^2 + 6x + 36$",
+        "$25x^2 - 20x + 4$",
+        "$4x^2 - 10x + 25$"
+      ],
+      "correctIndex": 2,
+      "hint": "The first and last terms must be positive perfect squares, and the middle term must equal $\\pm 2AB$.",
+      "explanationEn": "In $25x^2 - 20x + 4$, the first term is $(5x)^2$, the last term is $2^2$, both are positive, and the middle term is $-2(5x)(2) = -20x$. Thus it equals $(5x - 2)^2$.",
+      "explanationAr": "في ثلاثية الحدود $25x^2 - 20x + 4$، الحد الأول هو $(5x)^2$ والحد الأخير هو $2^2$ وكلاهما موجب، والحد الأوسط يساوي $-2(5x)(2) = -20x$، لذا فهي مربع كامل يساوي $(5x - 2)^2$."
+    },
+    {
+      "id": "ch05-q07",
+      "type": "mcq",
+      "topic": "5.2 Factoring Trinomial Squares and Differences of Squares",
+      "text": "Factor completely: $16a^2 - 24ab + 9b^2$.",
+      "options": [
+        "$(4a + 3b)^2$",
+        "$(4a - 3b)^2$",
+        "$(4a - 3b)(4a + 3b)$",
+        "$(8a - 3b)^2$"
+      ],
+      "correctIndex": 1,
+      "hint": "Notice that $16a^2 = (4a)^2$, $9b^2 = (3b)^2$, and $2(4a)(3b) = 24ab$.",
+      "explanationEn": "Recognize the pattern $A^2 - 2AB + B^2 = (A - B)^2$ with $A = 4a$ and $B = 3b$: $16a^2 - 24ab + 9b^2 = (4a - 3b)^2$.",
+      "explanationAr": "نستخدم صيغة المربع الكامل $A^2 - 2AB + B^2 = (A - B)^2$ حيث $A = 4a$ و $B = 3b$، فينتج $(4a - 3b)^2$."
+    },
+    {
+      "id": "ch05-q08",
+      "type": "mcq",
+      "topic": "5.2 Factoring Trinomial Squares and Differences of Squares",
+      "text": "Factor completely: $9x^2 - 25y^2$.",
+      "options": [
+        "$(3x - 5y)(3x + 5y)$",
+        "$(3x - 5y)^2$",
+        "$(9x - 25y)(x + y)$",
+        "$(3x - 5y)(5x + 3y)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use the difference of squares formula $A^2 - B^2 = (A - B)(A + B)$.",
+      "explanationEn": "Write as a difference of squares: $(3x)^2 - (5y)^2 = (3x - 5y)(3x + 5y)$.",
+      "explanationAr": "نستخدم قاعدة الفرق بين مربعين $A^2 - B^2 = (A - B)(A + B)$: $(3x)^2 - (5y)^2 = (3x - 5y)(3x + 5y)$."
+    },
+    {
+      "id": "ch05-q09",
+      "type": "mcq",
+      "topic": "5.2 Factoring Trinomial Squares and Differences of Squares",
+      "text": "Factor completely: $5x^4 - 80$.",
+      "options": [
+        "$5(x^2 - 4)(x^2 + 4)$",
+        "$5(x - 2)^2(x + 2)^2$",
+        "$5(x - 2)(x + 2)(x^2 + 4)$",
+        "$(5x^2 - 20)(x^2 + 4)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Factor out the GCF first, then apply the difference of squares formula twice.",
+      "explanationEn": "First factor out the GCF $5$: $5(x^4 - 16) = 5(x^2 - 4)(x^2 + 4)$. Factor $x^2 - 4$ further to get $5(x - 2)(x + 2)(x^2 + 4)$.",
+      "explanationAr": "نخرج العامل المشترك الأكبر $5$ أولاً: $5(x^4 - 16) = 5(x^2 - 4)(x^2 + 4)$، ثم نحلل $x^2 - 4$ كفرق بين مربعين لنحصل على $5(x - 2)(x + 2)(x^2 + 4)$."
+    },
+    {
+      "id": "ch05-q10",
+      "type": "mcq",
+      "topic": "5.2 Factoring Trinomial Squares and Differences of Squares",
+      "text": "Which of the following binomials is prime (cannot be factored over the integers)?",
+      "options": [
+        "$16x^2 - 25$",
+        "$12y^2 - 27$",
+        "$4x^2 + 12x$",
+        "$16x^2 + 25$"
+      ],
+      "correctIndex": 3,
+      "hint": "A sum of two squares $A^2 + B^2$ with no common factor greater than $1$ cannot be factored over the integers.",
+      "explanationEn": "$16x^2 + 25 = (4x)^2 + 5^2$ is a sum of squares with GCF $1$, so it is prime over the integers. All other options can be factored.",
+      "explanationAr": "التعبير $16x^2 + 25$ هو مجموع مربعين ولا يوجد بين حديه عامل مشترك أكبر من 1، لذا فهو أولي لا يقبل التحليل في الأعداد الصحيحة."
+    },
+    {
+      "id": "ch05-q11",
+      "type": "mcq",
+      "topic": "5.3 Factoring Trinomials of the Type x^2 + bx + c",
+      "text": "Factor completely: $y^2 - 8y + 15$.",
+      "options": [
+        "$(y - 3)(y - 5)$",
+        "$(y + 3)(y + 5)$",
+        "$(y - 1)(y - 15)$",
+        "$(y - 3)(y + 5)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Find two negative integers whose product is $15$ and whose sum is $-8$.",
+      "explanationEn": "Since $c = 15 > 0$ and $b = -8 < 0$, both factors are negative. The numbers $-3$ and $-5$ satisfy $(-3)(-5) = 15$ and $-3 + (-5) = -8$, giving $(y - 3)(y - 5)$.",
+      "explanationAr": "نبحث عن عددين سالبين حاصل ضربهما $15$ ومجموعهما $-8$، وهما $-3$ و $-5$. إذن التحليل هو $(y - 3)(y - 5)$."
+    },
+    {
+      "id": "ch05-q12",
+      "type": "mcq",
+      "topic": "5.3 Factoring Trinomials of the Type x^2 + bx + c",
+      "text": "Factor completely: $x^2 - 5x - 24$.",
+      "options": [
+        "$(x - 3)(x + 8)$",
+        "$(x + 3)(x - 8)$",
+        "$(x - 4)(x + 6)$",
+        "$(x - 3)(x - 8)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Look for two numbers with opposite signs whose product is $-24$ and whose sum is $-5$.",
+      "explanationEn": "We need two integers whose product is $-24$ and sum is $-5$. Those integers are $3$ and $-8$, so $x^2 - 5x - 24 = (x + 3)(x - 8)$.",
+      "explanationAr": "نبحث عن عددين إشارتاهما مختلفتان حاصل ضربهما $-24$ ومجموعهما $-5$، وهما $+3$ و $-8$. إذن التحليل هو $(x + 3)(x - 8)$."
+    },
+    {
+      "id": "ch05-q13",
+      "type": "mcq",
+      "topic": "5.3 Factoring Trinomials of the Type x^2 + bx + c",
+      "text": "Factor completely: $3x^3 - 3x^2 - 90x$.",
+      "options": [
+        "$3x(x + 6)(x - 5)$",
+        "$3(x^2 - 6x)(x + 5)$",
+        "$3x(x - 6)(x + 5)$",
+        "$3x(x - 10)(x + 3)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Always factor out the GCF ($3x$) first before factoring the remaining trinomial.",
+      "explanationEn": "Factor out the GCF $3x$: $3x(x^2 - x - 30)$. Then find two numbers multiplying to $-30$ and adding to $-1$: $-6$ and $5$. Thus $3x(x - 6)(x + 5)$.",
+      "explanationAr": "نخرج العامل المشترك الأكبر $3x$ أولاً: $3x(x^2 - x - 30)$، ثم نحلل ثلاثية الحدود بإيجاد عددين ضربهما $-30$ ومجموعهما $-1$ وهما $-6$ و $+5$، فينتج $3x(x - 6)(x + 5)$."
+    },
+    {
+      "id": "ch05-q14",
+      "type": "mcq",
+      "topic": "5.3 Factoring Trinomials of the Type x^2 + bx + c",
+      "text": "Which of the following trinomials is prime (cannot be factored over the integers)?",
+      "options": [
+        "$x^2 + 7x + 12$",
+        "$x^2 - x + 7$",
+        "$x^2 + 4x - 32$",
+        "$x^2 - 10x + 24$"
+      ],
+      "correctIndex": 1,
+      "hint": "Check if there are two integers whose product is the constant term $c$ and whose sum is the middle coefficient $b$.",
+      "explanationEn": "For $x^2 - x + 7$, the only integer factor pairs of $7$ are $(1, 7)$ and $(-1, -7)$, whose sums are $8$ and $-8$ (neither equals $-1$). Therefore, $x^2 - x + 7$ is prime.",
+      "explanationAr": "في ثلاثية الحدود $x^2 - x + 7$، أزواج عوامل $7$ الصحيحة هي $(1, 7)$ و $(-1, -7)$ ومجموعها $8$ أو $-8$ ولا يساوي $-1$، لذا فهي أولية."
+    },
+    {
+      "id": "ch05-q15",
+      "type": "mcq",
+      "topic": "5.4 Factoring ax^2 + bx + c, a != 1: The ac-Method",
+      "text": "Factor completely using the $ac$-method: $4x^2 - 5x - 6$.",
+      "options": [
+        "$(4x - 3)(x + 2)$",
+        "$(2x - 3)(2x + 2)$",
+        "$(4x - 2)(x + 3)$",
+        "$(4x + 3)(x - 2)$"
+      ],
+      "correctIndex": 3,
+      "hint": "Compute $ac = 4(-6) = -24$, find two factors of $-24$ that add to $-5$, split the middle term, and factor by grouping.",
+      "explanationEn": "Here $ac = 4(-6) = -24$. The factors $-8$ and $3$ add to $-5$. Split the middle term: $4x^2 - 8x + 3x - 6 = 4x(x - 2) + 3(x - 2) = (4x + 3)(x - 2)$.",
+      "explanationAr": "نحسب $ac = 4(-6) = -24$. العددان اللذان ضربهما $-24$ ومجموعهما $-5$ هما $-8$ و $+3$. نقسم الحد الأوسط: $4x^2 - 8x + 3x - 6 = 4x(x - 2) + 3(x - 2) = (4x + 3)(x - 2)$."
+    },
+    {
+      "id": "ch05-q16",
+      "type": "mcq",
+      "topic": "5.4 Factoring ax^2 + bx + c, a != 1: The ac-Method",
+      "text": "Factor completely: $3x^2 - 14x - 5$.",
+      "options": [
+        "$(3x + 1)(x - 5)$",
+        "$(3x - 1)(x + 5)$",
+        "$(3x - 5)(x + 1)$",
+        "$(3x + 5)(x - 1)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply $a \\cdot c = 3(-5) = -15$ and look for two integers whose product is $-15$ and sum is $-14$.",
+      "explanationEn": "With $ac = -15$, choose $-15$ and $1$ since $-15 + 1 = -14$. Grouping: $3x^2 - 15x + x - 5 = 3x(x - 5) + 1(x - 5) = (3x + 1)(x - 5)$.",
+      "explanationAr": "بما أن $ac = -15$، نختار $-15$ و $+1$ لأن مجموعهما $-14$. بالتجميع: $3x^2 - 15x + x - 5 = 3x(x - 5) + 1(x - 5) = (3x + 1)(x - 5)$."
+    },
+    {
+      "id": "ch05-q17",
+      "type": "mcq",
+      "topic": "5.4 Factoring ax^2 + bx + c, a != 1: The ac-Method",
+      "text": "Factor completely: $2x^2 + 7x + 3$.",
+      "options": [
+        "$(2x + 3)(x + 1)$",
+        "$(2x + 1)(x + 3)$",
+        "$(2x - 1)(x - 3)$",
+        "$(x + 1)(2x + 6)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Find two positive integers whose product is $ac = 6$ and whose sum is $7$.",
+      "explanationEn": "Since $ac = 2(3) = 6$, we use $6$ and $1$ because $6 + 1 = 7$. Then $2x^2 + 6x + x + 3 = 2x(x + 3) + 1(x + 3) = (2x + 1)(x + 3)$.",
+      "explanationAr": "حيث $ac = 2(3) = 6$، نستخدم العددين $6$ و $1$ لأن مجموعهما $7$. بالتجميع: $2x^2 + 6x + x + 3 = 2x(x + 3) + 1(x + 3) = (2x + 1)(x + 3)$."
+    },
+    {
+      "id": "ch05-q18",
+      "type": "mcq",
+      "topic": "5.4 Factoring ax^2 + bx + c, a != 1: The ac-Method",
+      "text": "Factor completely: $6m^2k - 3mk - 3k$.",
+      "options": [
+        "$3k(2m - 1)(m + 1)$",
+        "$3(2m + 1)(m - 1)$",
+        "$3k(2m + 1)(m - 1)$",
+        "$k(6m + 3)(m - 1)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Factor out the GCF $3k$ first, then factor the quadratic trinomial $2m^2 - m - 1$.",
+      "explanationEn": "First factor out the GCF $3k$: $3k(2m^2 - m - 1)$. Using the $ac$-method on $2m^2 - m - 1$ ($ac = -2$, factors $-2$ and $1$): $2m^2 - 2m + m - 1 = (2m + 1)(m - 1)$. Thus the complete factorization is $3k(2m + 1)(m - 1)$.",
+      "explanationAr": "نخرج العامل المشترك الأكبر $3k$ أولاً: $3k(2m^2 - m - 1)$، ثم نحلل $2m^2 - m - 1$ إلى $(2m + 1)(m - 1)$، فيكون التحليل الكامل $3k(2m + 1)(m - 1)$."
+    },
+    {
+      "id": "ch05-q19",
+      "type": "mcq",
+      "topic": "5.5 Solving Quadratic Equations by Factoring",
+      "text": "Solve the equation $4(3x + 1)(x - 4) = 0$.",
+      "options": [
+        "$\\left\\{0, -\\frac{1}{3}, 4\\right\\}$",
+        "$\\left\\{\\frac{1}{3}, -4\\right\\}$",
+        "$\\left\\{-3, 4\\right\\}$",
+        "$\\left\\{-\\frac{1}{3}, 4\\right\\}$"
+      ],
+      "correctIndex": 3,
+      "hint": "The constant factor $4$ can never equal $0$; set each variable factor equal to $0$.",
+      "explanationEn": "By the principle of zero products, either $3x + 1 = 0$ or $x - 4 = 0$. Solving gives $x = -\\frac{1}{3}$ or $x = 4$. The solution set is $\\left\\{-\\frac{1}{3}, 4\\right\\}$.",
+      "explanationAr": "باستخدام مبدأ حاصل الضرب الصفري (الثابت $4$ لا يساوي صفراً): إما $3x + 1 = 0 \\implies x = -\\frac{1}{3}$ أو $x - 4 = 0 \\implies x = 4$. مجموعة الحل هي $\\left\\{-\\frac{1}{3}, 4\\right\\}$."
+    },
+    {
+      "id": "ch05-q20",
+      "type": "mcq",
+      "topic": "5.5 Solving Quadratic Equations by Factoring",
+      "text": "Find the solution set of $3y^2 - 12y = 0$.",
+      "options": [
+        "$\\{0, 4\\}$",
+        "$\\{4\\}$",
+        "$\\{0, -4\\}$",
+        "$\\{3, 4\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Factor out the GCF $3y$ instead of dividing by $y$ (which would lose the solution $y = 0$).",
+      "explanationEn": "Factor out $3y$: $3y(y - 4) = 0$. Setting each factor to zero gives $y = 0$ or $y = 4$. The solution set is $\\{0, 4\\}$.",
+      "explanationAr": "نخرج العامل المشترك $3y$: $3y(y - 4) = 0$. ومن ثم إما $y = 0$ أو $y = 4$، فتكون مجموعة الحل $\\{0, 4\\}$."
+    },
+    {
+      "id": "ch05-q21",
+      "type": "mcq",
+      "topic": "5.5 Solving Quadratic Equations by Factoring",
+      "text": "Solve the quadratic equation $x^2 - 12x = -36$.",
+      "options": [
+        "$\\{-6, 6\\}$",
+        "$\\{6\\}$",
+        "$\\{-6\\}$",
+        "$\\{0, 12\\}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Move $-36$ to the left side first so that one side of the equation equals $0$.",
+      "explanationEn": "Rewrite in standard form: $x^2 - 12x + 36 = 0$. Factor as a perfect square: $(x - 6)^2 = 0$, which gives the single repeated solution $x = 6$.",
+      "explanationAr": "ننقل $-36$ إلى الطرف الأيسر لتصبح بالصورة القياسية: $x^2 - 12x + 36 = 0$. بالتحليل: $(x - 6)^2 = 0$، ومنها يوجد حل وحيد هو $x = 6$."
+    },
+    {
+      "id": "ch05-q22",
+      "type": "mcq",
+      "topic": "5.5 Solving Quadratic Equations by Factoring",
+      "text": "Solve the quadratic equation $9x^2 = 49$.",
+      "options": [
+        "$\\left\\{\\frac{7}{3}\\right\\}$",
+        "$\\left\\{-\\frac{49}{9}, \\frac{49}{9}\\right\\}$",
+        "$\\left\\{-\\frac{7}{3}, \\frac{7}{3}\\right\\}$",
+        "$\\left\\{-\\frac{3}{7}, \\frac{3}{7}\\right\\}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Rewrite as $9x^2 - 49 = 0$ and factor as a difference of squares.",
+      "explanationEn": "Subtract $49$ from both sides: $9x^2 - 49 = 0 \\implies (3x - 7)(3x + 7) = 0$. Thus $x = \\frac{7}{3}$ or $x = -\\frac{7}{3}$.",
+      "explanationAr": "نكتب المعادلة على الصورة $9x^2 - 49 = 0$ ثم نحللها كفرق بين مربعين: $(3x - 7)(3x + 7) = 0$، فينتج $x = \\frac{7}{3}$ أو $x = -\\frac{7}{3}$."
+    },
+    {
+      "id": "ch05-q23",
+      "type": "mcq",
+      "topic": "5.5 Solving Quadratic Equations by Factoring",
+      "text": "Solve the quadratic equation $14x^2 + 9x + 2 = 10x + 6$.",
+      "options": [
+        "$\\left\\{-\\frac{4}{7}, \\frac{1}{2}\\right\\}$",
+        "$\\left\\{\\frac{7}{4}, -2\\right\\}$",
+        "$\\left\\{\\frac{4}{7}, \\frac{1}{2}\\right\\}$",
+        "$\\left\\{-\\frac{1}{2}, \\frac{4}{7}\\right\\}$"
+      ],
+      "correctIndex": 3,
+      "hint": "Collect all terms on the left side to get $14x^2 - x - 4 = 0$, then factor using the $ac$-method.",
+      "explanationEn": "Subtract $10x + 6$ from both sides: $14x^2 - x - 4 = 0$. Factor as $(7x - 4)(2x + 1) = 0$. Solving gives $x = \\frac{4}{7}$ or $x = -\\frac{1}{2}$.",
+      "explanationAr": "ننقل جميع الحدود إلى الطرف الأيسر: $14x^2 - x - 4 = 0$. بالتحليل: $(7x - 4)(2x + 1) = 0$، ومنها $x = \\frac{4}{7}$ أو $x = -\\frac{1}{2}$."
+    },
+    {
+      "id": "ch05-q24",
+      "type": "mcq",
+      "topic": "5.6 Applications of Quadratic Equations",
+      "text": "A rectangular garden has an area of $270\\text{ ft}^2$. Its width is $3\\text{ ft}$ less than its length. What are the dimensions of the garden?",
+      "options": [
+        "Length $18\\text{ ft}$, width $15\\text{ ft}$",
+        "Length $20\\text{ ft}$, width $17\\text{ ft}$",
+        "Length $15\\text{ ft}$, width $12\\text{ ft}$",
+        "Length $27\\text{ ft}$, width $10\\text{ ft}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Let $x$ be the length and $x - 3$ be the width, then solve $x(x - 3) = 270$.",
+      "explanationEn": "Set up $x(x - 3) = 270 \\implies x^2 - 3x - 270 = 0 \\implies (x - 18)(x + 15) = 0$. Reject $x = -15$ since length must be positive. Thus length $= 18\\text{ ft}$ and width $= 18 - 3 = 15\\text{ ft}$.",
+      "explanationAr": "نفرض الطول $x$ والعرض $x - 3$. المساحة: $x(x - 3) = 270 \\implies x^2 - 3x - 270 = 0 \\implies (x - 18)(x + 15) = 0$. نرفض القيمة السالبة، فيكون الطول $18\\text{ ft}$ والعرض $15\\text{ ft}$."
+    },
+    {
+      "id": "ch05-q25",
+      "type": "mcq",
+      "topic": "5.6 Applications of Quadratic Equations",
+      "text": "The product of two consecutive positive integers is $72$. What are the two integers?",
+      "options": [
+        "$7$ and $8$",
+        "$8$ and $9$",
+        "$9$ and $10$",
+        "$6$ and $12$"
+      ],
+      "correctIndex": 1,
+      "hint": "Represent the two consecutive integers as $n$ and $n + 1$, and solve $n(n + 1) = 72$.",
+      "explanationEn": "Solve $n(n + 1) = 72 \\implies n^2 + n - 72 = 0 \\implies (n + 9)(n - 8) = 0$. Since the integers are positive, $n = 8$ and $n + 1 = 9$.",
+      "explanationAr": "نفرض العددين المتتاليين $n$ و $n + 1$. إذن $n(n + 1) = 72 \\implies n^2 + n - 72 = 0 \\implies (n + 9)(n - 8) = 0$. وبما أنهما موجبان يكون العددان $8$ و $9$."
+    },
+    {
+      "id": "ch05-q26",
+      "type": "mcq",
+      "topic": "5.6 Applications of Quadratic Equations",
+      "text": "The base of a triangle is $4\\text{ cm}$ longer than its height, and the area of the triangle is $48\\text{ cm}^2$. Find the height of the triangle.",
+      "options": [
+        "$6\\text{ cm}$",
+        "$12\\text{ cm}$",
+        "$8\\text{ cm}$",
+        "$10\\text{ cm}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Use the triangle area formula $A = \\frac{1}{2}bh$ with $b = h + 4$.",
+      "explanationEn": "Substitute into $A = \\frac{1}{2}bh$: $\\frac{1}{2}(h + 4)h = 48 \\implies h^2 + 4h = 96 \\implies h^2 + 4h - 96 = 0 \\implies (h + 12)(h - 8) = 0$. Since height is positive, $h = 8\\text{ cm}$.",
+      "explanationAr": "نعوض في قانون مساحة المثلث $A = \\frac{1}{2}bh$: $\\frac{1}{2}(h + 4)h = 48 \\implies h^2 + 4h - 96 = 0 \\implies (h + 12)(h - 8) = 0$. وبما أن الارتفاع موجب، فإن $h = 8\\text{ cm}$."
+    },
+    {
+      "id": "ch05-q27",
+      "type": "mcq",
+      "topic": "5.6 Applications of Quadratic Equations",
+      "text": "The square of a negative number is $15$ more than twice the number. Find the number.",
+      "options": [
+        "$-5$",
+        "$5$",
+        "$-15$",
+        "$-3$"
+      ],
+      "correctIndex": 3,
+      "hint": "Translate the sentence into $x^2 = 2x + 15$, solve by factoring, and select the negative solution.",
+      "explanationEn": "Translate to $x^2 = 2x + 15 \\implies x^2 - 2x - 15 = 0 \\implies (x - 5)(x + 3) = 0$. The solutions are $x = 5$ and $x = -3$. Since the number must be negative, the answer is $-3$.",
+      "explanationAr": "نترجم الجملة إلى المعادلة $x^2 = 2x + 15 \\implies x^2 - 2x - 15 = 0 \\implies (x - 5)(x + 3) = 0$. الحلان هما $5$ و $-3$، وبما أن العدد سالب فالجواب هو $-3$."
+    }
+  ]
+}

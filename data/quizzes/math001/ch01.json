@@ -1,0 +1,446 @@
+{
+  "id": "math001-ch01",
+  "subjectId": "math001",
+  "chapterNumber": 1,
+  "titleEn": "Chapter 1: Introduction to Real Numbers and Algebraic Expressions",
+  "titleAr": "الفصل الأول: الأعداد الحقيقية والتعابير الجبرية",
+  "description": "اختبار شامل يغطي التعابير الجبرية، مجموعات الأعداد الحقيقية، العمليات على الأعداد الحقيقية، خصائصها، وتبسيط التعابير وترتيب العمليات.",
+  "language": "en",
+  "timeLimitMinutes": 35,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "ch01-q01",
+      "type": "mcq",
+      "topic": "1.1 Introduction to Algebra",
+      "text": "Evaluate the algebraic expression $\\frac{5x - 2y}{x + y}$ for $x = 6$ and $y = 4$.",
+      "options": [
+        "$2.2$",
+        "$3.8$",
+        "$2$",
+        "$3$"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute $x = 6$ and $y = 4$ into both the numerator and the denominator, then divide.",
+      "explanationEn": "Substitute $x = 6$ and $y = 4$: $\\frac{5(6) - 2(4)}{6 + 4} = \\frac{30 - 8}{10} = \\frac{22}{10} = 2.2$.",
+      "explanationAr": "نعوض $x = 6$ و $y = 4$: $\\frac{5(6) - 2(4)}{6 + 4} = \\frac{30 - 8}{10} = \\frac{22}{10} = 2.2$."
+    },
+    {
+      "id": "ch01-q02",
+      "type": "mcq",
+      "topic": "1.1 Introduction to Algebra",
+      "text": "Evaluate the expression $3a - 4b + 7$ when $a = -2$ and $b = -5$.",
+      "options": [
+        "$-19$",
+        "$21$",
+        "$19$",
+        "$-21$"
+      ],
+      "correctIndex": 1,
+      "hint": "Be careful with negative signs: $-4(-5) = +20$.",
+      "explanationEn": "Substitute $a = -2$ and $b = -5$: $3(-2) - 4(-5) + 7 = -6 + 20 + 7 = 21$.",
+      "explanationAr": "نعوض $a = -2$ و $b = -5$: $3(-2) - 4(-5) + 7 = -6 + 20 + 7 = 21$."
+    },
+    {
+      "id": "ch01-q03",
+      "type": "mcq",
+      "topic": "1.1 Introduction to Algebra",
+      "text": "Translate the phrase \"nine less than four times a number $n$\" into an algebraic expression.",
+      "options": [
+        "$9 - 4n$",
+        "$4n - 9$",
+        "$4(n - 9)$",
+        "$9n - 4$"
+      ],
+      "correctIndex": 1,
+      "hint": "The phrase \"less than\" reverses the order: \"A less than B\" translates to $B - A$.",
+      "explanationEn": "\"Four times a number $n$\" is $4n$. \"Nine less than $4n$\" means subtract $9$ from $4n$, giving $4n - 9$.",
+      "explanationAr": "\"أربعة أمثال العدد $n$\" هي $4n$، و\"أقل بـ 9 من $4n$\" تعني طرح 9 من $4n$، أي $4n - 9$."
+    },
+    {
+      "id": "ch01-q04",
+      "type": "mcq",
+      "topic": "1.1 Introduction to Algebra",
+      "text": "Which algebraic expression correctly translates \"seven minus the product of two numbers $x$ and $y$\"?",
+      "options": [
+        "$xy - 7$",
+        "$7 - (x + y)$",
+        "$7 - xy$",
+        "$\\frac{7}{xy}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Unlike \"less than\", the word \"minus\" keeps the exact left-to-right order.",
+      "explanationEn": "\"The product of $x$ and $y$\" is $xy$. \"Seven minus $xy$\" keeps the stated order: $7 - xy$.",
+      "explanationAr": "\"حاصل ضرب $x$ و $y$\" هو $xy$، وكلمة \"ناقص\" (minus) تحافظ على الترتيب من اليسار إلى اليمين، فتكون النتيجة $7 - xy$."
+    },
+    {
+      "id": "ch01-q05",
+      "type": "mcq",
+      "topic": "1.1 Introduction to Algebra",
+      "text": "Translate \"thirty-five percent of some number $m$, increased by six\" into an algebraic expression.",
+      "options": [
+        "$35m + 6$",
+        "$0.35m + 6$",
+        "$0.35(m + 6)$",
+        "$\\frac{m}{0.35} + 6$"
+      ],
+      "correctIndex": 1,
+      "hint": "Convert $35\\%$ to decimal form ($0.35$) and multiply by $m$, then add $6$.",
+      "explanationEn": "$35\\%$ of $m$ is $0.35m$. \"Increased by six\" means adding $6$, giving $0.35m + 6$.",
+      "explanationAr": "$35\\%$ من العدد $m$ تساوي $0.35m$، و\"مضافاً إليه 6\" تعني $+6$، فيصبح التعبير $0.35m + 6$."
+    },
+    {
+      "id": "ch01-q06",
+      "type": "mcq",
+      "topic": "1.2 The Real Numbers",
+      "text": "Which of the following numbers is an irrational number?",
+      "options": [
+        "$\\frac{-7}{9}$",
+        "$0.375$",
+        "$\\sqrt{7}$",
+        "$\\sqrt{25}$"
+      ],
+      "correctIndex": 2,
+      "hint": "An irrational number has a decimal expansion that neither terminates nor repeats.",
+      "explanationEn": "$\\frac{-7}{9}$ and $0.375 = \\frac{3}{8}$ are rational, and $\\sqrt{25} = 5$ is an integer (hence rational). $\\sqrt{7} \\approx 2.64575\\dots$ neither terminates nor repeats, so it is irrational.",
+      "explanationAr": "الأعداد $\\frac{-7}{9}$ و $0.375$ و $\\sqrt{25}=5$ كلها أعداد نسبية، أما $\\sqrt{7}$ فصورته العشرية غير منتهية وغير دورية، لذا فهو عدد غير نسبي."
+    },
+    {
+      "id": "ch01-q07",
+      "type": "mcq",
+      "topic": "1.2 The Real Numbers",
+      "text": "Which statement about the number $0$ is TRUE?",
+      "options": [
+        "$0$ is a natural number and a positive integer.",
+        "$0$ is a whole number, an integer, and neither positive nor negative.",
+        "$0$ is an irrational number.",
+        "$0$ is a negative integer and has no opposite."
+      ],
+      "correctIndex": 1,
+      "hint": "Recall that $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$ and $W = \\{0, 1, 2, 3, \\dots\\}$.",
+      "explanationEn": "$0$ belongs to the set of whole numbers $W = \\{0, 1, 2, \\dots\\}$ and integers $\\mathbb{Z}$. It is neither positive nor negative, and it is its own opposite.",
+      "explanationAr": "العدد $0$ ينتمي إلى الأعداد الكلية والأعداد الصحيحة، وهو ليس موجباً ولا سالباً، ومعكوسه الجمعي هو نفسه."
+    },
+    {
+      "id": "ch01-q08",
+      "type": "mcq",
+      "topic": "1.2 The Real Numbers",
+      "text": "Which of the following inequalities is FALSE?",
+      "options": [
+        "$-8 < -3$",
+        "$-5 \\le -5$",
+        "$-2 > -9$",
+        "$-12 \\ge -4$"
+      ],
+      "correctIndex": 3,
+      "hint": "On the number line, numbers farther to the right are greater.",
+      "explanationEn": "On the number line, $-12$ lies to the left of $-4$, so $-12 < -4$. Therefore, $-12 \\ge -4$ is false.",
+      "explanationAr": "على خط الأعداد، يقع العدد $-12$ إلى يسار العدد $-4$، أي أن $-12 < -4$، وبالتالي فإن المتباينة $-12 \\ge -4$ خاطئة."
+    },
+    {
+      "id": "ch01-q09",
+      "type": "mcq",
+      "topic": "1.2 The Real Numbers",
+      "text": "Which inequality has the exact same meaning as $-7 < x$?",
+      "options": [
+        "$x < -7$",
+        "$x > -7$",
+        "$x \\ge -7$",
+        "$7 > x$"
+      ],
+      "correctIndex": 1,
+      "hint": "Recall the rule: $a < b$ has the same meaning as $b > a$.",
+      "explanationEn": "Reversing both sides of an inequality reverses the inequality sign: $-7 < x$ means the same as $x > -7$.",
+      "explanationAr": "المتباينة $a < b$ تكافئ $b > a$، لذا فإن $-7 < x$ لها نفس معنى $x > -7$."
+    },
+    {
+      "id": "ch01-q10",
+      "type": "mcq",
+      "topic": "1.2 The Real Numbers",
+      "text": "Simplify the expression $-|-11| + |-4|$.",
+      "options": [
+        "$15$",
+        "$-15$",
+        "$-7$",
+        "$7$"
+      ],
+      "correctIndex": 2,
+      "hint": "Evaluate each absolute value first: $|-11| = 11$ and $|-4| = 4$, then apply the negative sign in front of $|-11|$.",
+      "explanationEn": "First compute the absolute values: $|-11| = 11$ and $|-4| = 4$. Thus $-|-11| + |-4| = -11 + 4 = -7$.",
+      "explanationAr": "نحسب القيمة المطلقة أولاً: $|-11| = 11$ و $|-4| = 4$. ثم نطبق الإشارة السالبة الخارجية: $-11 + 4 = -7$."
+    },
+    {
+      "id": "ch01-q11",
+      "type": "mcq",
+      "topic": "1.3 Addition and Subtraction of Real Numbers",
+      "text": "Compute $-14 + 9 + (-6) + 18$.",
+      "options": [
+        "$7$",
+        "$-7$",
+        "$19$",
+        "$3$"
+      ],
+      "correctIndex": 0,
+      "hint": "Group the negative numbers together and the positive numbers together, then add.",
+      "explanationEn": "Combine the negative numbers: $-14 + (-6) = -20$. Combine the positive numbers: $9 + 18 = 27$. Then $-20 + 27 = 7$.",
+      "explanationAr": "نجمع الأعداد السالبة معاً: $-14 + (-6) = -20$، والموجبة معاً: $9 + 18 = 27$. فيكون الناتج $-20 + 27 = 7$."
+    },
+    {
+      "id": "ch01-q12",
+      "type": "mcq",
+      "topic": "1.3 Addition and Subtraction of Real Numbers",
+      "text": "What is the additive inverse (opposite) of $-\\frac{5}{8}$?",
+      "options": [
+        "$-\\frac{8}{5}$",
+        "$\\frac{8}{5}$",
+        "$\\frac{5}{8}$",
+        "$-\\frac{5}{8}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Two numbers are additive inverses if their sum is $0$.",
+      "explanationEn": "The additive inverse of a number changes its sign without inverting the fraction. Since $-\\frac{5}{8} + \\frac{5}{8} = 0$, the opposite is $\\frac{5}{8}$.",
+      "explanationAr": "المعكوس الجمعي (المقابل) لعدد هو نفس العدد بعكس إشارته بحيث يكون مجموعهما صفراً، لذا فإن المعكوس الجمعي للعدد $-\\frac{5}{8}$ هو $\\frac{5}{8}$."
+    },
+    {
+      "id": "ch01-q13",
+      "type": "mcq",
+      "topic": "1.3 Addition and Subtraction of Real Numbers",
+      "text": "Simplify: $-12 - (-19) - 8$.",
+      "options": [
+        "$-39$",
+        "$-1$",
+        "$15$",
+        "$1$"
+      ],
+      "correctIndex": 1,
+      "hint": "Rewrite subtracting a negative as adding its opposite: $-(-19) = +19$.",
+      "explanationEn": "$-12 - (-19) - 8 = -12 + 19 - 8 = 7 - 8 = -1$.",
+      "explanationAr": "نحول الطرح إلى جمع المعكوس: $-12 - (-19) - 8 = -12 + 19 - 8 = 7 - 8 = -1$."
+    },
+    {
+      "id": "ch01-q14",
+      "type": "mcq",
+      "topic": "1.3 Addition and Subtraction of Real Numbers",
+      "text": "At midnight, the temperature in a mountain town was $-6^\\circ\\text{C}$. By noon, the temperature rose by $14^\\circ\\text{C}$, and by evening it dropped by $11^\\circ\\text{C}$. What was the temperature in the evening?",
+      "options": [
+        "$-3^\\circ\\text{C}$",
+        "$3^\\circ\\text{C}$",
+        "$-9^\\circ\\text{C}$",
+        "$19^\\circ\\text{C}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Start at $-6$, add $14$ for the rise, and subtract $11$ for the drop.",
+      "explanationEn": "Evening temperature $= -6 + 14 - 11 = 8 - 11 = -3^\\circ\\text{C}$.",
+      "explanationAr": "نبدأ من $-6$، نضيف $14$ عند الارتفاع ثم نطرح $11$ عند الانخفاض: $-6 + 14 - 11 = 8 - 11 = -3^\\circ\\text{C}$."
+    },
+    {
+      "id": "ch01-q15",
+      "type": "mcq",
+      "topic": "1.4 Multiplication and Division of Real Numbers",
+      "text": "Compute the product: $(-3) \\cdot (-2) \\cdot 4 \\cdot (-5)$.",
+      "options": [
+        "$120$",
+        "$-120$",
+        "$-60$",
+        "$60$"
+      ],
+      "correctIndex": 1,
+      "hint": "Count the number of negative factors: an odd number of negative factors gives a negative product.",
+      "explanationEn": "Multiply the absolute values: $3 \\cdot 2 \\cdot 4 \\cdot 5 = 120$. Since there are $3$ (an odd number of) negative factors, the product is $-120$.",
+      "explanationAr": "نضرب القيم المطلقة: $3 \\cdot 2 \\cdot 4 \\cdot 5 = 120$. وبما أن عدد العوامل السالبة فردي (3 عوامل)، يكون الناتج سالباً: $-120$."
+    },
+    {
+      "id": "ch01-q16",
+      "type": "mcq",
+      "topic": "1.4 Multiplication and Division of Real Numbers",
+      "text": "Which of the following statements about division involving $0$ is CORRECT?",
+      "options": [
+        "$\\frac{0}{-7} = 0$ and $\\frac{-7}{0}$ is undefined.",
+        "$\\frac{0}{-7}$ is undefined and $\\frac{-7}{0} = 0$.",
+        "Both $\\frac{0}{-7}$ and $\\frac{-7}{0}$ equal $0$.",
+        "Both $\\frac{0}{-7}$ and $\\frac{-7}{0}$ are undefined."
+      ],
+      "correctIndex": 0,
+      "hint": "Zero divided by any nonzero number is $0$, whereas division by $0$ is not defined.",
+      "explanationEn": "For any nonzero real number $a$, $\\frac{0}{a} = 0$, while $\\frac{a}{0}$ is undefined. Hence $\\frac{0}{-7} = 0$ and $\\frac{-7}{0}$ is undefined.",
+      "explanationAr": "قسمة الصفر على أي عدد غير صفري تساوي صفراً ($\\frac{0}{-7} = 0$)، بينما القسمة على الصفر غير معرّفة ($\\frac{-7}{0}$ غير معرّف)."
+    },
+    {
+      "id": "ch01-q17",
+      "type": "mcq",
+      "topic": "1.4 Multiplication and Division of Real Numbers",
+      "text": "What is the reciprocal (multiplicative inverse) of $-\\frac{3}{7}$?",
+      "options": [
+        "$\\frac{7}{3}$",
+        "$\\frac{3}{7}$",
+        "$-\\frac{7}{3}$",
+        "$1$"
+      ],
+      "correctIndex": 2,
+      "hint": "A reciprocal inverts the fraction and keeps the SAME sign.",
+      "explanationEn": "Two numbers are reciprocals if their product is $1$. Inverting $-\\frac{3}{7}$ while keeping its negative sign gives $-\\frac{7}{3}$, since $\\left(-\\frac{3}{7}\\right)\\left(-\\frac{7}{3}\\right) = 1$.",
+      "explanationAr": "المقلوب (المعكوس الضربي) يقلب الكسر مع الحفاظ على نفس الإشارة، لذا فإن مقلوب $-\\frac{3}{7}$ هو $-\\frac{7}{3}$ لأن حاصل ضربهما يساوي $1$."
+    },
+    {
+      "id": "ch01-q18",
+      "type": "mcq",
+      "topic": "1.4 Multiplication and Division of Real Numbers",
+      "text": "Divide: $-\\frac{8}{9} \\div \\left(-\\frac{4}{3}\\right)$.",
+      "options": [
+        "$-\\frac{2}{3}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{32}{27}$",
+        "$\\frac{3}{2}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply by the reciprocal of the divisor: $-\\frac{8}{9} \\cdot \\left(-\\frac{3}{4}\\right)$.",
+      "explanationEn": "Multiply by the reciprocal: $-\\frac{8}{9} \\cdot \\left(-\\frac{3}{4}\\right) = \\frac{24}{36} = \\frac{2}{3}$. Since both numbers are negative, the quotient is positive.",
+      "explanationAr": "نضرب في مقلوب المقسوم عليه: $-\\frac{8}{9} \\cdot \\left(-\\frac{3}{4}\\right) = \\frac{24}{36} = \\frac{2}{3}$، وبما أن الإشارتين متشابهتان فالناتج موجب."
+    },
+    {
+      "id": "ch01-q19",
+      "type": "mcq",
+      "topic": "1.5 Properties of Real Numbers",
+      "text": "Which property of real numbers is illustrated by $(4 + x) + 9 = 4 + (x + 9)$?",
+      "options": [
+        "Commutative Law of Addition",
+        "Associative Law of Addition",
+        "Distributive Law",
+        "Identity Property of $0$"
+      ],
+      "correctIndex": 1,
+      "hint": "Notice that the order of the terms did not change—only the grouping (parentheses) changed.",
+      "explanationEn": "Changing the grouping of terms without changing their order illustrates the Associative Law of Addition: $(m + n) + r = m + (n + r)$.",
+      "explanationAr": "تغيير الأقواس (التجميع) دون تغيير ترتيب الحدود يمثل خاصية التجميع للجمع: $(m + n) + r = m + (n + r)$."
+    },
+    {
+      "id": "ch01-q20",
+      "type": "mcq",
+      "topic": "1.5 Properties of Real Numbers",
+      "text": "Use the distributive law to write an equivalent expression for $-4(2x - 3y + 5)$.",
+      "options": [
+        "$-8x - 12y - 20$",
+        "$-8x + 12y - 20$",
+        "$-8x + 12y + 20$",
+        "$-8x - 3y + 5$"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply $-4$ by each of the three terms inside the parentheses, watching the signs carefully.",
+      "explanationEn": "$-4(2x - 3y + 5) = (-4)(2x) - (-4)(3y) + (-4)(5) = -8x + 12y - 20$.",
+      "explanationAr": "نوزع $-4$ على جميع الحدود داخل القوس: $(-4)(2x) + (-4)(-3y) + (-4)(5) = -8x + 12y - 20$."
+    },
+    {
+      "id": "ch01-q21",
+      "type": "mcq",
+      "topic": "1.5 Properties of Real Numbers",
+      "text": "Factor the expression $6x - 18 + 24y$ using the distributive law.",
+      "options": [
+        "$6(x - 3 + 4y)$",
+        "$6(x - 18 + 24y)$",
+        "$3(2x - 6 + 6y)$",
+        "$6(x + 3 + 4y)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Find the greatest common factor of $6$, $18$, and $24$, then divide each term by it.",
+      "explanationEn": "The greatest common factor of $6$, $18$, and $24$ is $6$. Factoring out $6$ gives $6x - 18 + 24y = 6(x - 3 + 4y)$.",
+      "explanationAr": "العامل المشترك الأكبر للأعداد $6$ و $18$ و $24$ هو $6$، وبإخراجه عاملاً مشتركاً نحصل على $6(x - 3 + 4y)$."
+    },
+    {
+      "id": "ch01-q22",
+      "type": "mcq",
+      "topic": "1.5 Properties of Real Numbers",
+      "text": "Which pair of terms are LIKE terms?",
+      "options": [
+        "$5x^2y$ and $-3xy^2$",
+        "$7a$ and $7b$",
+        "$-4x^2y$ and $9x^2y$",
+        "$8m$ and $8m^2$"
+      ],
+      "correctIndex": 2,
+      "hint": "Like terms must have the exact same variables raised to the exact same exponents.",
+      "explanationEn": "$-4x^2y$ and $9x^2y$ have the exact same variable factors ($x^2y$), so they are like terms. The other pairs differ in variables or exponents.",
+      "explanationAr": "الحدود المتشابهة يجب أن تحتوي على نفس المتغيرات بنفس الأسس تماماً؛ لذا فإن $-4x^2y$ و $9x^2y$ حدان متشابهان."
+    },
+    {
+      "id": "ch01-q23",
+      "type": "mcq",
+      "topic": "1.5 Properties of Real Numbers",
+      "text": "Collect like terms to simplify: $7x - 3y - 11x + 8y - 5$.",
+      "options": [
+        "$-4x + 5y - 5$",
+        "$18x + 5y - 5$",
+        "$-4x - 11y - 5$",
+        "$-4x + 11y - 5$"
+      ],
+      "correctIndex": 0,
+      "hint": "Combine the $x$-terms together and the $y$-terms together; keep the constant $-5$ separate.",
+      "explanationEn": "Group like terms: $(7x - 11x) + (-3y + 8y) - 5 = -4x + 5y - 5$.",
+      "explanationAr": "نجمع الحدود المتشابهة: $(7x - 11x) + (-3y + 8y) - 5 = -4x + 5y - 5$."
+    },
+    {
+      "id": "ch01-q24",
+      "type": "mcq",
+      "topic": "1.6 Simplifying Expressions; Order of Operations",
+      "text": "Find an equivalent expression without parentheses: $-(6a - 9b + 4)$.",
+      "options": [
+        "$-6a - 9b + 4$",
+        "$-6a + 9b - 4$",
+        "$-6a + 9b + 4$",
+        "$6a - 9b - 4$"
+      ],
+      "correctIndex": 1,
+      "hint": "Use the property of $-1$: multiply every term inside the parentheses by $-1$.",
+      "explanationEn": "$-(6a - 9b + 4) = -1(6a - 9b + 4) = -6a + 9b - 4$.",
+      "explanationAr": "باستخدام خاصية $-1$، نضرب كل حد داخل القوس في $-1$ فتتغير إشارات جميع الحدود: $-6a + 9b - 4$."
+    },
+    {
+      "id": "ch01-q25",
+      "type": "mcq",
+      "topic": "1.6 Simplifying Expressions; Order of Operations",
+      "text": "Remove parentheses and simplify: $(5x - 3y + 2) - 4(2x - y - 3)$.",
+      "options": [
+        "$-3x + y + 14$",
+        "$-3x - 7y - 10$",
+        "$-3x + y - 10$",
+        "$13x + y + 14$"
+      ],
+      "correctIndex": 0,
+      "hint": "Distribute $-4$ across $(2x - y - 3)$ before collecting like terms.",
+      "explanationEn": "$(5x - 3y + 2) - 4(2x - y - 3) = 5x - 3y + 2 - 8x + 4y + 12 = (5x - 8x) + (-3y + 4y) + (2 + 12) = -3x + y + 14$.",
+      "explanationAr": "نفك الأقواس بالتوزيع: $5x - 3y + 2 - 8x + 4y + 12$، ثم نجمع الحدود المتشابهة فنحصل على $-3x + y + 14$."
+    },
+    {
+      "id": "ch01-q26",
+      "type": "mcq",
+      "topic": "1.6 Simplifying Expressions; Order of Operations",
+      "text": "Simplify: $6(2 + 3) - \\{10 - [4 - (7 + 5)]\\}$.",
+      "options": [
+        "$12$",
+        "$28$",
+        "$48$",
+        "$2$"
+      ],
+      "correctIndex": 0,
+      "hint": "Work from the innermost grouping symbols outward: first $(7 + 5)$, then $[4 - \\dots]$, then $\\{10 - \\dots\\}$.",
+      "explanationEn": "$6(2 + 3) - \\{10 - [4 - (7 + 5)]\\} = 6(5) - \\{10 - [4 - 12]\\} = 30 - \\{10 - [-8]\\} = 30 - \\{10 + 8\\} = 30 - 18 = 12$.",
+      "explanationAr": "نبدأ من الأقواس الداخلية للخارج: $6(5) - \\{10 - [4 - 12]\\} = 30 - \\{10 - (-8)\\} = 30 - 18 = 12$."
+    },
+    {
+      "id": "ch01-q27",
+      "type": "mcq",
+      "topic": "1.6 Simplifying Expressions; Order of Operations",
+      "text": "Evaluate using the order of operations: $24 \\div 6 \\cdot 2 + 3^2 - 5$.",
+      "options": [
+        "$6$",
+        "$12$",
+        "$14$",
+        "$10$"
+      ],
+      "correctIndex": 1,
+      "hint": "Evaluate the exponent $3^2$ first, then perform division and multiplication from LEFT to RIGHT.",
+      "explanationEn": "First evaluate $3^2 = 9$: $24 \\div 6 \\cdot 2 + 9 - 5$. Next do division and multiplication from left to right: $24 \\div 6 = 4$, then $4 \\cdot 2 = 8$. Finally, $8 + 9 - 5 = 17 - 5 = 12$.",
+      "explanationAr": "نحسب الأس أولاً: $3^2 = 9$. ثم ننفذ القسمة والضرب من اليسار إلى اليمين: $24 \\div 6 = 4$ ثم $4 \\cdot 2 = 8$. أخيراً نجمع ونطرح: $8 + 9 - 5 = 12$."
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "id": "math001-ch02",
+  "subjectId": "math001",
+  "chapterNumber": 2,
+  "titleEn": "Chapter 2: Solving Equations and Inequalities",
+  "titleAr": "الفصل الثاني: حل المعادلات والمتباينات",
+  "description": "اختبار شامل يغطي حل المعادلات الخطية، الصيغ الرياضية، تطبيقات النسبة المئوية، المسائل اللفظية، وحل المتباينات وتطبيقاتها.",
+  "language": "en",
+  "timeLimitMinutes": 35,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "ch02-q01",
+      "type": "mcq",
+      "topic": "2.1 Solving Equations: The Addition and Multiplication Principles",
+      "text": "For which of the following equations is $x = -4$ a solution?",
+      "options": [
+        "$2x - 3 = 5$",
+        "$3x + 7 = -5$",
+        "$4 - x = 0$",
+        "$5x + 12 = 8$"
+      ],
+      "correctIndex": 1,
+      "hint": "Substitute $x = -4$ into each equation and see which one produces a true statement.",
+      "explanationEn": "Substitute $x = -4$ into $3x + 7 = -5$: $3(-4) + 7 = -12 + 7 = -5$, which is true. All other equations yield false statements.",
+      "explanationAr": "بالتعويض بـ $x = -4$ في المعادلة $3x + 7 = -5$ نجد أن $3(-4) + 7 = -12 + 7 = -5$ وهي عبارة صحيحة، بينما بقية المعادلات تعطي عبارات خاطئة."
+    },
+    {
+      "id": "ch02-q02",
+      "type": "mcq",
+      "topic": "2.1 Solving Equations: The Addition and Multiplication Principles",
+      "text": "Solve the equation $\\frac{3}{4}x - 5 = 7$.",
+      "options": [
+        "$x = 9$",
+        "$x = 16$",
+        "$x = \\frac{8}{3}$",
+        "$x = 12$"
+      ],
+      "correctIndex": 1,
+      "hint": "First add $5$ to both sides, then multiply both sides by the reciprocal $\\frac{4}{3}$.",
+      "explanationEn": "Add $5$ to both sides: $\\frac{3}{4}x = 12$. Multiply both sides by $\\frac{4}{3}$: $x = 12 \\cdot \\frac{4}{3} = 16$.",
+      "explanationAr": "نضيف $5$ للطرفين فنحصل على $\\frac{3}{4}x = 12$، ثم نضرب الطرفين في المقلوب $\\frac{4}{3}$ فنحصل على $x = 16$."
+    },
+    {
+      "id": "ch02-q03",
+      "type": "mcq",
+      "topic": "2.1 Solving Equations: The Addition and Multiplication Principles",
+      "text": "Solve for $x$: $5x + 9 - 8x = 17 + 2x - 3$.",
+      "options": [
+        "$x = 1$",
+        "$x = -1$",
+        "$x = -5$",
+        "$x = 5$"
+      ],
+      "correctIndex": 1,
+      "hint": "Collect like terms on each side first before moving terms across the equals sign.",
+      "explanationEn": "Combine like terms on each side: $-3x + 9 = 2x + 14$. Subtract $2x$ and $9$ from both sides: $-5x = 5$, so $x = -1$.",
+      "explanationAr": "نجمع الحدود المتشابهة في كل طرف: $-3x + 9 = 2x + 14$. بطرح $2x$ و $9$ من الطرفين نجد $-5x = 5$، ومنه $x = -1$."
+    },
+    {
+      "id": "ch02-q04",
+      "type": "mcq",
+      "topic": "2.1 Solving Equations: The Addition and Multiplication Principles",
+      "text": "Solve for $x$: $4 - 6(x + 2) = 3(x - 5) - 2$.",
+      "options": [
+        "$x = -1$",
+        "$x = 1$",
+        "$x = 3$",
+        "$x = -3$"
+      ],
+      "correctIndex": 1,
+      "hint": "Use the distributive law to remove parentheses on both sides, then collect like terms.",
+      "explanationEn": "Distribute: $4 - 6x - 12 = 3x - 15 - 2$, which simplifies to $-6x - 8 = 3x - 17$. Subtract $3x$ and add $8$: $-9x = -9$, giving $x = 1$.",
+      "explanationAr": "نفك الأقواس: $4 - 6x - 12 = 3x - 15 - 2$، ثم نبسط: $-6x - 8 = 3x - 17$. وبنقل الحدود نجد $-9x = -9$ أي $x = 1$."
+    },
+    {
+      "id": "ch02-q05",
+      "type": "mcq",
+      "topic": "2.1 Solving Equations: The Addition and Multiplication Principles",
+      "text": "Solve the equation $8x - 12 = 4(2x - 3)$.",
+      "options": [
+        "$x = 0$",
+        "No solution",
+        "Infinitely many solutions (all real numbers)",
+        "$x = \\frac{3}{2}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Expand the right side and compare both sides of the equation.",
+      "explanationEn": "Distributing gives $8x - 12 = 8x - 12$. Subtracting $8x$ from both sides yields $-12 = -12$ (or $0 = 0$), which is always true. Therefore, every real number is a solution (infinitely many solutions).",
+      "explanationAr": "بتوزيع $4$ على القوس نحصل على $8x - 12 = 8x - 12$، أي $0 = 0$ وهي عبارة صحيحة دائماً. إذن يوجد عدد لا نهائي من الحلول (جميع الأعداد الحقيقية)."
+    },
+    {
+      "id": "ch02-q06",
+      "type": "mcq",
+      "topic": "2.1 Solving Equations: The Addition and Multiplication Principles",
+      "text": "Solve the equation $5(x + 3) - 2x = 3(x - 4) + 1$.",
+      "options": [
+        "$x = -13$",
+        "Infinitely many solutions",
+        "$x = 0$",
+        "No solution"
+      ],
+      "correctIndex": 3,
+      "hint": "Simplify both sides carefully and check what happens to the variable $x$.",
+      "explanationEn": "Expand and simplify: $5x + 15 - 2x = 3x - 12 + 1 \\Rightarrow 3x + 15 = 3x - 11$. Subtracting $3x$ gives $15 = -11$, which is false. Thus, there is no solution.",
+      "explanationAr": "نفك الأقواس ونبسط: $3x + 15 = 3x - 11$. بطرح $3x$ من الطرفين نصل إلى $15 = -11$ وهي عبارة خاطئة، لذا لا يوجد حل للمعادلة."
+    },
+    {
+      "id": "ch02-q07",
+      "type": "mcq",
+      "topic": "2.1 Solving Equations: The Addition and Multiplication Principles",
+      "text": "Solve for $m$: $6(2m - 1) - 4m = 5m + 9$.",
+      "options": [
+        "$m = 3$",
+        "$m = 5$",
+        "$m = 1$",
+        "$m = -5$"
+      ],
+      "correctIndex": 1,
+      "hint": "Expand $6(2m - 1)$ first, collect the $m$-terms on the left, then isolate $m$.",
+      "explanationEn": "$12m - 6 - 4m = 5m + 9 \\Rightarrow 8m - 6 = 5m + 9 \\Rightarrow 3m = 15 \\Rightarrow m = 5$.",
+      "explanationAr": "نفك القوس: $12m - 6 - 4m = 5m + 9$، فنحصل على $8m - 6 = 5m + 9$، ومنه $3m = 15$ أي $m = 5$."
+    },
+    {
+      "id": "ch02-q08",
+      "type": "mcq",
+      "topic": "2.2 Formulas",
+      "text": "Evaluate the trapezoid area formula $A = \\frac{1}{2}h(a + b)$ when $h = 6$, $a = 5$, and $b = 9$.",
+      "options": [
+        "$42$",
+        "$84$",
+        "$27$",
+        "$39$"
+      ],
+      "correctIndex": 0,
+      "hint": "Add $a + b$ inside the parentheses first, then multiply by $\\frac{1}{2}h$.",
+      "explanationEn": "Substitute $h = 6$, $a = 5$, and $b = 9$: $A = \\frac{1}{2}(6)(5 + 9) = 3(14) = 42$.",
+      "explanationAr": "نعوض بالقيم المعطاة: $A = \\frac{1}{2}(6)(5 + 9) = 3(14) = 42$."
+    },
+    {
+      "id": "ch02-q09",
+      "type": "mcq",
+      "topic": "2.2 Formulas",
+      "text": "Solve the perimeter formula $P = 2l + 2w$ for $w$.",
+      "options": [
+        "$w = P - 2l$",
+        "$w = \\frac{P - 2l}{2}$",
+        "$w = \\frac{P + 2l}{2}$",
+        "$w = \\frac{P}{2} - 2l$"
+      ],
+      "correctIndex": 1,
+      "hint": "First subtract $2l$ from both sides, then divide both sides by $2$.",
+      "explanationEn": "Subtract $2l$ from both sides: $P - 2l = 2w$. Divide both sides by $2$: $w = \\frac{P - 2l}{2}$.",
+      "explanationAr": "نطرح $2l$ من الطرفين: $P - 2l = 2w$، ثم نقسم الطرفين على $2$ فنحصل على $w = \\frac{P - 2l}{2}$."
+    },
+    {
+      "id": "ch02-q10",
+      "type": "mcq",
+      "topic": "2.2 Formulas",
+      "text": "Solve the equation $4x + 3y = 18$ for $y$.",
+      "options": [
+        "$y = -\\frac{4}{3}x + 6$",
+        "$y = \\frac{4}{3}x + 6$",
+        "$y = -4x + 6$",
+        "$y = -\\frac{3}{4}x + 6$"
+      ],
+      "correctIndex": 0,
+      "hint": "Isolate $3y$ by subtracting $4x$ from both sides, then divide every term by $3$.",
+      "explanationEn": "Subtract $4x$: $3y = -4x + 18$. Divide both sides by $3$: $y = -\\frac{4}{3}x + 6$.",
+      "explanationAr": "نطرح $4x$ من الطرفين: $3y = -4x + 18$، ثم نقسم جميع الحدود على $3$ لنحصل على $y = -\\frac{4}{3}x + 6$."
+    },
+    {
+      "id": "ch02-q11",
+      "type": "mcq",
+      "topic": "2.2 Formulas",
+      "text": "Solve the temperature conversion formula $C = \\frac{5}{9}(F - 32)$ for $F$.",
+      "options": [
+        "$F = \\frac{5}{9}C + 32$",
+        "$F = \\frac{9}{5}C - 32$",
+        "$F = \\frac{9}{5}C + 32$",
+        "$F = \\frac{9}{5}(C + 32)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Multiply both sides by $\\frac{9}{5}$ first to clear the fraction, then add $32$.",
+      "explanationEn": "Multiply both sides by $\\frac{9}{5}$: $\\frac{9}{5}C = F - 32$. Add $32$ to both sides: $F = \\frac{9}{5}C + 32$.",
+      "explanationAr": "نضرب الطرفين في $\\frac{9}{5}$: $\\frac{9}{5}C = F - 32$، ثم نضيف $32$ للطرفين فنحصل على $F = \\frac{9}{5}C + 32$."
+    },
+    {
+      "id": "ch02-q12",
+      "type": "mcq",
+      "topic": "2.3 Applications of Percent",
+      "text": "What is $35\\%$ of $80$?",
+      "options": [
+        "$24$",
+        "$28$",
+        "$32$",
+        "$2.8$"
+      ],
+      "correctIndex": 1,
+      "hint": "Translate \"is\" to $=$ and \"of\" to $\\cdot$: $a = 0.35 \\cdot 80$.",
+      "explanationEn": "Translate to an equation: $a = 0.35 \\cdot 80 = 28$.",
+      "explanationAr": "نترجم السؤال إلى معادلة: $a = 0.35 \\times 80 = 28$."
+    },
+    {
+      "id": "ch02-q13",
+      "type": "mcq",
+      "topic": "2.3 Applications of Percent",
+      "text": "$18$ is $30\\%$ of what number?",
+      "options": [
+        "$5.4$",
+        "$54$",
+        "$60$",
+        "$45$"
+      ],
+      "correctIndex": 2,
+      "hint": "Set up the equation $18 = 0.30 \\cdot b$ and solve for $b$.",
+      "explanationEn": "Translate: $18 = 0.30b$. Divide both sides by $0.30$: $b = \\frac{18}{0.30} = 60$.",
+      "explanationAr": "نترجم إلى معادلة: $18 = 0.30b$، ثم نقسم الطرفين على $0.30$ فنحصل على $b = \\frac{18}{0.30} = 60$."
+    },
+    {
+      "id": "ch02-q14",
+      "type": "mcq",
+      "topic": "2.3 Applications of Percent",
+      "text": "$27$ is what percent of $90$?",
+      "options": [
+        "$27\\%$",
+        "$30\\%$",
+        "$33\\%$",
+        "$3\\%$"
+      ],
+      "correctIndex": 1,
+      "hint": "Write $27 = p \\cdot 90$, solve for $p$, and convert the decimal to a percent.",
+      "explanationEn": "Translate: $27 = p \\cdot 90 \\Rightarrow p = \\frac{27}{90} = 0.30 = 30\\%$.",
+      "explanationAr": "نكتب المعادلة: $27 = p \\cdot 90$، ومنها $p = \\frac{27}{90} = 0.30 = 30\\%$."
+    },
+    {
+      "id": "ch02-q15",
+      "type": "mcq",
+      "topic": "2.3 Applications of Percent",
+      "text": "To earn a safety certificate, Sara must complete $60$ hours of training. If she has completed $85\\%$ of the requirement, how many hours has she completed?",
+      "options": [
+        "$48$ hours",
+        "$51$ hours",
+        "$54$ hours",
+        "$45$ hours"
+      ],
+      "correctIndex": 1,
+      "hint": "Find $85\\%$ of $60$ by computing $0.85 \\times 60$.",
+      "explanationEn": "Reword as \"What is $85\\%$ of $60$?\": $a = 0.85 \\times 60 = 51$ hours.",
+      "explanationAr": "نحسب $85\\%$ من $60$: $a = 0.85 \\times 60 = 51$ ساعة."
+    },
+    {
+      "id": "ch02-q16",
+      "type": "mcq",
+      "topic": "2.4 Applications and Problem Solving",
+      "text": "A $360\\text{-cm}$ cable is cut into two pieces such that one piece is $3$ times the length of the other. What is the length of the LONGER piece?",
+      "options": [
+        "$90\\text{ cm}$",
+        "$120\\text{ cm}$",
+        "$240\\text{ cm}$",
+        "$270\\text{ cm}$"
+      ],
+      "correctIndex": 3,
+      "hint": "Let $x$ be the shorter piece and $3x$ be the longer piece. Solve $x + 3x = 360$, then compute $3x$.",
+      "explanationEn": "Let $x$ be the shorter piece, so $3x$ is the longer piece. Then $x + 3x = 360 \\Rightarrow 4x = 360 \\Rightarrow x = 90\\text{ cm}$. The longer piece is $3(90) = 270\\text{ cm}$.",
+      "explanationAr": "نفرض طول القطعة القصيرة $x$ والطويلة $3x$. إذن $x + 3x = 360 \\Rightarrow 4x = 360 \\Rightarrow x = 90\\text{ cm}$. وبالتالي طول القطعة الأطول $3(90) = 270\\text{ cm}$."
+    },
+    {
+      "id": "ch02-q17",
+      "type": "mcq",
+      "topic": "2.4 Applications and Problem Solving",
+      "text": "The sum of three consecutive integers is $72$. What is the LARGEST of the three integers?",
+      "options": [
+        "$23$",
+        "$24$",
+        "$25$",
+        "$26$"
+      ],
+      "correctIndex": 2,
+      "hint": "Represent the three consecutive integers as $n$, $n + 1$, and $n + 2$.",
+      "explanationEn": "Set up $n + (n + 1) + (n + 2) = 72 \\Rightarrow 3n + 3 = 72 \\Rightarrow 3n = 69 \\Rightarrow n = 23$. The integers are $23, 24, 25$, so the largest is $25$.",
+      "explanationAr": "نفرض الأعداد المتتالية $n, n+1, n+2$. إذن $3n + 3 = 72 \\Rightarrow 3n = 69 \\Rightarrow n = 23$. والأعداد هي $23, 24, 25$ فيكون أكبرها $25$."
+    },
+    {
+      "id": "ch02-q18",
+      "type": "mcq",
+      "topic": "2.4 Applications and Problem Solving",
+      "text": "A rectangular garden has a perimeter of $54\\text{ m}$. Its length is $5\\text{ m}$ more than its width. What is the width of the garden?",
+      "options": [
+        "$11\\text{ m}$",
+        "$16\\text{ m}$",
+        "$12\\text{ m}$",
+        "$13.5\\text{ m}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use $P = 2w + 2l$ with $l = w + 5$ and $P = 54$.",
+      "explanationEn": "Let $w$ be the width; then $l = w + 5$. Using $2w + 2(w + 5) = 54$: $4w + 10 = 54 \\Rightarrow 4w = 44 \\Rightarrow w = 11\\text{ m}$.",
+      "explanationAr": "نفرض العرض $w$ فيكون الطول $w + 5$. من قانون المحيط: $2w + 2(w + 5) = 54 \\Rightarrow 4w + 10 = 54 \\Rightarrow 4w = 44 \\Rightarrow w = 11\\text{ m}$."
+    },
+    {
+      "id": "ch02-q19",
+      "type": "mcq",
+      "topic": "2.5 Solving Inequalities",
+      "text": "How is the compound inequality $-3 < x \\le 5$ graphed on a number line?",
+      "options": [
+        "A bracket $[$ at $-3$, a parenthesis $)$ at $5$, shaded between them.",
+        "A parenthesis $($ at $-3$, a bracket $]$ at $5$, shaded between them.",
+        "Brackets at both $-3$ and $5$, shaded between them.",
+        "Parentheses at both $-3$ and $5$, shaded outside them."
+      ],
+      "correctIndex": 1,
+      "hint": "Strict inequalities ($<$ or $>$) use parentheses; inclusive inequalities ($\\le$ or $\\ge$) use brackets.",
+      "explanationEn": "Since $-3$ is not included ($-3 < x$), we place a parenthesis $($ at $-3$. Since $5$ is included ($x \\le 5$), we place a bracket $]$ at $5$, and shade all numbers between $-3$ and $5$.",
+      "explanationAr": "بما أن $-3$ غير مشمول نضع قوساً مفتوحاً $($ عند $-3$، وبما أن $5$ مشمول نضع قوساً مغلقاً $]$ عند $5$، ونظلل المنطقة بينهما."
+    },
+    {
+      "id": "ch02-q20",
+      "type": "mcq",
+      "topic": "2.5 Solving Inequalities",
+      "text": "Solve the inequality $-5y \\le 35$.",
+      "options": [
+        "$\\{y \\mid y \\le -7\\}$",
+        "$\\{y \\mid y \\ge -7\\}$",
+        "$\\{y \\mid y \\ge 7\\}$",
+        "$\\{y \\mid y \\le 7\\}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Remember to reverse the inequality symbol whenever you divide or multiply by a negative number.",
+      "explanationEn": "Divide both sides by $-5$ and reverse the inequality sign: $\\frac{-5y}{-5} \\ge \\frac{35}{-5} \\Rightarrow y \\ge -7$. The solution set is $\\{y \\mid y \\ge -7\\}$.",
+      "explanationAr": "عند قسمة الطرفين على عدد سالب ($-5$) نعكس اتجاه إشارة المتباينة: $y \\ge -7$، فتكون مجموعة الحل $\\{y \\mid y \\ge -7\\}$."
+    },
+    {
+      "id": "ch02-q21",
+      "type": "mcq",
+      "topic": "2.5 Solving Inequalities",
+      "text": "Solve the inequality $4x - 7 > 2x + 9$.",
+      "options": [
+        "$\\{x \\mid x > 1\\}$",
+        "$\\{x \\mid x < 8\\}$",
+        "$\\{x \\mid x > 8\\}$",
+        "$\\{x \\mid x \\ge 8\\}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Subtract $2x$ and add $7$ to both sides, then divide by $2$.",
+      "explanationEn": "Add $7$ to both sides: $4x > 2x + 16$. Subtract $2x$: $2x > 16$. Divide by $2$: $x > 8$. The solution set is $\\{x \\mid x > 8\\}$.",
+      "explanationAr": "نضيف $7$ للطرفين: $4x > 2x + 16$، ثم نطرح $2x$: $2x > 16$، وبقسمة الطرفين على $2$ نجد $x > 8$."
+    },
+    {
+      "id": "ch02-q22",
+      "type": "mcq",
+      "topic": "2.5 Solving Inequalities",
+      "text": "Solve the inequality $5(x - 2) - 8x \\ge 3(x - 4) + 14$.",
+      "options": [
+        "$\\{x \\mid x \\le -2\\}$",
+        "$\\{x \\mid x \\ge -2\\}$",
+        "$\\{x \\mid x \\le 2\\}$",
+        "$\\{x \\mid x \\ge 2\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Distribute on both sides, collect like terms, and remember to reverse the inequality if you divide by a negative.",
+      "explanationEn": "Expand: $5x - 10 - 8x \\ge 3x - 12 + 14 \\Rightarrow -3x - 10 \\ge 3x + 2$. Subtract $3x$ and add $10$: $-6x \\ge 12$. Divide by $-6$ and reverse the sign: $x \\le -2$.",
+      "explanationAr": "نفك الأقواس ونبسط: $-3x - 10 \\ge 3x + 2$. بنقل الحدود نجد $-6x \\ge 12$، وبالقسمة على $-6$ مع عكس الإشارة نحصل على $x \\le -2$."
+    },
+    {
+      "id": "ch02-q23",
+      "type": "mcq",
+      "topic": "2.5 Solving Inequalities",
+      "text": "Solve the inequality $\\frac{1}{3}a - \\frac{1}{4}a > \\frac{5}{12}$.",
+      "options": [
+        "$\\{a \\mid a > 5\\}$",
+        "$\\{a \\mid a < 5\\}$",
+        "$\\{a \\mid a > \\frac{5}{7}\\}$",
+        "$\\{a \\mid a > 12\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply every term by the least common denominator, $12$, to clear the fractions.",
+      "explanationEn": "Multiply both sides by $12$ (positive, so sign stays the same): $4a - 3a > 5 \\Rightarrow a > 5$.",
+      "explanationAr": "نضرب طرفي المتباينة في المقام المشترك الأصغر $12$ (وهو موجب فلا تتغير الإشارة): $4a - 3a > 5 \\Rightarrow a > 5$."
+    },
+    {
+      "id": "ch02-q24",
+      "type": "mcq",
+      "topic": "2.6 Applications and Problem Solving with Inequalities",
+      "text": "Translate the sentence \"To qualify, earnings $e$ cannot exceed $\\$4500$\" into an inequality.",
+      "options": [
+        "$e < 4500$",
+        "$e \\le 4500$",
+        "$e > 4500$",
+        "$e \\ge 4500$"
+      ],
+      "correctIndex": 1,
+      "hint": "\"Cannot exceed\" means less than or equal to.",
+      "explanationEn": "If earnings cannot exceed $\\$4500$, they can be $\\$4500$ or less, which translates to $e \\le 4500$.",
+      "explanationAr": "عبارة \"لا يمكن أن يتجاوز\" (cannot exceed) تعني أصغر من أو يساوي، أي $e \\le 4500$."
+    },
+    {
+      "id": "ch02-q25",
+      "type": "mcq",
+      "topic": "2.6 Applications and Problem Solving with Inequalities",
+      "text": "Which statement correctly translates BOTH \"Eight less than a number $x$\" and \"Eight is less than a number $x$\"?",
+      "options": [
+        "Both translate to $8 < x$.",
+        "\"Eight less than $x$\" is $8 - x$, and \"Eight is less than $x$\" is $8 < x$.",
+        "\"Eight less than $x$\" is the expression $x - 8$, and \"Eight is less than $x$\" is the inequality $8 < x$.",
+        "\"Eight less than $x$\" is $x < 8$, and \"Eight is less than $x$\" is $x - 8$."
+      ],
+      "correctIndex": 2,
+      "hint": "\"Less than\" without \"is\" forms an algebraic expression (subtraction); \"is less than\" forms an inequality ($<$).",
+      "explanationEn": "\"Eight less than a number $x$\" has no comparison verb and translates to the algebraic expression $x - 8$. \"Eight is less than a number $x$\" contains \"is less than\" and translates to the inequality $8 < x$.",
+      "explanationAr": "عبارة \"Eight less than $x$\" تعبير جبري يعني $x - 8$، بينما عبارة \"Eight is less than $x$\" متباينة تعني $8 < x$."
+    },
+    {
+      "id": "ch02-q26",
+      "type": "mcq",
+      "topic": "2.6 Applications and Problem Solving with Inequalities",
+      "text": "Translate and solve: \"Nineteen less than $p$ is at least $47$.\"",
+      "options": [
+        "$p \\ge 66$",
+        "$p \\le 66$",
+        "$p \\ge 28$",
+        "$p > 66$"
+      ],
+      "correctIndex": 0,
+      "hint": "\"Nineteen less than $p$\" is $p - 19$, and \"is at least\" translates to $\\ge$.",
+      "explanationEn": "Translate to $p - 19 \\ge 47$. Add $19$ to both sides: $p \\ge 66$.",
+      "explanationAr": "نترجم الجملة إلى $p - 19 \\ge 47$، وبإضافة $19$ للطرفين نحصل على $p \\ge 66$."
+    },
+    {
+      "id": "ch02-q27",
+      "type": "mcq",
+      "topic": "2.6 Applications and Problem Solving with Inequalities",
+      "text": "Translate and solve: \"Twelve times a number $c$ is no more than $96$.\"",
+      "options": [
+        "$c < 8$",
+        "$c \\ge 8$",
+        "$c \\le 8$",
+        "$c \\le 84$"
+      ],
+      "correctIndex": 2,
+      "hint": "\"Is no more than\" means less than or equal to ($\\le$).",
+      "explanationEn": "Translate to $12c \\le 96$. Divide both sides by $12$: $c \\le 8$.",
+      "explanationAr": "عبارة \"لا يزيد على\" (no more than) تعني $\\le$، فنكتب $12c \\le 96$ وبقسمة الطرفين على $12$ نجد $c \\le 8$."
+    }
+  ]
+}

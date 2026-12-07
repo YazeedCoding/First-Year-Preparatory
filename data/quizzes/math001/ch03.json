@@ -1,0 +1,446 @@
+{
+  "id": "math001-ch03",
+  "subjectId": "math001",
+  "chapterNumber": 3,
+  "titleEn": "Chapter 3: Graphs of Linear Equations",
+  "titleAr": "الفصل الثالث: التمثيل البياني للمعادلات الخطية",
+  "description": "اختبار شامل يغطي المستوى الإحداثي والأزواج المرتبة، التمثيل البياني للمعادلات الخطية، المقاطع السينية والصادية، الخطوط الأفقية والعمودية، والميل وتطبيقاته.",
+  "language": "en",
+  "timeLimitMinutes": 35,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "ch03-q01",
+      "type": "mcq",
+      "topic": "3.1 Introduction to Graphing",
+      "text": "In which quadrant is the point $(-5, 3)$ located?",
+      "options": [
+        "Quadrant I",
+        "Quadrant II",
+        "Quadrant III",
+        "Quadrant IV"
+      ],
+      "correctIndex": 1,
+      "hint": "Check the signs of the coordinates: negative $x$ means left of the origin, and positive $y$ means above the origin.",
+      "explanationEn": "Since $x = -5 < 0$ (left) and $y = 3 > 0$ (up), the point $(-5, 3)$ lies in Quadrant II.",
+      "explanationAr": "بما أن الإحداثي السيني سالب ($x = -5 < 0$) والإحداثي الصادي موجب ($y = 3 > 0$)، فإن النقطة تقع في الربع الثاني (Quadrant II)."
+    },
+    {
+      "id": "ch03-q02",
+      "type": "mcq",
+      "topic": "3.1 Introduction to Graphing",
+      "text": "In which quadrant is the point $(6, -4)$ located?",
+      "options": [
+        "Quadrant I",
+        "Quadrant II",
+        "Quadrant III",
+        "Quadrant IV"
+      ],
+      "correctIndex": 3,
+      "hint": "Positive $x$ moves to the right, and negative $y$ moves downward.",
+      "explanationEn": "Since $x = 6 > 0$ (right) and $y = -4 < 0$ (down), the point $(6, -4)$ lies in Quadrant IV.",
+      "explanationAr": "بما أن الإحداثي السيني موجب ($x = 6 > 0$) والإحداثي الصادي سالب ($y = -4 < 0$)، فإن النقطة تقع في الربع الرابع (Quadrant IV)."
+    },
+    {
+      "id": "ch03-q03",
+      "type": "mcq",
+      "topic": "3.1 Introduction to Graphing",
+      "text": "Where is the point $(0, -7)$ located in the coordinate plane?",
+      "options": [
+        "In Quadrant III",
+        "In Quadrant IV",
+        "On the $x$-axis",
+        "On the $y$-axis"
+      ],
+      "correctIndex": 3,
+      "hint": "Any point whose $x$-coordinate is $0$ lies directly on one of the axes, not in a quadrant.",
+      "explanationEn": "Because the $x$-coordinate is $0$ and the $y$-coordinate is $-7$, we move $0$ units horizontally and $7$ units down, placing the point on the $y$-axis.",
+      "explanationAr": "بما أن الإحداثي السيني يساوي $0$ والإحداثي الصادي $-7$، فإن النقطة تقع مباشرة على محور الصادات ($y$-axis) ولا تنتمي لأي ربع."
+    },
+    {
+      "id": "ch03-q04",
+      "type": "mcq",
+      "topic": "3.1 Introduction to Graphing",
+      "text": "A point is located $4$ units to the left of the origin and $3$ units below the origin. What are its coordinates?",
+      "options": [
+        "$(4, -3)$",
+        "$(-4, 3)$",
+        "$(-4, -3)$",
+        "$(-3, -4)$"
+      ],
+      "correctIndex": 2,
+      "hint": "The first coordinate gives horizontal movement (left is negative) and the second gives vertical movement (down is negative).",
+      "explanationEn": "Moving $4$ units left gives $x = -4$, and moving $3$ units down gives $y = -3$. Thus, the coordinates are $(-4, -3)$.",
+      "explanationAr": "التحرك $4$ وحدات لليسار يعطي $x = -4$، والتحرك $3$ وحدات لأسفل يعطي $y = -3$، فتكون الإحداثيات $(-4, -3)$."
+    },
+    {
+      "id": "ch03-q05",
+      "type": "mcq",
+      "topic": "3.1 Introduction to Graphing",
+      "text": "Which ordered pair is a solution of the equation $3x + 4y = 18$?",
+      "options": [
+        "$(1, 4)$",
+        "$(2, 3)$",
+        "$(3, 2)$",
+        "$(4, 2)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Substitute the $x$- and $y$-values of each pair into $3x + 4y = 18$ and check which one gives $18$.",
+      "explanationEn": "For $(2, 3)$: $3(2) + 4(3) = 6 + 12 = 18$, which is true. The other pairs give $19$, $17$, and $20$.",
+      "explanationAr": "بالتعويض بالزوج المرتب $(2, 3)$ نجد: $3(2) + 4(3) = 6 + 12 = 18$ وهي عبارة صحيحة، بينما الأزواج الأخرى لا تحقق المعادلة."
+    },
+    {
+      "id": "ch03-q06",
+      "type": "mcq",
+      "topic": "3.1 Introduction to Graphing",
+      "text": "Find the missing $x$-coordinate so that $(x, -2)$ is a solution of $2x - 5y = 16$.",
+      "options": [
+        "$x = 3$",
+        "$x = 13$",
+        "$x = -3$",
+        "$x = 8$"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute $y = -2$ into $2x - 5y = 16$ and solve for $x$.",
+      "explanationEn": "Substitute $y = -2$: $2x - 5(-2) = 16 \\Rightarrow 2x + 10 = 16 \\Rightarrow 2x = 6 \\Rightarrow x = 3$.",
+      "explanationAr": "نعوض $y = -2$ في المعادلة: $2x - 5(-2) = 16 \\Rightarrow 2x + 10 = 16 \\Rightarrow 2x = 6 \\Rightarrow x = 3$."
+    },
+    {
+      "id": "ch03-q07",
+      "type": "mcq",
+      "topic": "3.2 Graphing Linear Equations",
+      "text": "For the linear equation $y = -\\frac{3}{2}x + 4$, find the value of $y$ when $x = -2$.",
+      "options": [
+        "$1$",
+        "$7$",
+        "$-7$",
+        "$10$"
+      ],
+      "correctIndex": 1,
+      "hint": "Substitute $x = -2$: note that the product of two negative numbers is positive.",
+      "explanationEn": "$y = -\\frac{3}{2}(-2) + 4 = 3 + 4 = 7$.",
+      "explanationAr": "نعوض $x = -2$: $y = -\\frac{3}{2}(-2) + 4 = 3 + 4 = 7$."
+    },
+    {
+      "id": "ch03-q08",
+      "type": "mcq",
+      "topic": "3.2 Graphing Linear Equations",
+      "text": "Which ordered pair lies on the graph of $y = -4x + 5$?",
+      "options": [
+        "$(2, 3)$",
+        "$(-1, 1)$",
+        "$(2, -3)$",
+        "$(0, -5)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Substitute the $x$-value of each option into $-4x + 5$ and see if it equals the given $y$-value.",
+      "explanationEn": "When $x = 2$, $y = -4(2) + 5 = -8 + 5 = -3$. Therefore, $(2, -3)$ lies on the graph.",
+      "explanationAr": "عندما $x = 2$ نجد أن $y = -4(2) + 5 = -8 + 5 = -3$، إذن النقطة $(2, -3)$ تقع على المستقيم."
+    },
+    {
+      "id": "ch03-q09",
+      "type": "mcq",
+      "topic": "3.2 Graphing Linear Equations",
+      "text": "What is the $y$-intercept of the linear equation $y = \\frac{5}{3}x - 7$?",
+      "options": [
+        "$(-7, 0)$",
+        "$(0, -7)$",
+        "$(0, \\frac{5}{3})$",
+        "$(0, 7)$"
+      ],
+      "correctIndex": 1,
+      "hint": "In the form $y = mx + b$, the $y$-intercept is always $(0, b)$.",
+      "explanationEn": "Comparing $y = \\frac{5}{3}x - 7$ with $y = mx + b$, we have $b = -7$, so the $y$-intercept is $(0, -7)$.",
+      "explanationAr": "بمقارنة المعادلة بالصيغة $y = mx + b$ نجد $b = -7$، وبالتالي المقطع الصادي هو $(0, -7)$."
+    },
+    {
+      "id": "ch03-q10",
+      "type": "mcq",
+      "topic": "3.2 Graphing Linear Equations",
+      "text": "Find the $y$-intercept of the linear equation $2x - 3y = 15$.",
+      "options": [
+        "$(0, 5)$",
+        "$(0, -5)$",
+        "$(-5, 0)$",
+        "$(0, 15)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Let $x = 0$ and solve for $y$, or rewrite the equation in the form $y = mx + b$.",
+      "explanationEn": "Set $x = 0$: $2(0) - 3y = 15 \\Rightarrow -3y = 15 \\Rightarrow y = -5$. Thus, the $y$-intercept is $(0, -5)$.",
+      "explanationAr": "نضع $x = 0$ في المعادلة: $-3y = 15 \\Rightarrow y = -5$، فيكون المقطع الصادي $(0, -5)$."
+    },
+    {
+      "id": "ch03-q11",
+      "type": "mcq",
+      "topic": "3.2 Graphing Linear Equations",
+      "text": "Which of the following linear equations has a graph that passes through the origin $(0, 0)$?",
+      "options": [
+        "$y = 3x + 1$",
+        "$2x + y = 4$",
+        "$y = -5x$",
+        "$x = 2$"
+      ],
+      "correctIndex": 2,
+      "hint": "Substitute $x = 0$ and $y = 0$ into each equation to check which one is satisfied.",
+      "explanationEn": "For $y = -5x$, substituting $(0, 0)$ gives $0 = -5(0) = 0$, which is true. None of the other equations is satisfied by $(0, 0)$.",
+      "explanationAr": "عند التعويض بنقطة الأصل $(0, 0)$ في المعادلة $y = -5x$ نحصل على $0 = 0$ وهي صحيحة، بينما بقية المعادلات لا تمر بنقطة الأصل."
+    },
+    {
+      "id": "ch03-q12",
+      "type": "mcq",
+      "topic": "3.2 Graphing Linear Equations",
+      "text": "A repair technician's total charge $C$ (in dollars) for $t$ hours of work is modeled by $C = 35t + 50$. What does the $y$-intercept $(0, 50)$ represent?",
+      "options": [
+        "The technician charges $\\$50$ per hour.",
+        "The fixed service fee is $\\$50$ before any hours of work are added.",
+        "The technician works for $50$ hours.",
+        "The maximum possible bill is $\\$50$."
+      ],
+      "correctIndex": 1,
+      "hint": "The $y$-intercept occurs when $t = 0$ hours.",
+      "explanationEn": "At $t = 0$, $C = 50$. This means there is a fixed base service fee of $\\$50$ even when $0$ hours of work have been performed.",
+      "explanationAr": "المقطع الصادي $(0, 50)$ يمثل التكلفة عندما $t = 0$ ساعة، أي أن رسوم الزيارة الثابتة تساوي $\\$50$ قبل احتساب ساعات العمل."
+    },
+    {
+      "id": "ch03-q13",
+      "type": "mcq",
+      "topic": "3.3 More with Graphing and Intercepts",
+      "text": "To find the $x$-intercept of a linear equation $Ax + By = C$, what should you do?",
+      "options": [
+        "Set $x = 0$ and solve for $y$.",
+        "Set $y = 0$ and solve for $x$.",
+        "Divide $C$ by $B$.",
+        "Set $x = y$ and solve for $x$."
+      ],
+      "correctIndex": 1,
+      "hint": "Every point on the $x$-axis has a $y$-coordinate of $0$.",
+      "explanationEn": "The $x$-intercept is a point $(a, 0)$ on the $x$-axis, so we let $y = 0$ and solve the equation for $x$.",
+      "explanationAr": "المقطع السيني يقع على محور السينات حيث $y = 0$، لذا نضع $y = 0$ ونحل المعادلة لإيجاد قيمة $x$."
+    },
+    {
+      "id": "ch03-q14",
+      "type": "mcq",
+      "topic": "3.3 More with Graphing and Intercepts",
+      "text": "Find the $x$-intercept and $y$-intercept of the line $3x - 4y = 12$.",
+      "options": [
+        "$x$-intercept: $(4, 0)$; $y$-intercept: $(0, -3)$",
+        "$x$-intercept: $(4, 0)$; $y$-intercept: $(0, 3)$",
+        "$x$-intercept: $(-3, 0)$; $y$-intercept: $(0, 4)$",
+        "$x$-intercept: $(-4, 0)$; $y$-intercept: $(0, -3)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Let $y = 0$ to find the $x$-intercept, and let $x = 0$ to find the $y$-intercept.",
+      "explanationEn": "For the $x$-intercept, let $y = 0$: $3x = 12 \\Rightarrow x = 4$, giving $(4, 0)$. For the $y$-intercept, let $x = 0$: $-4y = 12 \\Rightarrow y = -3$, giving $(0, -3)$.",
+      "explanationAr": "للمقطع السيني نضع $y = 0$: $3x = 12 \\Rightarrow x = 4$ أي $(4, 0)$. وللمقطع الصادي نضع $x = 0$: $-4y = 12 \\Rightarrow y = -3$ أي $(0, -3)$."
+    },
+    {
+      "id": "ch03-q15",
+      "type": "mcq",
+      "topic": "3.3 More with Graphing and Intercepts",
+      "text": "Find the $x$-intercept and $y$-intercept of the line $-x + 2y = 6$.",
+      "options": [
+        "$x$-intercept: $(6, 0)$; $y$-intercept: $(0, 3)$",
+        "$x$-intercept: $(-6, 0)$; $y$-intercept: $(0, 3)$",
+        "$x$-intercept: $(3, 0)$; $y$-intercept: $(0, -6)$",
+        "$x$-intercept: $(-6, 0)$; $y$-intercept: $(0, -3)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Watch the negative sign on $-x$ when setting $y = 0$.",
+      "explanationEn": "Let $y = 0$: $-x = 6 \\Rightarrow x = -6$, so the $x$-intercept is $(-6, 0)$. Let $x = 0$: $2y = 6 \\Rightarrow y = 3$, so the $y$-intercept is $(0, 3)$.",
+      "explanationAr": "بوضع $y = 0$ نجد $-x = 6 \\Rightarrow x = -6$ فالمقطع السيني $(-6, 0)$. وبوضع $x = 0$ نجد $2y = 6 \\Rightarrow y = 3$ فالمقطع الصادي $(0, 3)$."
+    },
+    {
+      "id": "ch03-q16",
+      "type": "mcq",
+      "topic": "3.3 More with Graphing and Intercepts",
+      "text": "What are the $x$-intercept and $y$-intercept of the line $y = 5x$?",
+      "options": [
+        "$x$-intercept: $(5, 0)$; $y$-intercept: $(0, 5)$",
+        "$x$-intercept: $(1, 0)$; $y$-intercept: $(0, 5)$",
+        "Both the $x$-intercept and $y$-intercept are $(0, 0)$.",
+        "The line has no intercepts."
+      ],
+      "correctIndex": 2,
+      "hint": "Substitute $x = 0$ and then $y = 0$ into $y = 5x$.",
+      "explanationEn": "When $x = 0$, $y = 5(0) = 0$. When $y = 0$, $5x = 0 \\Rightarrow x = 0$. Thus, both intercepts are the origin $(0, 0)$.",
+      "explanationAr": "عندما $x = 0$ فإن $y = 0$، وعندما $y = 0$ فإن $x = 0$، لذا فإن كلاً من المقطع السيني والصادي هو نقطة الأصل $(0, 0)$."
+    },
+    {
+      "id": "ch03-q17",
+      "type": "mcq",
+      "topic": "3.3 More with Graphing and Intercepts",
+      "text": "Which statement accurately describes the graph of the equation $5y = 20$?",
+      "options": [
+        "A vertical line with $x$-intercept $(4, 0)$",
+        "A horizontal line with $y$-intercept $(0, 4)$",
+        "A horizontal line with $y$-intercept $(0, 20)$",
+        "A slanted line passing through $(0, 0)$ and $(5, 20)$"
+      ],
+      "correctIndex": 1,
+      "hint": "First divide both sides by $5$ to simplify the equation to the form $y = b$.",
+      "explanationEn": "Dividing by $5$ gives $y = 4$. The graph of $y = b$ is a horizontal line parallel to the $x$-axis with $y$-intercept $(0, 4)$.",
+      "explanationAr": "بقسمة الطرفين على $5$ نحصل على $y = 4$، وهو خط أفقي يوازي محور السينات ومقطعه الصادي $(0, 4)$."
+    },
+    {
+      "id": "ch03-q18",
+      "type": "mcq",
+      "topic": "3.3 More with Graphing and Intercepts",
+      "text": "Which statement accurately describes the graph of the equation $6x = -18$?",
+      "options": [
+        "A vertical line with $x$-intercept $(-3, 0)$",
+        "A horizontal line with $y$-intercept $(0, -3)$",
+        "A vertical line with $y$-intercept $(0, -3)$",
+        "A vertical line with $x$-intercept $(3, 0)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Solve for $x$ to write the equation in the form $x = a$.",
+      "explanationEn": "Dividing by $6$ gives $x = -3$. The graph of $x = a$ is a vertical line parallel to the $y$-axis with $x$-intercept $(-3, 0)$.",
+      "explanationAr": "بقسمة الطرفين على $6$ نجد $x = -3$، وهو خط عمودي يوازي محور الصادات ومقطعه السيني $(-3, 0)$."
+    },
+    {
+      "id": "ch03-q19",
+      "type": "mcq",
+      "topic": "3.3 More with Graphing and Intercepts",
+      "text": "Which of the following ordered pairs lies on the vertical line $x = -4$?",
+      "options": [
+        "$(7, -4)$",
+        "$(-4, 7)$",
+        "$(4, -4)$",
+        "$(0, -4)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Every point on the line $x = -4$ must have $-4$ as its FIRST coordinate.",
+      "explanationEn": "The equation $x = -4$ can be written as $x + 0 \\cdot y = -4$, so $x$ must always be $-4$ while $y$ can be any real number. Thus, $(-4, 7)$ is on the line.",
+      "explanationAr": "على الخط العمودي $x = -4$ يجب أن يكون الإحداثي السيني دائماً $-4$ بينما يمكن أن يأخذ $y$ أي قيمة، لذا النقطة $(-4, 7)$ تقع على المستقيم."
+    },
+    {
+      "id": "ch03-q20",
+      "type": "mcq",
+      "topic": "3.4 Slope and Applications",
+      "text": "Find the slope of the line passing through the points $(2, -3)$ and $(6, 5)$.",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$2$",
+        "$-2$",
+        "$\\frac{1}{4}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Use the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+      "explanationEn": "$m = \\frac{5 - (-3)}{6 - 2} = \\frac{5 + 3}{4} = \\frac{8}{4} = 2$.",
+      "explanationAr": "باستخدام قانون الميل: $m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{5 - (-3)}{6 - 2} = \\frac{8}{4} = 2$."
+    },
+    {
+      "id": "ch03-q21",
+      "type": "mcq",
+      "topic": "3.4 Slope and Applications",
+      "text": "Find the slope of the line containing the points $(-3, 7)$ and $(5, 1)$.",
+      "options": [
+        "$\\frac{3}{4}$",
+        "$-\\frac{4}{3}$",
+        "$-\\frac{3}{4}$",
+        "$-3$"
+      ],
+      "correctIndex": 2,
+      "hint": "Compute $\\frac{1 - 7}{5 - (-3)}$ and simplify the fraction.",
+      "explanationEn": "$m = \\frac{1 - 7}{5 - (-3)} = \\frac{-6}{5 + 3} = \\frac{-6}{8} = -\\frac{3}{4}$.",
+      "explanationAr": "نحسب الميل: $m = \\frac{1 - 7}{5 - (-3)} = \\frac{-6}{8} = -\\frac{3}{4}$."
+    },
+    {
+      "id": "ch03-q22",
+      "type": "mcq",
+      "topic": "3.4 Slope and Applications",
+      "text": "Which statement about the slope of a line is TRUE?",
+      "options": [
+        "A line with a negative slope slants upward from left to right.",
+        "A line with a positive slope slants downward from left to right.",
+        "A line with a negative slope slants downward from left to right.",
+        "A vertical line has a slope of $0$."
+      ],
+      "correctIndex": 2,
+      "hint": "Think about how $y$ changes as $x$ increases from left to right.",
+      "explanationEn": "A line with positive slope slants upward from left to right, and a line with negative slope slants downward from left to right. A horizontal line has slope $0$, and a vertical line has undefined slope.",
+      "explanationAr": "المستقيم ذو الميل السالب يميل لأسفل من اليسار إلى اليمين، والمستقيم ذو الميل الموجب يميل لأعلى، والأفقي ميله صفر، والعمودي ميله غير معرّف."
+    },
+    {
+      "id": "ch03-q23",
+      "type": "mcq",
+      "topic": "3.4 Slope and Applications",
+      "text": "Find the slope and $y$-intercept of the line $y = -\\frac{2}{5}x + 3$.",
+      "options": [
+        "Slope $= 3$; $y$-intercept $= (0, -\\frac{2}{5})$",
+        "Slope $= -\\frac{2}{5}$; $y$-intercept $= (0, 3)$",
+        "Slope $= \\frac{2}{5}$; $y$-intercept $= (0, 3)$",
+        "Slope $= -\\frac{2}{5}$; $y$-intercept $= (3, 0)$"
+      ],
+      "correctIndex": 1,
+      "hint": "In $y = mx + b$, $m$ is the slope and $(0, b)$ is the $y$-intercept.",
+      "explanationEn": "The equation is already in slope-intercept form $y = mx + b$ with $m = -\\frac{2}{5}$ and $b = 3$. Thus, the slope is $-\\frac{2}{5}$ and the $y$-intercept is $(0, 3)$.",
+      "explanationAr": "المعادلة مكتوبة بالصيغة $y = mx + b$، ومنها الميل $m = -\\frac{2}{5}$ والمقطع الصادي $(0, 3)$."
+    },
+    {
+      "id": "ch03-q24",
+      "type": "mcq",
+      "topic": "3.4 Slope and Applications",
+      "text": "Find the slope of the line $2x - 5y = 10$.",
+      "options": [
+        "$-\\frac{2}{5}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{5}{2}$",
+        "$-2$"
+      ],
+      "correctIndex": 1,
+      "hint": "Solve the equation for $y$ to put it into the form $y = mx + b$, then read the coefficient of $x$.",
+      "explanationEn": "Subtract $2x$: $-5y = -2x + 10$. Divide by $-5$: $y = \\frac{2}{5}x - 2$. The coefficient of $x$ is the slope, $m = \\frac{2}{5}$.",
+      "explanationAr": "نحل المعادلة بالنسبة لـ $y$: $-5y = -2x + 10 \\Rightarrow y = \\frac{2}{5}x - 2$. إذن الميل هو معامل $x$ ويساوي $\\frac{2}{5}$."
+    },
+    {
+      "id": "ch03-q25",
+      "type": "mcq",
+      "topic": "3.4 Slope and Applications",
+      "text": "Find the slope of the line $y = -5y + 12$.",
+      "options": [
+        "$-5$",
+        "$2$",
+        "$0$",
+        "Undefined"
+      ],
+      "correctIndex": 2,
+      "hint": "Collect like terms to simplify the equation first, then identify whether the line is horizontal or vertical.",
+      "explanationEn": "Add $5y$ to both sides: $6y = 12 \\Rightarrow y = 2$. Because $y = 2$ is a horizontal line, its slope is $m = 0$.",
+      "explanationAr": "بإضافة $5y$ للطرفين نجد $6y = 12 \\Rightarrow y = 2$. وهذا خط أفقي، وبالتالي ميله يساوي $0$."
+    },
+    {
+      "id": "ch03-q26",
+      "type": "mcq",
+      "topic": "3.4 Slope and Applications",
+      "text": "Find the slope of the line $6x = 4x - 8$.",
+      "options": [
+        "$0$",
+        "$-4$",
+        "$2$",
+        "Undefined"
+      ],
+      "correctIndex": 3,
+      "hint": "Simplify the equation for $x$ first. What is the slope of a vertical line $x = a$?",
+      "explanationEn": "Subtract $4x$ from both sides: $2x = -8 \\Rightarrow x = -4$. Because $x = -4$ is a vertical line, its slope is undefined.",
+      "explanationAr": "بطرح $4x$ من الطرفين نجد $2x = -8 \\Rightarrow x = -4$. وهذا خط عمودي، وبالتالي ميله غير معرّف (Undefined)."
+    },
+    {
+      "id": "ch03-q27",
+      "type": "mcq",
+      "topic": "3.4 Slope and Applications",
+      "text": "A wheelchair ramp rises $1.5\\text{ ft}$ vertically over a horizontal run of $18\\text{ ft}$. What is the slope of the ramp as a simplified fraction?",
+      "options": [
+        "$\\frac{1}{12}$",
+        "$\\frac{1}{15}$",
+        "$12$",
+        "$\\frac{3}{20}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Recall that $\\text{slope} = \\frac{\\text{rise}}{\\text{run}}$.",
+      "explanationEn": "$m = \\frac{\\text{rise}}{\\text{run}} = \\frac{1.5}{18} = \\frac{15}{180} = \\frac{1}{12}$.",
+      "explanationAr": "الميل يساوي الارتفاع الرأسي مقسوماً على المسافة الأفقية: $m = \\frac{1.5}{18} = \\frac{15}{180} = \\frac{1}{12}$."
+    }
+  ]
+}

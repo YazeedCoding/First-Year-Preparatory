@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "subjects": [
+    {
+      "id": "math001",
+      "code": "MATH001",
+      "titleEn": "Fundamentals of Mathematics",
+      "titleAr": "أساسيات الرياضيات",
+      "descriptionAr": "تغطية شاملة لجميع فصول أساسيات الرياضيات التسعة من كتاب المقرر مع حلول مشروحة بالإنجليزية والعربية.",
+      "language": "en",
+      "bilingualExplanations": true,
+      "accent": "#2563eb",
+      "icon": "math",
+      "quizzes": [
+        { "id": "math001-ch01", "file": "data/quizzes/math001/ch01.json" },
+        { "id": "math001-ch02", "file": "data/quizzes/math001/ch02.json" },
+        { "id": "math001-ch03", "file": "data/quizzes/math001/ch03.json" },
+        { "id": "math001-ch04", "file": "data/quizzes/math001/ch04.json" },
+        { "id": "math001-ch05", "file": "data/quizzes/math001/ch05.json" },
+        { "id": "math001-ch06", "file": "data/quizzes/math001/ch06.json" },
+        { "id": "math001-ch07", "file": "data/quizzes/math001/ch07.json" },
+        { "id": "math001-ch08", "file": "data/quizzes/math001/ch08.json" },
+        { "id": "math001-ch09", "file": "data/quizzes/math001/ch09.json" }
+      ]
+    },
+    {
+      "id": "cs001",
+      "code": "CS001",
+      "titleEn": "Computer & AI Essentials",
+      "titleAr": "أساسيات الحاسب والذكاء الاصطناعي",
+      "descriptionAr": "مفاهيم الحاسب الآلي، أنظمة العد، الشبكات، ومبادئ الذكاء الاصطناعي وتعلم الآلة بأسئلة إنجليزية وشرح ثنائي اللغة.",
+      "language": "en",
+      "bilingualExplanations": true,
+      "accent": "#7c3aed",
+      "icon": "cs",
+      "quizzes": [
+        { "id": "cs001-ch01", "file": "data/quizzes/cs001/sample-quiz.json" }
+      ]
+    },
+    {
+      "id": "comm001",
+      "code": "COMM001",
+      "titleEn": "Communication Skills",
+      "titleAr": "مهارات الاتصال",
+      "descriptionAr": "عناصر عملية الاتصال، الاتصال اللفظي وغير اللفظي، مهارات الإنصات الفعّال، وبناء العلاقات المهنية.",
+      "language": "ar",
+      "bilingualExplanations": false,
+      "accent": "#4f46e5",
+      "icon": "comm",
+      "quizzes": [
+        { "id": "comm001-ch01", "file": "data/quizzes/comm001/sample-quiz.json" }
+      ]
+    },
+    {
+      "id": "ci001",
+      "code": "CI001",
+      "titleEn": "Academic Skills",
+      "titleAr": "المهارات الأكاديمية",
+      "descriptionAr": "إدارة الوقت الجامعي، استراتيجيات المذاكرة الفعّالة، البحث العلمي، التلخيص، وتجنب الانتحال الأكاديمي.",
+      "language": "ar",
+      "bilingualExplanations": false,
+      "accent": "#0284c7",
+      "icon": "academic",
+      "quizzes": [
+        { "id": "ci001-ch01", "file": "data/quizzes/ci001/sample-quiz.json" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "cs001-ch01",
+  "subjectId": "cs001",
+  "chapterNumber": 1,
+  "titleEn": "Chapter 1: Computer Systems & AI Fundamentals",
+  "titleAr": "الفصل الأول: أساسيات أنظمة الحاسب والذكاء الاصطناعي",
+  "description": "اختبار تدريبي يغطي مكونات الحاسب الأساسية، أنظمة العد، والمفاهيم التمهيدية للذكاء الاصطناعي.",
+  "language": "en",
+  "timeLimitMinutes": 15,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "cs01-q01",
+      "type": "mcq",
+      "topic": "Computer Hardware",
+      "text": "Which component of a computer is responsible for fetching, decoding, and executing instructions?",
+      "options": [
+        "RAM (Random Access Memory)",
+        "CPU (Central Processing Unit)",
+        "SSD (Solid State Drive)",
+        "NIC (Network Interface Card)"
+      ],
+      "correctIndex": 1,
+      "hint": "It is often called the 'brain' of the computer.",
+      "explanationEn": "The CPU (Central Processing Unit) performs the fetch-decode-execute cycle for program instructions.",
+      "explanationAr": "وحدة المعالجة المركزية (CPU) هي المسؤولة عن جلب التعليمات وفك تشفيرها وتنفيذها."
+    },
+    {
+      "id": "cs01-q02",
+      "type": "mcq",
+      "topic": "Memory Types",
+      "text": "Which of the following is volatile memory that loses its contents when power is turned off?",
+      "options": ["ROM", "SSD", "RAM", "Flash Drive"],
+      "correctIndex": 2,
+      "hint": "Think of the working memory used while programs are actively running.",
+      "explanationEn": "RAM (Random Access Memory) is volatile memory; its data is erased once power is removed.",
+      "explanationAr": "ذاكرة الوصول العشوائي (RAM) ذاكرة متطايرة تفقد بياناتها بمجرد انقطاع التيار الكهربائي."
+    },
+    {
+      "id": "cs01-q03",
+      "type": "mcq",
+      "topic": "Number Systems",
+      "text": "What is the decimal equivalent of the binary number $(10110)_2$?",
+      "options": ["20", "22", "24", "26"],
+      "correctIndex": 1,
+      "hint": "Add the powers of 2 where the bit is 1: $16 + 4 + 2$.",
+      "explanationEn": "$(10110)_2 = 1\\cdot 2^4 + 0\\cdot 2^3 + 1\\cdot 2^2 + 1\\cdot 2^1 + 0\\cdot 2^0 = 16 + 4 + 2 = 22$.",
+      "explanationAr": "نحول من الثنائي للعشري بجمع قوى العدد 2 للخانات التي تحتوي على 1: $16 + 4 + 2 = 22$."
+    },
+    {
+      "id": "cs01-q04",
+      "type": "mcq",
+      "topic": "AI Concepts",
+      "text": "Which branch of Artificial Intelligence focuses on algorithms that learn patterns from data without being explicitly programmed for every rule?",
+      "options": [
+        "Database Normalization",
+        "Machine Learning",
+        "Disk Fragmentation",
+        "Hardware Virtualization"
+      ],
+      "correctIndex": 1,
+      "hint": "Its name directly reflects machines learning from examples.",
+      "explanationEn": "Machine Learning (ML) is a subfield of AI that enables systems to learn patterns and make predictions from data.",
+      "explanationAr": "تعلّم الآلة (Machine Learning) هو فرع من الذكاء الاصطناعي يمكّن الأنظمة من التعلّم من البيانات واكتشاف الأنماط تلقائياً."
+    },
+    {
+      "id": "cs01-q05",
+      "type": "mcq",
+      "topic": "Machine Learning Types",
+      "text": "Training a spam email classifier using a dataset of emails already labeled as 'Spam' or 'Not Spam' is an example of:",
+      "options": [
+        "Unsupervised Learning",
+        "Supervised Learning",
+        "Reinforcement Learning",
+        "Manual Rule Indexing"
+      ],
+      "correctIndex": 1,
+      "hint": "Notice that the training data already has labeled answers.",
+      "explanationEn": "Supervised Learning trains a model on labeled input-output pairs (e.g., emails labeled Spam or Not Spam).",
+      "explanationAr": "التعلّم الخاضع للإشراف (Supervised Learning) يعتمد على تدريب النموذج باستخدام بيانات مُصنّفة مسبقاً."
+    },
+    {
+      "id": "cs01-q06",
+      "type": "mcq",
+      "topic": "Data Units",
+      "text": "How many bits make up 1 Byte?",
+      "options": ["4 bits", "8 bits", "16 bits", "1024 bits"],
+      "correctIndex": 1,
+      "hint": "Standard ASCII characters each occupy 1 byte.",
+      "explanationEn": "1 Byte equals exactly 8 bits.",
+      "explanationAr": "البايت الواحد (1 Byte) يساوي تماماً 8 بت (bits)."
+    }
+  ]
+}
