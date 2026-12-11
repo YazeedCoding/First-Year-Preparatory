@@ -20,7 +20,8 @@
         { "id": "math001-ch06", "file": "data/quizzes/math001/ch06.json" },
         { "id": "math001-ch07", "file": "data/quizzes/math001/ch07.json" },
         { "id": "math001-ch08", "file": "data/quizzes/math001/ch08.json" },
-        { "id": "math001-ch09", "file": "data/quizzes/math001/ch09.json" }
+        { "id": "math001-ch09", "file": "data/quizzes/math001/ch09.json" },
+        { "id": "math001-worksheets", "file": "data/quizzes/math001/all-worksheets.json" }
       ]
     },
     {

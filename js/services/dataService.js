@@ -87,6 +87,7 @@ class DataService {
             id: quiz.id,
             subjectId,
             chapterNumber: quiz.chapterNumber ?? null,
+            badgeLabel: quiz.badgeLabel || null,
             titleEn: quiz.titleEn || '',
             titleAr: quiz.titleAr || quiz.title || quiz.id,
             description: quiz.description || '',

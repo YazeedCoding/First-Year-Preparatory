@@ -35,7 +35,7 @@ export function renderSubjectView(container, subject, quizzesMeta, { onStartQuiz
   const quizCardsHtml = quizzesMeta
     .map((q) => {
       const stat = storageService.getQuizStat(q.id);
-      const chapterTag = q.chapterNumber ? `الفصل ${q.chapterNumber}` : 'اختبار تدريبي';
+      const chapterTag = q.chapterNumber ? `الفصل ${q.chapterNumber}` : (q.badgeLabel || 'اختبار تدريبي');
       const bestScoreHtml = stat
         ? `<span class="best-score-pill">أفضل درجة: ${stat.bestScore}%</span>`
         : '';

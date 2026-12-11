@@ -1,0 +1,2113 @@
+{
+  "id": "math001-worksheets",
+  "subjectId": "math001",
+  "chapterNumber": null,
+  "badgeLabel": "أوراق العمل",
+  "titleEn": "All Worksheet Quiz",
+  "titleAr": "اختبار جميع أوراق العمل (الفصول 1–9)",
+  "description": "تجميع شامل لجميع أسئلة أوراق العمل الرسمية للفصول التسعة مع الإجابات المدقّقة والشرح بالإنجليزية والعربية.",
+  "language": "en",
+  "timeLimitMinutes": 60,
+  "passScore": 60,
+  "tier": "free",
+  "questions": [
+    {
+      "id": "ws-ch01-q01",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Evaluate $\\frac{2c}{a}$ for $a = 8$ and $c = 15$.",
+      "options": [
+        "$\\frac{15}{4}$",
+        "$\\frac{215}{8}$",
+        "$\\frac{16}{15}$",
+        "$\\frac{17}{8}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute $a = 8$ and $c = 15$ into the fraction, then simplify by dividing numerator and denominator by $2$.",
+      "explanationEn": "Substitute $a = 8$ and $c = 15$ into $\\frac{2c}{a}$: $\\frac{2(15)}{8} = \\frac{30}{8}$. Dividing both numerator and denominator by $2$ gives $\\frac{15}{4}$.",
+      "explanationAr": "نعوض عن $a = 8$ و $c = 15$ في العبارة $\\frac{2c}{a}$ فنحصل على $\\frac{2 \\cdot 15}{8} = \\frac{30}{8}$. بتبسيط الكسر بقسمة البسط والمقام على $2$ ينتج $\\frac{15}{4}$."
+    },
+    {
+      "id": "ws-ch01-q02",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Translate to an algebraic expression: The product of $8$ and some number $n$.",
+      "options": [
+        "$8 + n$",
+        "$8n$",
+        "$\\frac{n}{8}$",
+        "$8 - n$"
+      ],
+      "correctIndex": 1,
+      "hint": "The keyword \"product\" indicates multiplication.",
+      "explanationEn": "The word \"product\" means multiplication. Multiplying $8$ and a number $n$ gives $8n$.",
+      "explanationAr": "كلمة \"product\" تعني حاصل الضرب، وبالتالي فإن حاصل ضرب العدد $8$ في عدد ما $n$ هو $8n$."
+    },
+    {
+      "id": "ws-ch01-q03",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Which inequality has the same meaning as $x \\ge -3$?",
+      "options": [
+        "$x > -3$",
+        "$3 \\le -x$",
+        "$x = -3$",
+        "$-3 \\le x$"
+      ],
+      "correctIndex": 3,
+      "hint": "Reversing the two sides of an inequality also reverses the inequality symbol.",
+      "explanationEn": "The inequality $x \\ge -3$ states that $x$ is greater than or equal to $-3$, which is equivalent to saying $-3$ is less than or equal to $x$, i.e., $-3 \\le x$.",
+      "explanationAr": "المتباينة $x \\ge -3$ تعني أن $x$ أكبر من أو يساوي $-3$، وهذا يكافئ القول بأن $-3$ أصغر من أو يساوي $x$، أي $-3 \\le x$."
+    },
+    {
+      "id": "ws-ch01-q04",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Find the absolute value: $|-0.9|$.",
+      "options": [
+        "$-\\frac{10}{9}$",
+        "$-0.9$",
+        "$\\frac{10}{9}$",
+        "$0.9$"
+      ],
+      "correctIndex": 3,
+      "hint": "The absolute value of any nonzero real number is always positive.",
+      "explanationEn": "The absolute value of a number is its distance from $0$ on the number line, which is always nonnegative. Therefore, $|-0.9| = 0.9$.",
+      "explanationAr": "القيمة المطلقة لأي عدد هي مسافته عن الصفر على خط الأعداد وتكون دائماً غير سالبة، لذا $|-0.9| = 0.9$."
+    },
+    {
+      "id": "ws-ch01-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Find the reciprocal of $-6$.",
+      "options": [
+        "$-\\frac{1}{6}$",
+        "$6$",
+        "$\\frac{1}{6}$",
+        "$36$"
+      ],
+      "correctIndex": 0,
+      "hint": "The reciprocal of a nonzero number $a$ is $\\frac{1}{a}$, keeping the same sign.",
+      "explanationEn": "Two numbers are reciprocals if their product is $1$. Since $(-6) \\cdot \\left(-\\frac{1}{6}\\right) = 1$, the reciprocal of $-6$ is $-\\frac{1}{6}$.",
+      "explanationAr": "مقلوب العدد غير الصفري هو العدد الذي إذا ضُرب فيه كان الناتج $1$ (مع الحفاظ على الإشارة). إذن مقلوب $-6$ هو $-\\frac{1}{6}$."
+    },
+    {
+      "id": "ws-ch01-q06",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Simplify: $8x - (12x + 3)$.",
+      "options": [
+        "$-4x + 3$",
+        "$-4x - 3$",
+        "$-96x - 3$",
+        "$-20x - 3$"
+      ],
+      "correctIndex": 1,
+      "hint": "Distribute the minus sign to both terms inside the parentheses before combining like terms.",
+      "explanationEn": "Distribute the negative sign: $8x - (12x + 3) = 8x - 12x - 3$. Combining the like terms $8x - 12x = -4x$ gives $-4x - 3$.",
+      "explanationAr": "نوزع الإشارة السالبة على ما بداخل القوسين: $8x - 12x - 3$. ثم نجمع الحدود المتشابهة $8x - 12x = -4x$ فنحصل على $-4x - 3$."
+    },
+    {
+      "id": "ws-ch01-q07",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Simplify: $3^3 - 4\\left[2 - (-3 + 6) \\cdot 2\\right]$.",
+      "options": [
+        "$25$",
+        "$-92$",
+        "$43$",
+        "$-41$"
+      ],
+      "correctIndex": 2,
+      "hint": "Follow the order of operations: innermost parentheses first, then multiplication, then brackets, exponents, and finally subtraction.",
+      "explanationEn": "Evaluate innermost parentheses: $-3 + 6 = 3$. Multiply: $3 \\cdot 2 = 6$. Simplify brackets: $2 - 6 = -4$. Evaluate the exponent: $3^3 = 27$. Finally, $27 - 4(-4) = 27 + 16 = 43$.",
+      "explanationAr": "نبدأ بالقوس الداخلي: $-3 + 6 = 3$، ثم الضرب: $3 \\cdot 2 = 6$، ثم القوس الخارجي: $2 - 6 = -4$. نحسب الأس $3^3 = 27$، وأخيراً $27 - 4(-4) = 27 + 16 = 43$."
+    },
+    {
+      "id": "ws-ch01-q08",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Simplify: $-200 \\div 2 + 60 \\div (-30)$.",
+      "options": [
+        "$-102$",
+        "$\\frac{4}{3}$",
+        "$-70$",
+        "$\\frac{10}{93}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Perform both divisions first, then add the results.",
+      "explanationEn": "Following the order of operations, divide first: $-200 \\div 2 = -100$ and $60 \\div (-30) = -2$. Then add: $-100 + (-2) = -102$.",
+      "explanationAr": "بحسب أولوية العمليات ننفذ القسمة أولاً: $-200 \\div 2 = -100$ و $60 \\div (-30) = -2$. ثم نجمع الناتجين: $-100 + (-2) = -102$."
+    },
+    {
+      "id": "ws-ch01-q09",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Multiply: $-4(y - 5)$.",
+      "options": [
+        "$-4y + 5$",
+        "$-4y + 20$",
+        "$-4y - 5$",
+        "$-4y - 20$"
+      ],
+      "correctIndex": 1,
+      "hint": "Use the distributive property and remember that a negative times a negative is positive.",
+      "explanationEn": "Apply the distributive property: $-4(y - 5) = (-4)(y) + (-4)(-5) = -4y + 20$.",
+      "explanationAr": "باستخدام خاصية التوزيع: $-4(y - 5) = (-4)(y) + (-4)(-5) = -4y + 20$."
+    },
+    {
+      "id": "ws-ch01-q10",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Simplify: $4a - \\{8a - [5a - (12a - 15a)]\\}$.",
+      "options": [
+        "$-4a$",
+        "$-2a$",
+        "$-36a$",
+        "$4a$"
+      ],
+      "correctIndex": 3,
+      "hint": "Work from the innermost grouping symbols outward.",
+      "explanationEn": "Simplify from the inside out: $12a - 15a = -3a$. Then $5a - (-3a) = 5a + 3a = 8a$. Next, $8a - 8a = 0$. Finally, $4a - 0 = 4a$.",
+      "explanationAr": "نبسط من الداخل إلى الخارج: $12a - 15a = -3a$، ثم $5a - (-3a) = 5a + 3a = 8a$، ثم $8a - 8a = 0$، وأخيراً $4a - 0 = 4a$."
+    },
+    {
+      "id": "ws-ch01-q11",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "The value of the expression $10x - y$ when $x = 2$ and $y = 14$ is equal to:",
+      "options": [
+        "$61$",
+        "$6$",
+        "$16$",
+        "$36$"
+      ],
+      "correctIndex": 1,
+      "hint": "Replace $x$ with $2$ and $y$ with $14$, then multiply before subtracting.",
+      "explanationEn": "Substitute $x = 2$ and $y = 14$ into $10x - y$: $10(2) - 14 = 20 - 14 = 6$.",
+      "explanationAr": "نعوض عن $x = 2$ و $y = 14$ في العبارة $10x - y$: نحصل على $10(2) - 14 = 20 - 14 = 6$."
+    },
+    {
+      "id": "ws-ch01-q12",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "The translation of \"Twice a number increased by five\" is:",
+      "options": [
+        "$2x + 5$",
+        "$2x^5$",
+        "$x + 10$",
+        "$2x - 5$"
+      ],
+      "correctIndex": 0,
+      "hint": "\"Twice a number\" is $2x$, and \"increased by five\" means add $5$.",
+      "explanationEn": "\"Twice a number\" translates to $2x$, and \"increased by five\" translates to $+ 5$. Putting them together gives $2x + 5$.",
+      "explanationAr": "عبارة \"ضعف عدد\" تترجم إلى $2x$، وعبارة \"مضافاً إليه خمسة\" تعني $+ 5$، فتصبح العبارة $2x + 5$."
+    },
+    {
+      "id": "ws-ch01-q13",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "The simplification of $-|-8|$ is:",
+      "options": [
+        "$-\\frac{1}{8}$",
+        "$8$",
+        "$\\frac{1}{8}$",
+        "$-8$"
+      ],
+      "correctIndex": 3,
+      "hint": "Evaluate the absolute value $|-8|$ first, then apply the negative sign in front.",
+      "explanationEn": "First evaluate $|-8| = 8$. The negative sign outside the absolute value bars remains, so $-|-8| = -(8) = -8$.",
+      "explanationAr": "نحسب القيمة المطلقة أولاً $|-8| = 8$، وتبقى الإشارة السالبة خارج القيمة المطلقة كما هي، فيكون الناتج $-8$."
+    },
+    {
+      "id": "ws-ch01-q14",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "The opposite of $-\\frac{5}{3}$ is:",
+      "options": [
+        "$-\\frac{3}{5}$",
+        "$-\\frac{5}{3}$",
+        "$\\frac{5}{3}$",
+        "$\\frac{3}{5}$"
+      ],
+      "correctIndex": 2,
+      "hint": "The opposite (additive inverse) of a number has the opposite sign and the same magnitude.",
+      "explanationEn": "The opposite of a number $x$ is $-x$. Thus, the opposite of $-\\frac{5}{3}$ is $-\\left(-\\frac{5}{3}\\right) = \\frac{5}{3}$.",
+      "explanationAr": "معكوس العدد (المعكوس الجمعي) هو نفس العدد بعكس الإشارة، لذا فإن معكوس $-\\frac{5}{3}$ هو $\\frac{5}{3}$."
+    },
+    {
+      "id": "ws-ch01-q15",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "The reciprocal of $y - 4$ (for $y \\neq 4$) is:",
+      "options": [
+        "$-y + 4$",
+        "$\\frac{1}{y - 4}$",
+        "$y + 4$",
+        "$\\frac{1}{y + 4}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Flip the expression $\\frac{y - 4}{1}$ to find its reciprocal.",
+      "explanationEn": "The reciprocal of a nonzero expression $A$ is $\\frac{1}{A}$. Therefore, the reciprocal of $y - 4$ is $\\frac{1}{y - 4}$.",
+      "explanationAr": "مقلوب أي مقدار غير صفري هو $1$ مقسوماً على ذلك المقدار، وبالتالي مقلوب $y - 4$ هو $\\frac{1}{y - 4}$."
+    },
+    {
+      "id": "ws-ch01-q16",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "If $\\frac{a}{b}$ is a rational number, then the conditions on $a$ and $b$ are:",
+      "options": [
+        "$a > 0$ and $b > 0$",
+        "$a \\neq 0$ and $b \\neq 0$",
+        "$a > 0$ and $b \\neq 0$",
+        "$a, b \\in \\mathbb{Z}$ and $b \\neq 0$"
+      ],
+      "correctIndex": 3,
+      "hint": "Recall the definition of a rational number: a ratio of two integers with a nonzero denominator.",
+      "explanationEn": "By definition, a rational number is any number that can be written as $\\frac{a}{b}$ where both $a$ and $b$ are integers ($a, b \\in \\mathbb{Z}$) and the denominator $b \\neq 0$.",
+      "explanationAr": "بحسب التعريف، العدد النسبي هو أي عدد يمكن كتابته على الصورة $\\frac{a}{b}$ بحيث يكون كل من $a$ و $b$ عدداً صحيحاً ($a, b \\in \\mathbb{Z}$) والمقام $b \\neq 0$."
+    },
+    {
+      "id": "ws-ch01-q17",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Simplify: $10x - 3(2x - 1) - 6$.",
+      "options": [
+        "$4x - 3$",
+        "$4x - 9$",
+        "$4x + 3$",
+        "$16x - 3$"
+      ],
+      "correctIndex": 0,
+      "hint": "Distribute $-3$ over $(2x - 1)$ first, then combine like terms.",
+      "explanationEn": "Distribute $-3$: $10x - 3(2x - 1) - 6 = 10x - 6x + 3 - 6$. Combine like terms: $(10x - 6x) + (3 - 6) = 4x - 3$.",
+      "explanationAr": "نوزع $-3$ على القوس: $10x - 6x + 3 - 6$. ثم نجمع الحدود المتشابهة: $(10x - 6x) + (3 - 6) = 4x - 3$."
+    },
+    {
+      "id": "ws-ch01-q18",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Simplify: $2 \\cdot 6 \\div 4 \\cdot 2$.",
+      "options": [
+        "$6$",
+        "$1.5$",
+        "$3$",
+        "$24$"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiplication and division have equal precedence, so evaluate strictly from left to right.",
+      "explanationEn": "Perform multiplication and division from left to right: $2 \\cdot 6 = 12$, then $12 \\div 4 = 3$, and finally $3 \\cdot 2 = 6$.",
+      "explanationAr": "للضرب والقسمة نفس الأولوية لذا ننفذهما من اليسار إلى اليمين: $2 \\cdot 6 = 12$، ثم $12 \\div 4 = 3$، وأخيراً $3 \\cdot 2 = 6$."
+    },
+    {
+      "id": "ws-ch01-q19",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 1",
+      "text": "Simplify: $4 + 2 - 5 + 1$.",
+      "options": [
+        "$2$",
+        "$0$",
+        "$12$",
+        "$-2$"
+      ],
+      "correctIndex": 0,
+      "hint": "Evaluate addition and subtraction from left to right.",
+      "explanationEn": "Work from left to right: $4 + 2 = 6$, then $6 - 5 = 1$, and finally $1 + 1 = 2$.",
+      "explanationAr": "ننفذ الجمع والطرح من اليسار إلى اليمين: $4 + 2 = 6$، ثم $6 - 5 = 1$، وأخيراً $1 + 1 = 2$."
+    },
+    {
+      "id": "ws-ch02-q01",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "Solve: $-\\frac{3}{8}x = 24$.",
+      "options": [
+        "$64$",
+        "$-9$",
+        "$9$",
+        "$-64$"
+      ],
+      "correctIndex": 3,
+      "hint": "Multiply both sides by the reciprocal of $-\\frac{3}{8}$, which is $-\\frac{8}{3}$.",
+      "explanationEn": "Multiply both sides by $-\\frac{8}{3}$: $x = 24 \\cdot \\left(-\\frac{8}{3}\\right) = 8 \\cdot (-8) = -64$.",
+      "explanationAr": "نضرب الطرفين في مقلوب $-\\frac{3}{8}$ وهو $-\\frac{8}{3}$: فنحصل على $x = 24 \\cdot \\left(-\\frac{8}{3}\\right) = 8 \\cdot (-8) = -64$."
+    },
+    {
+      "id": "ws-ch02-q02",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "Solve: $4x + 3 > 5x - 9$.",
+      "options": [
+        "$\\{x \\mid x < 12\\}$",
+        "$\\{x \\mid x < 6\\}$",
+        "$\\{x \\mid x > 12\\}$",
+        "$\\{x \\mid x > 6\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Collect $x$-terms on one side and constants on the other; remember to reverse the inequality sign if you divide by a negative number.",
+      "explanationEn": "Subtract $5x$ and $3$ from both sides: $4x - 5x > -9 - 3$, which gives $-x > -12$. Dividing both sides by $-1$ reverses the inequality sign, yielding $x < 12$, or $\\{x \\mid x < 12\\}$.",
+      "explanationAr": "ننقل المتغيرات إلى طرف والثوابت إلى الطرف الآخر: $4x - 5x > -9 - 3$ أي $-x > -12$. بقسمة الطرفين على $-1$ تنقلب إشارة المتباينة فنحصل على $x < 12$، أي $\\{x \\mid x < 12\\}$."
+    },
+    {
+      "id": "ws-ch02-q03",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "Solve: $3x + 4(3 + 2x) = 11x - 12$.",
+      "options": [
+        "All real numbers",
+        "$4$",
+        "$\\frac{19}{6}$",
+        "No solution"
+      ],
+      "correctIndex": 3,
+      "hint": "Distribute $4$ and combine like terms on the left side.",
+      "explanationEn": "Distribute $4$: $3x + 12 + 8x = 11x - 12$, which simplifies to $11x + 12 = 11x - 12$. Subtracting $11x$ from both sides gives $12 = -12$, a contradiction. Therefore, the equation has no solution.",
+      "explanationAr": "نوزع $4$ على القوس: $3x + 12 + 8x = 11x - 12$، وبعد جمع الحدود المتشابهة يصبح $11x + 12 = 11x - 12$. بطرح $11x$ من الطرفين ينتج $12 = -12$ وهذا تناقض، إذن لا يوجد حل للمعادلة."
+    },
+    {
+      "id": "ws-ch02-q04",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "$35$ is what percent of $560$?",
+      "options": [
+        "$62.5\\%$",
+        "$16\\%$",
+        "$6.25\\%$",
+        "$8.5\\%$"
+      ],
+      "correctIndex": 2,
+      "hint": "Set up the equation $35 = \\frac{p}{100} \\cdot 560$ and solve for $p$.",
+      "explanationEn": "Divide $35$ by $560$: $\\frac{35}{560} = \\frac{1}{16} = 0.0625$. Converting to a percentage by multiplying by $100\\%$ gives $6.25\\%$.",
+      "explanationAr": "نقسم $35$ على $560$: $\\frac{35}{560} = \\frac{1}{16} = 0.0625$. ولتحويل الناتج إلى نسبة مئوية نضربه في $100\\%$ فنحصل على $6.25\\%$."
+    },
+    {
+      "id": "ws-ch02-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "Solve $p = ax + by + c$ for $b$.",
+      "options": [
+        "$b = \\frac{ax + c - p}{y}$",
+        "$b = y(p - ax - c)$",
+        "$b = \\frac{p}{b} - ax - c$",
+        "$b = \\frac{p - ax - c}{y}$"
+      ],
+      "correctIndex": 3,
+      "hint": "Isolate the term $by$ first by subtracting $ax$ and $c$ from both sides, then divide by $y$.",
+      "explanationEn": "Subtract $ax$ and $c$ from both sides: $p - ax - c = by$. Then divide both sides by $y$ (assuming $y \\neq 0$) to obtain $b = \\frac{p - ax - c}{y}$.",
+      "explanationAr": "نطرح $ax$ و $c$ من الطرفين لعزل $by$: فنحصل على $p - ax - c = by$. ثم نقسم الطرفين على $y$ فنحصل على $b = \\frac{p - ax - c}{y}$."
+    },
+    {
+      "id": "ws-ch02-q06",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "Translate to an inequality: \"Six more than a number $n$ is less than $21$.\"",
+      "options": [
+        "$6 < n + 21$",
+        "$6 + n < 21$",
+        "$6 + n > 21$",
+        "$6 + n - 21$"
+      ],
+      "correctIndex": 1,
+      "hint": "\"Six more than a number\" means $6 + n$, and \"is less than\" translates to $<$.",
+      "explanationEn": "\"Six more than a number $n$\" is $6 + n$, and \"is less than $21$\" is $< 21$. Combining them yields $6 + n < 21$.",
+      "explanationAr": "عبارة \"أكثر من عدد بمقدار ستة\" تترجم إلى $6 + n$، وعبارة \"أصغر من $21$\" تعني $< 21$، فتكون المتباينة $6 + n < 21$."
+    },
+    {
+      "id": "ws-ch02-q07",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "Translate to an inequality: \"The cost $c$ is no more than $500$ dollars.\"",
+      "options": [
+        "$c < 500$",
+        "$c > 500$",
+        "$c \\le 500$",
+        "$c \\ge 500$"
+      ],
+      "correctIndex": 2,
+      "hint": "\"No more than\" means the value can be equal to or less than the given number.",
+      "explanationEn": "\"No more than $500$\" means the cost $c$ is less than or equal to $500$, which is written as $c \\le 500$.",
+      "explanationAr": "عبارة \"لا تزيد على $500$\" تعني أن التكلفة $c$ أصغر من أو تساوي $500$، وتُكتب $c \\le 500$."
+    },
+    {
+      "id": "ws-ch02-q08",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "Which of the following numbers is included in the graph of $3x + 8 > -2x - 16$?",
+      "options": [
+        "$-5$",
+        "$-6$",
+        "$-4$",
+        "$-20$"
+      ],
+      "correctIndex": 2,
+      "hint": "Solve the inequality for $x$ first, then check which option satisfies the resulting condition.",
+      "explanationEn": "Add $2x$ and subtract $8$ from both sides: $5x > -24$, so $x > -\\frac{24}{5} = -4.8$. Among the given options, only $-4$ is greater than $-4.8$.",
+      "explanationAr": "بإضافة $2x$ وطرح $8$ من الطرفين نحصل على $5x > -24$، وبقسمة الطرفين على $5$ ينتج $x > -4.8$. من بين الخيارات المعطاة، العدد الوحيد الأكبر من $-4.8$ هو $-4$."
+    },
+    {
+      "id": "ws-ch02-q09",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 2",
+      "text": "Solve: $\\frac{2}{3}\\left(9x - \\frac{3}{8}\\right) - \\frac{1}{3} = \\frac{2}{3}$.",
+      "options": [
+        "$\\frac{11}{72}$",
+        "$\\frac{5}{24}$",
+        "$\\frac{25}{216}$",
+        "$\\frac{1}{8}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Distribute $\\frac{2}{3}$ across the parentheses, then isolate $x$.",
+      "explanationEn": "Distribute $\\frac{2}{3}$: $6x - \\frac{1}{4} - \\frac{1}{3} = \\frac{2}{3}$. Add $\\frac{1}{3}$ and $\\frac{1}{4}$ to both sides: $6x = \\frac{2}{3} + \\frac{1}{3} + \\frac{1}{4} = 1 + \\frac{1}{4} = \\frac{5}{4}$. Divide by $6$: $x = \\frac{5}{24}$.",
+      "explanationAr": "نوزع $\\frac{2}{3}$ على القوس فنحصل على $6x - \\frac{1}{4} - \\frac{1}{3} = \\frac{2}{3}$. بنقل الكسور إلى الطرف الآخر: $6x = \\frac{2}{3} + \\frac{1}{3} + \\frac{1}{4} = 1 + \\frac{1}{4} = \\frac{5}{4}$. وبقسمة الطرفين على $6$ ينتج $x = \\frac{5}{24}$."
+    },
+    {
+      "id": "ws-ch02-q10",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 2",
+      "text": "The set-builder notation for the solution of the inequality $-2y < 16$ is $\\{y \\mid y < -8\\}$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Remember what happens to the inequality symbol when dividing by a negative number.",
+      "explanationEn": "Dividing both sides of $-2y < 16$ by $-2$ reverses the inequality sign, giving $y > -8$. The correct solution set is $\\{y \\mid y > -8\\}$, so the statement is False.",
+      "explanationAr": "عند قسمة طرفي المتباينة $-2y < 16$ على العدد السالب $-2$ تنقلب إشارة المتباينة لتصبح $y > -8$، وبالتالي مجموعة الحل الصحيحة هي $\\{y \\mid y > -8\\}$، فتكون العبارة خاطئة."
+    },
+    {
+      "id": "ws-ch02-q11",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 2",
+      "text": "The solution set for the equation $6(x - 8) = -48 + 6$ is $\\{0\\}$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Expand the left side and solve for $x$.",
+      "explanationEn": "Distribute $6$: $6x - 48 = -48 + 6$. Adding $48$ to both sides gives $6x = 6$, so $x = 1$. The solution set is $\\{1\\}$, not $\\{0\\}$, so the statement is False.",
+      "explanationAr": "نوزع $6$ على القوس: $6x - 48 = -48 + 6$. بإضافة $48$ إلى الطرفين ينتج $6x = 6$ ومنه $x = 1$. إذن مجموعة الحل هي $\\{1\\}$ وليست $\\{0\\}$، فالعبارة خاطئة."
+    },
+    {
+      "id": "ws-ch03-q01",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 3",
+      "text": "In which quadrant is the point $(-3, 4)$ located?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "correctIndex": 1,
+      "hint": "Check the signs of the $x$- and $y$-coordinates: $(-, +)$ belongs to Quadrant II.",
+      "explanationEn": "For the point $(-3, 4)$, the $x$-coordinate is negative ($-3 < 0$) and the $y$-coordinate is positive ($4 > 0$). Points with $x < 0$ and $y > 0$ lie in Quadrant II.",
+      "explanationAr": "في النقطة $(-3, 4)$ الإحداثي السيني سالب ($-3 < 0$) والإحداثي الصادي موجب ($4 > 0$)، والنقاط ذات الإشارة $(-, +)$ تقع في الربع الثاني (II)."
+    },
+    {
+      "id": "ws-ch03-q02",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 3",
+      "text": "The slope of the line $4 - 2x = 0$ is $m = 0$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Solve the equation for $x$ to see whether the line is horizontal or vertical.",
+      "explanationEn": "Solving $4 - 2x = 0$ gives $2x = 4$, or $x = 2$. This is a vertical line, and the slope of any vertical line is undefined (not $0$). Therefore, the statement is False.",
+      "explanationAr": "بحل المعادلة $4 - 2x = 0$ نحصل على $x = 2$، وهي معادلة خط مستقيم رأسي (عمودي). وميل أي خط رأسي غير معرّف وليس صفراً، لذا فالعبارة خاطئة."
+    },
+    {
+      "id": "ws-ch03-q03",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 3",
+      "text": "Find the slope of the line containing $(2, -1)$ and $(-4, -8)$.",
+      "options": [
+        "$\\frac{9}{2}$",
+        "$\\frac{7}{6}$",
+        "$\\frac{7}{2}$",
+        "$\\frac{6}{7}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Use the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+      "explanationEn": "Using $m = \\frac{y_2 - y_1}{x_2 - x_1}$ with $(x_1, y_1) = (2, -1)$ and $(x_2, y_2) = (-4, -8)$: $m = \\frac{-8 - (-1)}{-4 - 2} = \\frac{-8 + 1}{-6} = \\frac{-7}{-6} = \\frac{7}{6}$.",
+      "explanationAr": "نستخدم قانون الميل $m = \\frac{y_2 - y_1}{x_2 - x_1}$: فيكون $m = \\frac{-8 - (-1)}{-4 - 2} = \\frac{-8 + 1}{-6} = \\frac{-7}{-6} = \\frac{7}{6}$."
+    },
+    {
+      "id": "ws-ch03-q04",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 3",
+      "text": "Find the coordinates of the $x$- and $y$-intercepts of $2x = 3y + 4$.",
+      "options": [
+        "$x$-intercept: $\\left(0, -\\frac{4}{3}\\right)$; $y$-intercept: $(2, 0)$",
+        "$x$-intercept: $(-2, 0)$; $y$-intercept: $(0, 1)$",
+        "$x$-intercept: $(2, 0)$; $y$-intercept: $\\left(0, -\\frac{3}{4}\\right)$",
+        "$x$-intercept: $(2, 0)$; $y$-intercept: $\\left(0, -\\frac{4}{3}\\right)$"
+      ],
+      "correctIndex": 3,
+      "hint": "Set $y = 0$ to find the $x$-intercept, and set $x = 0$ to find the $y$-intercept.",
+      "explanationEn": "For the $x$-intercept, set $y = 0$: $2x = 4 \\implies x = 2$, giving $(2, 0)$. For the $y$-intercept, set $x = 0$: $0 = 3y + 4 \\implies 3y = -4 \\implies y = -\\frac{4}{3}$, giving $\\left(0, -\\frac{4}{3}\\right)$.",
+      "explanationAr": "لإيجاد المقطع السيني ($x$-intercept) نضع $y = 0$: فيكون $2x = 4$ أي $x = 2$ والنقطة $(2, 0)$. ولإيجاد المقطع الصادي ($y$-intercept) نضع $x = 0$: فيكون $3y + 4 = 0$ أي $y = -\\frac{4}{3}$ والنقطة $\\left(0, -\\frac{4}{3}\\right)$."
+    },
+    {
+      "id": "ws-ch03-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 3",
+      "text": "Which ordered pair is a solution of the equation $3x - y = 5$?",
+      "options": [
+        "$(0, 5)$",
+        "$(2, -1)$",
+        "$(1, 2)$",
+        "$(-1, -8)$"
+      ],
+      "correctIndex": 3,
+      "hint": "Substitute each ordered pair $(x, y)$ into $3x - y$ and check which one equals $5$.",
+      "explanationEn": "Test $(-1, -8)$ in $3x - y = 5$: $3(-1) - (-8) = -3 + 8 = 5$, which is true. The other pairs give $-5$, $7$, and $1$, respectively.",
+      "explanationAr": "نعوض بالنقطة $(-1, -8)$ في المعادلة $3x - y = 5$: نحصل على $3(-1) - (-8) = -3 + 8 = 5$، وهي تحقق المعادلة."
+    },
+    {
+      "id": "ws-ch03-q06",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 3",
+      "text": "Multiply and write the result in scientific notation: $(2.5 \\times 10^{-6})(3.2 \\times 10^{-4})$.",
+      "options": [
+        "$8 \\times 10^{-10}$",
+        "$8 \\times 10^{24}$",
+        "$8 \\times 10^{-9}$",
+        "$5.7 \\times 10^{-10}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply the decimal factors together and add the exponents of $10$.",
+      "explanationEn": "Multiply the coefficients: $2.5 \\times 3.2 = 8$. Add the exponents of $10$: $10^{-6} \\times 10^{-4} = 10^{-6 + (-4)} = 10^{-10}$. Thus the product is $8 \\times 10^{-10}$.",
+      "explanationAr": "نضرب العددين العشريين: $2.5 \\times 3.2 = 8$، ونجمع أسس العدد $10$: $10^{-6} \\times 10^{-4} = 10^{-10}$، فيكون الناتج بالصيغة العلمية $8 \\times 10^{-10}$."
+    },
+    {
+      "id": "ws-ch03-q07",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 3",
+      "text": "Simplify: $5^{-3} \\cdot 5^{-12}$.",
+      "options": [
+        "$\\frac{1}{3^5}$",
+        "$\\frac{1}{25^{15}}$",
+        "$\\frac{1}{5^{36}}$",
+        "$\\frac{1}{5^{15}}$"
+      ],
+      "correctIndex": 3,
+      "hint": "When multiplying powers with the same base, add the exponents, then rewrite the negative exponent as a fraction.",
+      "explanationEn": "Add the exponents: $5^{-3} \\cdot 5^{-12} = 5^{-3 + (-12)} = 5^{-15}$. Using $a^{-n} = \\frac{1}{a^n}$, we get $\\frac{1}{5^{15}}$.",
+      "explanationAr": "عند ضرب قوى لها نفس الأساس نجمع الأسس: $5^{-3} \\cdot 5^{-12} = 5^{-15}$. ثم نتخلص من الأس السالب بتحويله إلى كسر: $\\frac{1}{5^{15}}$."
+    },
+    {
+      "id": "ws-ch03-q08",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 3",
+      "text": "Simplify: $(4a^2b^6)^4$.",
+      "options": [
+        "$256a^8b^{24}$",
+        "$16a^6b^{10}$",
+        "$16a^8b^{24}$",
+        "$256a^6b^{10}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Raise each factor inside the parentheses to the $4$th power, multiplying exponents for variables.",
+      "explanationEn": "Apply the power of a product rule: $(4a^2b^6)^4 = 4^4 \\cdot (a^2)^4 \\cdot (b^6)^4 = 256 a^{2 \\cdot 4} b^{6 \\cdot 4} = 256a^8b^{24}$.",
+      "explanationAr": "نوزع الأس $4$ على جميع العوامل داخل القوس: $4^4 \\cdot (a^2)^4 \\cdot (b^6)^4 = 256 a^8 b^{24}$."
+    },
+    {
+      "id": "ws-ch04-q01",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "Determine the degree of the polynomial: $8x^4 - 3x^3 + 16x^6 - 4$.",
+      "options": [
+        "$16$",
+        "$6$",
+        "$4$",
+        "$8$"
+      ],
+      "correctIndex": 1,
+      "hint": "The degree of a polynomial in one variable is the highest exponent of the variable.",
+      "explanationEn": "The degrees of the individual terms $8x^4$, $-3x^3$, $16x^6$, and $-4$ are $4$, $3$, $6$, and $0$, respectively. The highest degree among all terms is $6$, so the degree of the polynomial is $6$.",
+      "explanationAr": "درجة كثيرة الحدود في متغير واحد هي أكبر أس للمتغير. درجات الحدود $8x^4$ و $-3x^3$ و $16x^6$ و $-4$ هي $4$ و $3$ و $6$ و $0$ على الترتيب. أكبر أس هو $6$، إذن درجة كثيرة الحدود هي $6$."
+    },
+    {
+      "id": "ws-ch04-q02",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 4",
+      "text": "$9x^3 + 19x^4$ represents a trinomial polynomial.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Count the number of terms separated by addition or subtraction.",
+      "explanationEn": "A trinomial has three terms. The polynomial $9x^3 + 19x^4$ has only two terms ($9x^3$ and $19x^4$), so it is a binomial, not a trinomial. Therefore, the statement is False.",
+      "explanationAr": "كثيرة الحدود الثلاثية (trinomial) تتكون من ثلاثة حدود. لكن كثيرة الحدود $9x^3 + 19x^4$ تتكون من حدين فقط ($9x^3$ و $19x^4$)، فهي ثنائية حد (binomial) وليست ثلاثية. إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch04-q03",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "Evaluate the polynomial $-2x^4 + 3x^3 - x$ for $x = -1$.",
+      "options": [
+        "$-4$",
+        "$0$",
+        "$-6$",
+        "$2$"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute $x = -1$ carefully, paying attention to even and odd powers of $-1$.",
+      "explanationEn": "Substitute $x = -1$: $-2(-1)^4 + 3(-1)^3 - (-1) = -2(1) + 3(-1) + 1 = -2 - 3 + 1 = -4$.",
+      "explanationAr": "نعوض عن $x = -1$: $-2(-1)^4 + 3(-1)^3 - (-1) = -2(1) + 3(-1) + 1 = -2 - 3 + 1 = -4$."
+    },
+    {
+      "id": "ws-ch04-q04",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "Subtract: $(3x^3 + 5x^2 + 1.5x) - (x^3 - 5x^2 + 0.5x - 3)$.",
+      "options": [
+        "$2x^3 + 10x^2 + x - 3$",
+        "$2x^3 + x + 3$",
+        "$2x^3 + 10x^2 + x + 3$",
+        "$2x^3 + 2x - 3$"
+      ],
+      "correctIndex": 2,
+      "hint": "Distribute the negative sign to every term in the second polynomial, then combine like terms.",
+      "explanationEn": "Distribute the minus sign: $3x^3 + 5x^2 + 1.5x - x^3 + 5x^2 - 0.5x + 3$. Combine like terms: $(3 - 1)x^3 + (5 + 5)x^2 + (1.5 - 0.5)x + 3 = 2x^3 + 10x^2 + x + 3$.",
+      "explanationAr": "نوزع الإشارة السالبة على جميع حدود القوس الثاني: $3x^3 + 5x^2 + 1.5x - x^3 + 5x^2 - 0.5x + 3$. ثم نجمع الحدود المتشابهة: $(3 - 1)x^3 + (5 + 5)x^2 + (1.5 - 0.5)x + 3 = 2x^3 + 10x^2 + x + 3$."
+    },
+    {
+      "id": "ws-ch04-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "Multiply: $(2a + 5)(3a - 2)$.",
+      "options": [
+        "$6a^2 + 11a - 10$",
+        "$6a^2 - 10$",
+        "$6a^2 + 19a - 10$",
+        "$6a^2 + 11a + 10$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use the FOIL method to multiply the two binomials and combine the middle terms.",
+      "explanationEn": "Using FOIL: $(2a)(3a) + (2a)(-2) + (5)(3a) + (5)(-2) = 6a^2 - 4a + 15a - 10 = 6a^2 + 11a - 10$.",
+      "explanationAr": "باستخدام طريقة التوزيع (FOIL): $(2a)(3a) + (2a)(-2) + (5)(3a) + (5)(-2) = 6a^2 - 4a + 15a - 10 = 6a^2 + 11a - 10$."
+    },
+    {
+      "id": "ws-ch04-q06",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "Multiply: $(6t + 5)^2$.",
+      "options": [
+        "$36t^2 + 25$",
+        "$36t^2 + 30t + 25$",
+        "$36t^2 - 25$",
+        "$36t^2 + 60t + 25$"
+      ],
+      "correctIndex": 3,
+      "hint": "Use the square of a binomial formula: $(A + B)^2 = A^2 + 2AB + B^2$.",
+      "explanationEn": "Applying $(A + B)^2 = A^2 + 2AB + B^2$ with $A = 6t$ and $B = 5$: $(6t)^2 + 2(6t)(5) + 5^2 = 36t^2 + 60t + 25$.",
+      "explanationAr": "نطبق قاعدة مربع ثنائية الحد $(A + B)^2 = A^2 + 2AB + B^2$ حيث $A = 6t$ و $B = 5$: $(6t)^2 + 2(6t)(5) + 5^2 = 36t^2 + 60t + 25$."
+    },
+    {
+      "id": "ws-ch04-q07",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "Collect like terms: $-4x^5 \\cdot 12x^3 + (3x^4)^2 + (2x^2)^4 - 7x^2(x^3)^2$.",
+      "options": [
+        "$18x^6 - 48x^8$",
+        "$7x^6 - 48x^8$",
+        "$-30x^8$",
+        "$-41x^8$"
+      ],
+      "correctIndex": 2,
+      "hint": "Simplify each term using the laws of exponents before combining like terms.",
+      "explanationEn": "Simplify each term: $-4x^5 \\cdot 12x^3 = -48x^8$, $(3x^4)^2 = 9x^8$, $(2x^2)^4 = 16x^8$, and $-7x^2(x^3)^2 = -7x^2 \\cdot x^6 = -7x^8$. All four terms are like terms with $x^8$: $(-48 + 9 + 16 - 7)x^8 = -30x^8$.",
+      "explanationAr": "نبسط كل حد باستخدام قوانين الأسس: $-4x^5 \\cdot 12x^3 = -48x^8$، و $(3x^4)^2 = 9x^8$، و $(2x^2)^4 = 16x^8$، و $-7x^2(x^3)^2 = -7x^2 \\cdot x^6 = -7x^8$. جميعها حدود متشابهة من الدرجة $x^8$، فنجمع معاملاتها: $(-48 + 9 + 16 - 7)x^8 = -30x^8$."
+    },
+    {
+      "id": "ws-ch04-q08",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "Divide: $(12x^5 - 15x^2 + 21x) \\div (-3x)$.",
+      "options": [
+        "$-4x^4 + 5x - 7$",
+        "$-4x^4 - 5x - 7$",
+        "$-4x^4 - 15x^2 + 21x$",
+        "$9x^2 - 18x + 18$"
+      ],
+      "correctIndex": 0,
+      "hint": "Divide each term of the polynomial by $-3x$ separately.",
+      "explanationEn": "Divide each term by $-3x$: $\\frac{12x^5}{-3x} + \\frac{-15x^2}{-3x} + \\frac{21x}{-3x} = -4x^4 + 5x - 7$.",
+      "explanationAr": "نقسم كل حد من حدود كثيرة الحدود على $-3x$: $\\frac{12x^5}{-3x} + \\frac{-15x^2}{-3x} + \\frac{21x}{-3x} = -4x^4 + 5x - 7$."
+    },
+    {
+      "id": "ws-ch04-q09",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "For the polynomial $-4x^5 + 6x^2 + x - 6$, identify the coefficients and degrees of its terms in order.",
+      "options": [
+        "Coefficients: $-4, 6, 1, -6$; Degrees: $5, 2, 1, 0$",
+        "Coefficients: $4, 6, 1, 6$; Degrees: $5, 2, 1, 0$",
+        "Coefficients: $-4, 6, 0, -6$; Degrees: $5, 2, 1, 1$",
+        "Coefficients: $-4, 6, 1, -6$; Degrees: $5, 2, 0, 0$"
+      ],
+      "correctIndex": 0,
+      "hint": "Remember that the term $x$ has coefficient $1$ and degree $1$, and a nonzero constant has degree $0$.",
+      "explanationEn": "The terms are $-4x^5$, $6x^2$, $x$, and $-6$. Their coefficients (including signs) are $-4$, $6$, $1$, and $-6$, and their degrees are $5$, $2$, $1$, and $0$, respectively.",
+      "explanationAr": "الحدود هي $-4x^5$ و $6x^2$ و $x$ و $-6$. معاملاتها (مع الإشارة) هي $-4$ و $6$ و $1$ و $-6$، ودرجاتها هي $5$ و $2$ و $1$ و $0$ على الترتيب (حيث درجة الحد الثابت غير الصفري تساوي $0$)."
+    },
+    {
+      "id": "ws-ch04-q10",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 4",
+      "text": "Solve: $(x - 5)(x + 4) = (x - 3)^2$.",
+      "options": [
+        "$\\frac{29}{5}$",
+        "$-11$",
+        "$\\frac{29}{2}$",
+        "No solution"
+      ],
+      "correctIndex": 0,
+      "hint": "Expand both sides first; notice that the $x^2$ terms will cancel.",
+      "explanationEn": "Expand both sides: $x^2 - x - 20 = x^2 - 6x + 9$. Subtract $x^2$ from both sides: $-x - 20 = -6x + 9$. Add $6x$ and $20$ to both sides: $5x = 29$, so $x = \\frac{29}{5}$.",
+      "explanationAr": "نفك الأقواس في الطرفين: $x^2 - x - 20 = x^2 - 6x + 9$. نطرح $x^2$ من الطرفين فنحصل على $-x - 20 = -6x + 9$. ننقل المتغيرات في طرف والأعداد في طرف: $5x = 29$، إذن $x = \\frac{29}{5}$."
+    },
+    {
+      "id": "ws-ch05-q01",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Find the GCF of $18x^5$ and $30x^2$.",
+      "options": [
+        "$6x^5$",
+        "$6x^2$",
+        "$90x^5$",
+        "$90x^2$"
+      ],
+      "correctIndex": 1,
+      "hint": "Take the greatest common factor of the coefficients and the lowest power of the common variable.",
+      "explanationEn": "Factor each monomial: $18x^5 = 2 \\cdot 3^2 \\cdot x^5$ and $30x^2 = 2 \\cdot 3 \\cdot 5 \\cdot x^2$. The GCF of $18$ and $30$ is $2 \\cdot 3 = 6$, and the lowest power of $x$ is $x^2$. Thus, the GCF is $6x^2$.",
+      "explanationAr": "نحلل كل حد: $18x^5 = 2 \\cdot 3^2 \\cdot x^5$ و $30x^2 = 2 \\cdot 3 \\cdot 5 \\cdot x^2$. القاسم المشترك الأكبر للعددين $18$ و $30$ هو $6$، وأصغر أس للمتغير المشترك $x$ هو $x^2$. إذن $\\text{GCF} = 6x^2$."
+    },
+    {
+      "id": "ws-ch05-q02",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 5",
+      "text": "The $\\text{GCF}(x^2 - 1, x + 1)$ is $x + 1$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Factor $x^2 - 1$ as a difference of squares.",
+      "explanationEn": "Factoring $x^2 - 1$ gives $(x - 1)(x + 1)$. Comparing $(x - 1)(x + 1)$ and $(x + 1)$, their greatest common factor is $x + 1$. Thus, the statement is True.",
+      "explanationAr": "بتحليل الفرق بين مربعين: $x^2 - 1 = (x - 1)(x + 1)$. العامل المشترك الأكبر بين $(x - 1)(x + 1)$ و $(x + 1)$ هو $x + 1$. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch05-q03",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Find one of the factors when $x^2 - 3x - 18$ is factored completely.",
+      "options": [
+        "$x + 3$",
+        "$x - 9$",
+        "$x + 6$",
+        "$x - 3$"
+      ],
+      "correctIndex": 0,
+      "hint": "Find two integers whose product is $-18$ and whose sum is $-3$.",
+      "explanationEn": "We need two numbers that multiply to $-18$ and add to $-3$; these are $-6$ and $3$. Therefore, $x^2 - 3x - 18 = (x - 6)(x + 3)$, so $x + 3$ is one of the factors.",
+      "explanationAr": "نبحث عن عددين حاصل ضربهما $-18$ ومجموعهما $-3$، وهما $-6$ و $3$. إذن $x^2 - 3x - 18 = (x - 6)(x + 3)$، وبالتالي فإن $x + 3$ هو أحد العوامل."
+    },
+    {
+      "id": "ws-ch05-q04",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Find one of the factors when $x^4 - 4x^3 - 5x + 20$ is factored completely.",
+      "options": [
+        "$x^3 + 5$",
+        "$x + 4$",
+        "$x - 5$",
+        "$x - 4$"
+      ],
+      "correctIndex": 3,
+      "hint": "Use factoring by grouping on the first two terms and the last two terms.",
+      "explanationEn": "Group the terms: $(x^4 - 4x^3) + (-5x + 20) = x^3(x - 4) - 5(x - 4) = (x - 4)(x^3 - 5)$. Hence, $x - 4$ is one of the factors.",
+      "explanationAr": "نستخدم التحليل بالتجميع: $(x^4 - 4x^3) + (-5x + 20) = x^3(x - 4) - 5(x - 4) = (x - 4)(x^3 - 5)$. إذن $x - 4$ هو أحد العوامل."
+    },
+    {
+      "id": "ws-ch05-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Find one of the factors when $4x^2 - 17x - 15$ is factored completely.",
+      "options": [
+        "$x + 5$",
+        "$4x - 3$",
+        "$4x + 5$",
+        "$4x + 3$"
+      ],
+      "correctIndex": 3,
+      "hint": "Find two numbers whose product is $4(-15) = -60$ and whose sum is $-17$.",
+      "explanationEn": "Split the middle term using $-20$ and $3$: $4x^2 - 20x + 3x - 15 = 4x(x - 5) + 3(x - 5) = (4x + 3)(x - 5)$. Thus, $4x + 3$ is one of the factors.",
+      "explanationAr": "نبحث عن عددين حاصل ضربهما $4 \\times (-15) = -60$ ومجموعهما $-17$، وهما $-20$ و $3$. نحلل: $4x^2 - 20x + 3x - 15 = 4x(x - 5) + 3(x - 5) = (4x + 3)(x - 5)$. إذن $4x + 3$ هو أحد العوامل."
+    },
+    {
+      "id": "ws-ch05-q06",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "The complete factorization of the polynomial $4t^3 - 10t^2 - 50t$ is:",
+      "options": [
+        "$2t(2t - 5)(t + 5)$",
+        "$2t(2t + 5)(t - 5)$",
+        "$(4t^2 + 10t)(t + 5)$",
+        "$2t(2t - 5)(t - 5)$"
+      ],
+      "correctIndex": 1,
+      "hint": "First factor out the GCF $2t$, then factor the remaining quadratic trinomial.",
+      "explanationEn": "Factor out the GCF $2t$: $4t^3 - 10t^2 - 50t = 2t(2t^2 - 5t - 25)$. Next, factor $2t^2 - 5t - 25 = (2t + 5)(t - 5)$. Thus, the complete factorization is $2t(2t + 5)(t - 5)$.",
+      "explanationAr": "نخرج العامل المشترك الأكبر $2t$: $4t^3 - 10t^2 - 50t = 2t(2t^2 - 5t - 25)$. ثم نحلل ثلاثية الحدود $2t^2 - 5t - 25 = (2t + 5)(t - 5)$. إذن التحليل التام هو $2t(2t + 5)(t - 5)$."
+    },
+    {
+      "id": "ws-ch05-q07",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 5",
+      "text": "To factor a polynomial is to find an equivalent expression that is a product.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Recall the definition of factoring in algebra.",
+      "explanationEn": "By definition, factoring a polynomial means rewriting it as an equivalent product of polynomials (its factors). Therefore, the statement is True.",
+      "explanationAr": "بحسب التعريف، تحليل كثيرة الحدود يعني كتابتها على صورة صيغة مكافئة في شكل حاصل ضرب عوامل. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch05-q08",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Factor completely: $4x(2y + 3z) - 7t(2y + 3z)$.",
+      "options": [
+        "$(2y + 3z)(4x - 7t)$",
+        "$(2y - 3z)(4x + 7t)$",
+        "$(3y + 2z)(4x - 7t)$",
+        "$(3y - 2z)(4x + 7t)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Notice that $(2y + 3z)$ is a common binomial factor in both terms.",
+      "explanationEn": "Factor out the common binomial factor $(2y + 3z)$: $4x(2y + 3z) - 7t(2y + 3z) = (2y + 3z)(4x - 7t)$.",
+      "explanationAr": "نخرج العامل المشترك ثنائي الحد $(2y + 3z)$ من كلا الحدين فنحصل على: $(2y + 3z)(4x - 7t)$."
+    },
+    {
+      "id": "ws-ch05-q09",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 5",
+      "text": "$5x^2 + 3x + 2$ is a prime polynomial.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Check if the GCF is $1$ and whether two integers exist with product $5 \\cdot 2 = 10$ and sum $3$.",
+      "explanationEn": "The GCF of the coefficients is $1$. To factor $5x^2 + 3x + 2$ over the integers, we would need two integers whose product is $5 \\cdot 2 = 10$ and whose sum is $3$. No such integers exist (and the discriminant $3^2 - 4(5)(2) = -31 < 0$), so $5x^2 + 3x + 2$ is a prime polynomial. The statement is True.",
+      "explanationAr": "القاسم المشترك الأكبر للمعاملات هو $1$. ولتحليل $5x^2 + 3x + 2$ نحتاج عددين حاصل ضربهما $5 \\times 2 = 10$ ومجموعهما $3$، ولا يوجد عددان صحيحان يحققان ذلك (كما أن المميز $3^2 - 4(5)(2) = -31 < 0$). إذن هي كثيرة حدود أولية، والعبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch05-q10",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Factoring by grouping can be tried on any polynomial with four or more terms.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "When is factoring by grouping typically attempted?",
+      "explanationEn": "Factoring by grouping is a general strategy that can be attempted whenever a polynomial has four or more terms. Therefore, the statement is True.",
+      "explanationAr": "يمكن تجربة التحليل بالتجميع على أي كثيرة حدود تتكون من أربعة حدود أو أكثر. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch05-q11",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Classify each polynomial in order as a trinomial square, a difference of squares, or neither: (a) $x^2 - 5x + 25$, (b) $x^2 - 16$, (c) $y^2 - 16y + 64$.",
+      "options": [
+        "Neither; Difference of squares; Trinomial square",
+        "Trinomial square; Difference of squares; Trinomial square",
+        "Neither; Trinomial square; Difference of squares",
+        "Trinomial square; Neither; Trinomial square"
+      ],
+      "correctIndex": 0,
+      "hint": "Check whether the middle term of each trinomial equals $\\pm 2AB$.",
+      "explanationEn": "(a) For $x^2 - 5x + 25$, $A = x$ and $B = 5$, so $2AB = 10x \\neq 5x$; thus it is neither. (b) $x^2 - 16 = x^2 - 4^2$ is a difference of squares. (c) $y^2 - 16y + 64 = y^2 - 2(y)(8) + 8^2 = (y - 8)^2$ is a trinomial square.",
+      "explanationAr": "(a) في $x^2 - 5x + 25$ الحد الأوسط اللازم لمربع كامل هو $2(x)(5) = 10x \\neq 5x$، إذن ليست أيًا منهما (Neither). (b) المقدار $x^2 - 16 = x^2 - 4^2$ هو فرق بين مربعين. (c) المقدار $y^2 - 16y + 64 = (y - 8)^2$ هو مربع كامل (ثلاثية حدود مربعة)."
+    },
+    {
+      "id": "ws-ch05-q12",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 5",
+      "text": "The complete factorization of $100 - x^2$ is $(x - 10)(x + 10)$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Expand $(x - 10)(x + 10)$ and compare the signs with $100 - x^2$.",
+      "explanationEn": "Since $100 - x^2 = 10^2 - x^2 = (10 - x)(10 + x)$, whereas $(x - 10)(x + 10) = x^2 - 100$, the given factorization is incorrect. Therefore, the statement is False.",
+      "explanationAr": "تحليل $100 - x^2 = 10^2 - x^2$ هو $(10 - x)(10 + x)$، أما $(x - 10)(x + 10)$ فيساوي $x^2 - 100$. إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch05-q13",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 5",
+      "text": "If the principle of zero products is to be used, one side of the equation must be zero.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Recall the zero-product property: $a \\cdot b = 0 \\iff a = 0 \\text{ or } b = 0$.",
+      "explanationEn": "The principle of zero products applies only when a product equals zero ($a \\cdot b = 0$), so one side of the equation must be $0$. Therefore, the statement is True.",
+      "explanationAr": "مبدأ الضرب الصفري ($a \\cdot b = 0 \\iff a = 0$ أو $b = 0$) لا يُطبّق إلا إذا كان أحد طرفي المعادلة يساوي صفراً. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch05-q14",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Factor completely: $9x^2 - 25$.",
+      "options": [
+        "$(3x - 5)(5x - 3)$",
+        "$(3x - 5)(3x + 5)$",
+        "$(3x + 5)(3x + 5)$",
+        "$(5 - 3x)(5 + 3x)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Write $9x^2 - 25$ as $(3x)^2 - 5^2$ and apply the difference of squares formula.",
+      "explanationEn": "Using $A^2 - B^2 = (A - B)(A + B)$ with $A = 3x$ and $B = 5$: $9x^2 - 25 = (3x)^2 - 5^2 = (3x - 5)(3x + 5)$.",
+      "explanationAr": "نطبق قاعدة الفرق بين مربعين $A^2 - B^2 = (A - B)(A + B)$ حيث $A = 3x$ و $B = 5$: $9x^2 - 25 = (3x)^2 - 5^2 = (3x - 5)(3x + 5)$."
+    },
+    {
+      "id": "ws-ch05-q15",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "Factor completely: $4x^2 - 28x + 49$.",
+      "options": [
+        "$(2x - 7)(7x - 2)$",
+        "$(2x - 7)(2x + 7)$",
+        "$(2x + 7)^2$",
+        "$(2x - 7)^2$"
+      ],
+      "correctIndex": 3,
+      "hint": "Check if this is a perfect square trinomial of the form $A^2 - 2AB + B^2$.",
+      "explanationEn": "Notice that $4x^2 = (2x)^2$, $49 = 7^2$, and $-28x = -2(2x)(7)$. Thus, $4x^2 - 28x + 49 = (2x - 7)^2$.",
+      "explanationAr": "نلاحظ أن $4x^2 = (2x)^2$ و $49 = 7^2$ والحد الأوسط $-28x = -2(2x)(7)$، إذن هو مربع كامل: $4x^2 - 28x + 49 = (2x - 7)^2$."
+    },
+    {
+      "id": "ws-ch05-q16",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "The solution set for $y^2 + 9y - 36 = 0$ is:",
+      "options": [
+        "$\\{-3, -12\\}$",
+        "$\\{3, -12\\}$",
+        "$\\{-3, 12\\}$",
+        "$\\emptyset$"
+      ],
+      "correctIndex": 1,
+      "hint": "Factor the left-hand side and set each factor equal to zero.",
+      "explanationEn": "Factor the quadratic: $(y + 12)(y - 3) = 0$. Setting each factor to zero gives $y + 12 = 0 \\implies y = -12$ or $y - 3 = 0 \\implies y = 3$. The solution set is $\\{3, -12\\}$.",
+      "explanationAr": "نحلل المعادلة التربيعية: $(y + 12)(y - 3) = 0$. إذن $y + 12 = 0 \\implies y = -12$ أو $y - 3 = 0 \\implies y = 3$. مجموعة الحل هي $\\{3, -12\\}$."
+    },
+    {
+      "id": "ws-ch05-q17",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 5",
+      "text": "The solution set for $z^2 - z = 6$ is:",
+      "options": [
+        "$\\{1, 0, 6\\}$",
+        "$\\{1, 6\\}$",
+        "$\\{-2, 3\\}$",
+        "$\\{-3, 2\\}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Move $6$ to the left-hand side so that the equation equals zero, then factor.",
+      "explanationEn": "Rewrite in standard form: $z^2 - z - 6 = 0$. Factor: $(z - 3)(z + 2) = 0$. Thus, $z = 3$ or $z = -2$, giving the solution set $\\{-2, 3\\}$.",
+      "explanationAr": "نكتب المعادلة بالصورة القياسية: $z^2 - z - 6 = 0$. نحلل: $(z - 3)(z + 2) = 0$. إذن $z = 3$ أو $z = -2$، ومجموعة الحل هي $\\{-2, 3\\}$."
+    },
+    {
+      "id": "ws-ch05-q18",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 5",
+      "text": "The complete factorization of $n^2 + 1$ is $(n + 1)(n - 1)$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Remember that a sum of two squares $A^2 + B^2$ (with no common factor) is prime over the real numbers.",
+      "explanationEn": "Expanding $(n + 1)(n - 1)$ gives $n^2 - 1$, not $n^2 + 1$. The sum of squares $n^2 + 1$ is prime over the real numbers. Therefore, the statement is False.",
+      "explanationAr": "فك المقدار $(n + 1)(n - 1)$ يعطي $n^2 - 1$ وليس $n^2 + 1$. مجموع المربعين $n^2 + 1$ أولي ولا يتحلل في الأعداد الحقيقية. إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch05-q19",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 5",
+      "text": "To solve the equation $0 = 4x(x - 7)$, we can apply the principle of zero products directly and get the solution set $\\{0, 7\\}$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Check that one side is zero and the other side is already factored.",
+      "explanationEn": "One side is already $0$ and the other side is a product $4x(x - 7)$. By the principle of zero products, $4x = 0 \\implies x = 0$ or $x - 7 = 0 \\implies x = 7$. The solution set is $\\{0, 7\\}$, so the statement is True.",
+      "explanationAr": "أحد الطرفين يساوي $0$ والطرف الآخر محلل جاهز إلى حاصل ضرب $4x(x - 7)$. بتطبيق مبدأ الضرب الصفري: $4x = 0 \\implies x = 0$ أو $x - 7 = 0 \\implies x = 7$. إذن مجموعة الحل هي $\\{0, 7\\}$ والعبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch06-q01",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "List all numbers for which $\\frac{x^2 + 3x - 40}{x^2 + 3x - 28}$ is not defined.",
+      "options": [
+        "$-7, 4$",
+        "$-2, 5$",
+        "$-4, 7$",
+        "$-5, 2$"
+      ],
+      "correctIndex": 0,
+      "hint": "A rational expression is undefined when its denominator equals zero.",
+      "explanationEn": "Set the denominator equal to zero: $x^2 + 3x - 28 = 0$. Factor: $(x + 7)(x - 4) = 0$. Thus, $x = -7$ or $x = 4$.",
+      "explanationAr": "تكون العبارة النسبية غير معرفة عندما يساوي المقام صفراً: $x^2 + 3x - 28 = 0$. بالتحليل: $(x + 7)(x - 4) = 0$، ومنه $x = -7$ أو $x = 4$."
+    },
+    {
+      "id": "ws-ch06-q02",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "List all numbers for which $\\frac{(x - 1)^2}{4}$ is not defined.",
+      "options": [
+        "$1$",
+        "$-1$",
+        "$4$",
+        "None"
+      ],
+      "correctIndex": 3,
+      "hint": "Look at the denominator: can a constant nonzero denominator ever be zero?",
+      "explanationEn": "The denominator is the constant $4$, which is never zero for any value of $x$. Therefore, there are no numbers for which the expression is undefined (None).",
+      "explanationAr": "المقام هو العدد الثابت $4$ وهو لا يساوي صفراً أبداً لأي قيمة لـ $x$. لذلك لا توجد أي أعداد تجعل العبارة غير معرفة (None)."
+    },
+    {
+      "id": "ws-ch06-q03",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Simplify: $\\frac{12x^2 - 11x - 15}{6x^2 - 19x + 15}$.",
+      "options": [
+        "$\\frac{4x - 3}{2x - 3}$",
+        "$\\frac{4x + 3}{2x + 3}$",
+        "$\\frac{4x + 3}{2x - 3}$",
+        "$\\frac{4x - 3}{2x + 3}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Factor both the numerator and the denominator completely, then cancel the common factor.",
+      "explanationEn": "Factor the numerator: $12x^2 - 11x - 15 = (4x + 3)(3x - 5)$. Factor the denominator: $6x^2 - 19x + 15 = (2x - 3)(3x - 5)$. Canceling the common factor $(3x - 5)$ gives $\\frac{4x + 3}{2x - 3}$.",
+      "explanationAr": "نحلل البسط: $12x^2 - 11x - 15 = (4x + 3)(3x - 5)$، ونحلل المقام: $6x^2 - 19x + 15 = (2x - 3)(3x - 5)$. نختصر العامل المشترك $(3x - 5)$ فنحصل على $\\frac{4x + 3}{2x - 3}$."
+    },
+    {
+      "id": "ws-ch06-q04",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Multiply and simplify: $\\frac{42a^2}{a^2 - 36} \\cdot \\frac{a + 6}{3a}$.",
+      "options": [
+        "$-\\frac{7}{3}$",
+        "$\\frac{14a}{a - 6}$",
+        "$\\frac{126a^3}{(a + 6)^2(a - 6)}$",
+        "$\\frac{13a}{a - 6}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Factor $a^2 - 36$ as $(a - 6)(a + 6)$ and cancel common factors in numerator and denominator.",
+      "explanationEn": "Factor and multiply: $\\frac{42a^2(a + 6)}{(a - 6)(a + 6)(3a)}$. Cancel $(a + 6)$ and divide $42a^2$ by $3a$ to get $14a$. The simplified result is $\\frac{14a}{a - 6}$.",
+      "explanationAr": "نحلل $a^2 - 36 = (a - 6)(a + 6)$ ونضرب: $\\frac{42a^2(a + 6)}{(a - 6)(a + 6)(3a)}$. نختصر $(a + 6)$ ونقسم $42a^2$ على $3a$ لنحصل على $14a$. الناتج المبسط هو $\\frac{14a}{a - 6}$."
+    },
+    {
+      "id": "ws-ch06-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Divide and simplify: $\\frac{9x^2 - 4}{12x^2 - 9x} \\div \\frac{9x^2 - 12x + 4}{12x^2 - x - 6}$.",
+      "options": [
+        "$\\frac{(3x + 2)^2}{3x(3x - 2)}$",
+        "$\\frac{x + 6}{108x}$",
+        "$\\frac{(3x + 2)(3x - 2)}{3x}$",
+        "$\\frac{2}{3(12 - x)}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply by the reciprocal of the second fraction, then factor every polynomial and cancel.",
+      "explanationEn": "Multiply by the reciprocal: $\\frac{9x^2 - 4}{12x^2 - 9x} \\cdot \\frac{12x^2 - x - 6}{9x^2 - 12x + 4} = \\frac{(3x - 2)(3x + 2)}{3x(4x - 3)} \\cdot \\frac{(3x + 2)(4x - 3)}{(3x - 2)^2}$. Cancel $(4x - 3)$ and one factor of $(3x - 2)$ to get $\\frac{(3x + 2)^2}{3x(3x - 2)}$.",
+      "explanationAr": "نحول القسمة إلى ضرب في المقلوب ثم نحلل كل مقدار: $\\frac{(3x - 2)(3x + 2)}{3x(4x - 3)} \\cdot \\frac{(3x + 2)(4x - 3)}{(3x - 2)^2}$. نختصر $(4x - 3)$ وعاملاً واحداً من $(3x - 2)$ فنحصل على $\\frac{(3x + 2)^2}{3x(3x - 2)}$."
+    },
+    {
+      "id": "ws-ch06-q06",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Find the LCM of $y^2 - 16$, $y^2 - 2y - 24$, and $y^2 - 10y + 24$.",
+      "options": [
+        "$(y - 4)(y + 4)(y + 6)$",
+        "$(y - 4)(y + 4)(y - 6)$",
+        "$(y - 4)(y + 4)(y - 8)$",
+        "$(y - 4)(y + 4)(y - 3)$"
+      ],
+      "correctIndex": 1,
+      "hint": "Factor each polynomial completely and take each distinct factor to its highest power.",
+      "explanationEn": "Factor each polynomial: $y^2 - 16 = (y - 4)(y + 4)$, $y^2 - 2y - 24 = (y - 6)(y + 4)$, and $y^2 - 10y + 24 = (y - 6)(y - 4)$. The distinct factors are $(y - 4)$, $(y + 4)$, and $(y - 6)$, each to the first power, so $\\text{LCM} = (y - 4)(y + 4)(y - 6)$.",
+      "explanationAr": "نحلل كل كثيرة حدود: $y^2 - 16 = (y - 4)(y + 4)$، و $y^2 - 2y - 24 = (y - 6)(y + 4)$، و $y^2 - 10y + 24 = (y - 6)(y - 4)$. نأخذ جميع العوامل المختلفة بأكبر أس: $\\text{LCM} = (y - 4)(y + 4)(y - 6)$."
+    },
+    {
+      "id": "ws-ch06-q07",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 6",
+      "text": "The simplification of $\\frac{m - 3}{3 - m}$ is $1$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Factor $-1$ out of the denominator $3 - m$.",
+      "explanationEn": "Since $3 - m = -(m - 3)$, we have $\\frac{m - 3}{3 - m} = \\frac{m - 3}{-(m - 3)} = -1$, not $1$. Therefore, the statement is False.",
+      "explanationAr": "بما أن $3 - m = -(m - 3)$، فإن $\\frac{m - 3}{3 - m} = \\frac{m - 3}{-(m - 3)} = -1$ وليس $1$. إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch06-q08",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 6",
+      "text": "The reciprocal of $a^2 - b^2$ is $a^2 + b^2$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "The reciprocal of a nonzero expression $A$ is $\\frac{1}{A}$.",
+      "explanationEn": "The reciprocal of $a^2 - b^2$ is $\\frac{1}{a^2 - b^2}$, not $a^2 + b^2$. Therefore, the statement is False.",
+      "explanationAr": "مقلوب المقدار $a^2 - b^2$ هو $\\frac{1}{a^2 - b^2}$ وليس $a^2 + b^2$. إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch06-q09",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 6",
+      "text": "When a variable is replaced with a number that produces a denominator equal to zero, the rational expression is not defined.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Recall that division by zero is undefined.",
+      "explanationEn": "Division by zero is undefined in mathematics, so any value of the variable that makes the denominator zero makes the rational expression undefined. The statement is True.",
+      "explanationAr": "القسمة على صفر غير معرفة، لذا فإن أي قيمة للمتغير تجعل المقام يساوي صفراً تجعل العبارة النسبية غير معرفة. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch06-q10",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 6",
+      "text": "$\\text{LCM}(4xy, 5x^2y^2, 3x^3)$ is $60x^2y^3$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Take the highest exponent of $x$ and the highest exponent of $y$ among the three monomials.",
+      "explanationEn": "The LCM of the coefficients $4, 5, 3$ is $60$. The highest power of $x$ is $x^3$ and the highest power of $y$ is $y^2$, so the LCM is $60x^3y^2$, not $60x^2y^3$. Therefore, the statement is False.",
+      "explanationAr": "المضاعف المشترك الأصغر للمعاملات $4, 5, 3$ هو $60$. أكبر أس للمتغير $x$ هو $x^3$ وأكبر أس للمتغير $y$ هو $y^2$، إذن المضاعف هو $60x^3y^2$ وليس $60x^2y^3$. فالعبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch06-q11",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 6",
+      "text": "To add or subtract when the denominators are the same, add or subtract the denominators and keep the same numerators.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Recall the rule $\\frac{A}{C} \\pm \\frac{B}{C} = \\frac{A \\pm B}{C}$.",
+      "explanationEn": "When denominators are the same, we add or subtract the numerators and keep the same denominator—not the other way around. Therefore, the statement is False.",
+      "explanationAr": "عندما تكون المقامات متساوية، نجمع أو نطرح البسوط ونبقي المقام كما هو، وليس العكس. إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch06-q12",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 6",
+      "text": "When one denominator is the opposite of the other, we can first multiply either expression by $1$ using $\\frac{-1}{-1}$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiplying a fraction by $\\frac{-1}{-1}$ changes the signs of both numerator and denominator without changing the value.",
+      "explanationEn": "Multiplying one rational expression by $\\frac{-1}{-1} = 1$ reverses the sign of its denominator so that both fractions share the same denominator. Therefore, the statement is True.",
+      "explanationAr": "عندما يكون أحد المقامين معكوساً للآخر، نضرب أحد الكسرين في $\\frac{-1}{-1} = 1$ لتوحيد المقامين دون تغيير قيمة الكسر. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch06-q13",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 6",
+      "text": "To solve a rational equation, the first step is to clear the equation of fractions by multiplying all terms on both sides of the equation by the LCD.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Think about the standard method for clearing denominators in a rational equation.",
+      "explanationEn": "Multiplying every term on both sides of a rational equation by the least common denominator (LCD) eliminates all fractions and yields a polynomial equation. Therefore, the statement is True.",
+      "explanationAr": "لحل معادلة نسبية، أول خطوة هي التخلص من الكسور بضرب جميع الحدود في طرفي المعادلة في المضاعف المشترك الأصغر للمقامات (LCD). إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch06-q14",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Add and simplify: $\\frac{4 + 2x}{x^2} + \\frac{5 - 6x}{x^2}$.",
+      "options": [
+        "$\\frac{9 - 4x}{x^2}$",
+        "$\\frac{20 - 12x^2}{x^2}$",
+        "$\\frac{9 - 4x}{2x^2}$",
+        "$\\frac{9 - 4x}{x^4}$"
+      ],
+      "correctIndex": 0,
+      "hint": "The denominators are already the same; add the numerators and keep $x^2$ as the denominator.",
+      "explanationEn": "Add the numerators over the common denominator $x^2$: $\\frac{(4 + 2x) + (5 - 6x)}{x^2} = \\frac{9 - 4x}{x^2}$.",
+      "explanationAr": "المقامات موحدة، فنجمع البسوط ونبقي المقام $x^2$ كما هو: $\\frac{(4 + 2x) + (5 - 6x)}{x^2} = \\frac{9 - 4x}{x^2}$."
+    },
+    {
+      "id": "ws-ch06-q15",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Subtract and simplify: $\\frac{x - 9}{x - 2} - \\frac{x - 6}{2 - x}$.",
+      "options": [
+        "$\\frac{-3}{x - 2}$",
+        "$\\frac{-15}{x - 2}$",
+        "$\\frac{2x - 15}{x - 2}$",
+        "$\\frac{2x - 3}{x - 2}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Rewrite $2 - x$ as $-(x - 2)$, which turns the subtraction into addition.",
+      "explanationEn": "Since $2 - x = -(x - 2)$, we have $\\frac{x - 9}{x - 2} - \\frac{x - 6}{-(x - 2)} = \\frac{x - 9}{x - 2} + \\frac{x - 6}{x - 2} = \\frac{2x - 15}{x - 2}$.",
+      "explanationAr": "بما أن $2 - x = -(x - 2)$، تصبح العملية جمعاً: $\\frac{x - 9}{x - 2} + \\frac{x - 6}{x - 2} = \\frac{2x - 15}{x - 2}$."
+    },
+    {
+      "id": "ws-ch06-q16",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Simplify: $\\frac{x - 8}{x^2 - 16} + \\frac{x - 3}{x^2 - 8x + 16}$.",
+      "options": [
+        "$\\frac{2x^2 - 13x + 20}{(x - 4)^2(x + 4)}$",
+        "$\\frac{2x^2 - 11x + 20}{(x - 4)^2(x + 4)}$",
+        "$\\frac{2x - 11}{(x - 4)^2(x + 4)}$",
+        "$\\frac{2x^2 + 20}{(x + 4)(x - 4)}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Factor both denominators to find the LCD $(x - 4)^2(x + 4)$.",
+      "explanationEn": "Factor the denominators: $x^2 - 16 = (x - 4)(x + 4)$ and $x^2 - 8x + 16 = (x - 4)^2$, so $\\text{LCD} = (x - 4)^2(x + 4)$. Rewrite over the LCD: $\\frac{(x - 8)(x - 4) + (x - 3)(x + 4)}{(x - 4)^2(x + 4)} = \\frac{(x^2 - 12x + 32) + (x^2 + x - 12)}{(x - 4)^2(x + 4)} = \\frac{2x^2 - 11x + 20}{(x - 4)^2(x + 4)}$.",
+      "explanationAr": "نحلل المقامين: $x^2 - 16 = (x - 4)(x + 4)$ و $x^2 - 8x + 16 = (x - 4)^2$، إذن $\\text{LCD} = (x - 4)^2(x + 4)$. نوحد المقامين ونجمع البسوط: $\\frac{(x - 8)(x - 4) + (x - 3)(x + 4)}{(x - 4)^2(x + 4)} = \\frac{(x^2 - 12x + 32) + (x^2 + x - 12)}{(x - 4)^2(x + 4)} = \\frac{2x^2 - 11x + 20}{(x - 4)^2(x + 4)}$."
+    },
+    {
+      "id": "ws-ch06-q17",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Solve: $\\frac{2}{y} - \\frac{5}{6} = \\frac{1}{2}$.",
+      "options": [
+        "$-6$",
+        "$\\frac{3}{2}$",
+        "$3$",
+        "$\\frac{2}{3}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply every term by the LCD $6y$ (with $y \\neq 0$).",
+      "explanationEn": "Multiply both sides by the LCD $6y$: $6y \\cdot \\frac{2}{y} - 6y \\cdot \\frac{5}{6} = 6y \\cdot \\frac{1}{2} \\implies 12 - 5y = 3y \\implies 12 = 8y \\implies y = \\frac{12}{8} = \\frac{3}{2}$. Since $\\frac{3}{2} \\neq 0$, it is valid.",
+      "explanationAr": "نضرب طرفي المعادلة في المضاعف المشترك الأصغر للمقامات $6y$: نحصل على $12 - 5y = 3y$، ومنه $12 = 8y \\implies y = \\frac{12}{8} = \\frac{3}{2}$."
+    },
+    {
+      "id": "ws-ch06-q18",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Solve: $\\frac{4}{x} - \\frac{3}{x - 3} = 5$.",
+      "options": [
+        "$-2, -\\frac{5}{6}$",
+        "$-2, -\\frac{6}{5}$",
+        "$\\frac{6}{5}, 2$",
+        "$\\frac{5}{6}, 2$"
+      ],
+      "correctIndex": 2,
+      "hint": "Multiply both sides by the LCD $x(x - 3)$ and solve the resulting quadratic equation.",
+      "explanationEn": "Multiply both sides by $x(x - 3)$ (with $x \\neq 0, 3$): $4(x - 3) - 3x = 5x(x - 3) \\implies x - 12 = 5x^2 - 15x \\implies 5x^2 - 16x + 12 = 0$. Factor: $(5x - 6)(x - 2) = 0$, giving $x = \\frac{6}{5}$ and $x = 2$. Neither makes a denominator zero.",
+      "explanationAr": "نضرب الطرفين في $x(x - 3)$: نحصل على $4(x - 3) - 3x = 5x(x - 3) \\implies x - 12 = 5x^2 - 15x \\implies 5x^2 - 16x + 12 = 0$. بالتحليل: $(5x - 6)(x - 2) = 0$، إذن $x = \\frac{6}{5}$ أو $x = 2$ وكلاهما مقبول."
+    },
+    {
+      "id": "ws-ch06-q19",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Solve: $4a - 3 = \\frac{2 - a}{a - 2}$.",
+      "options": [
+        "$2$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{2}, 2$",
+        "$-\\frac{1}{2}, -2$"
+      ],
+      "correctIndex": 1,
+      "hint": "Remember to check for extraneous solutions that make the denominator $a - 2$ equal to zero.",
+      "explanationEn": "Note that $a \\neq 2$. Multiply both sides by $a - 2$: $(a - 2)(4a - 3) = 2 - a \\implies 4a^2 - 11a + 6 = 2 - a \\implies 4a^2 - 10a + 4 = 0 \\implies 2(2a - 1)(a - 2) = 0$. Thus $a = \\frac{1}{2}$ or $a = 2$. Since $a = 2$ makes the denominator zero, it is extraneous, leaving $a = \\frac{1}{2}$.",
+      "explanationAr": "نلاحظ أن $a \\neq 2$. نضرب الطرفين في $(a - 2)$ فنحصل على $4a^2 - 11a + 6 = 2 - a \\implies 4a^2 - 10a + 4 = 0 \\implies 2(2a - 1)(a - 2) = 0$. إذن $a = \\frac{1}{2}$ أو $a = 2$. القيمة $a = 2$ مرفوضة لأنها تجعل المقام صفراً، فيكون الحل الوحيد هو $a = \\frac{1}{2}$."
+    },
+    {
+      "id": "ws-ch06-q20",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 6",
+      "text": "Solve: $\\frac{1}{x - 3} + \\frac{2x}{x^2 - 9} = \\frac{1}{x + 3}$.",
+      "options": [
+        "All real numbers",
+        "No solution",
+        "$-3$",
+        "$0$"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply by the LCD $(x - 3)(x + 3)$ and check whether the solution makes any denominator zero.",
+      "explanationEn": "Since $x^2 - 9 = (x - 3)(x + 3)$, multiply both sides by $(x - 3)(x + 3)$ (with $x \\neq 3, -3$): $(x + 3) + 2x = x - 3 \\implies 3x + 3 = x - 3 \\implies 2x = -6 \\implies x = -3$. However, $x = -3$ makes $x + 3 = 0$ and $x^2 - 9 = 0$, so it is extraneous. Therefore, there is no solution.",
+      "explanationAr": "نضرب طرفي المعادلة في المضاعف المشترك الأصغر للمقامات $(x - 3)(x + 3)$ (مع الشرط $x \\neq 3, -3$): نحصل على $(x + 3) + 2x = x - 3 \\implies 2x = -6 \\implies x = -3$. لكن $x = -3$ قيمة مستثناة تجعل المقام صفراً، إذن لا يوجد حل (No solution)."
+    },
+    {
+      "id": "ws-ch07-q01",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 7",
+      "text": "If each member of the domain corresponds to at least one member of the range, then the correspondence is a function.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Recall the exact wording of the definition of a function: 'at least one' vs. 'exactly one'.",
+      "explanationEn": "By definition, a correspondence is a function only if each member of the domain corresponds to **exactly one** member of the range. Saying 'at least one' allows a single input to map to two or more outputs, which violates the definition of a function. Therefore, the statement is False.",
+      "explanationAr": "بحسب تعريف الدالة، يجب أن يرتبط كل عنصر في المجال (Domain) بعنصر **واحد فقط** في المدى (Range). عبارة «عنصر واحد على الأقل» (at least one) تسمح بارتباط عنصر واحد بأكثر من قيمة في المدى، وهذا يناقض تعريف الدالة. إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch07-q02",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "For the function $g(x) = |x + 3|$, which of the following statements is correct?",
+      "options": [
+        "$g(x) = 2$ at $x = -1, x = -5$; Range $= \\{y \\mid 0 \\le y \\le 6\\}$",
+        "$g(x) = 2$ at $x = -1, x = -5$; Range $= \\{y \\mid y \\ge 0\\}$",
+        "$g(x) = 2$ at $x = -5$; Range $= \\{y \\mid y \\le 0\\}$",
+        "$g(x) = 2$ at $x = -5$; Range $= \\{y \\mid 0 \\le y \\le 6\\}$"
+      ],
+      "correctIndex": 1,
+      "hint": "Solve $|x + 3| = 2$ for $x$, and recall that the output of an absolute value is always non-negative.",
+      "explanationEn": "Set $g(x) = 2$: $|x + 3| = 2$, which gives $x + 3 = 2$ ($x = -1$) or $x + 3 = -2$ ($x = -5$). Since $|x + 3| \\ge 0$ for all real $x$ and increases without bound as $|x| \\to \\infty$, the range is $\\{y \\mid y \\ge 0\\}$.",
+      "explanationAr": "لإيجاد قيم $x$ عندما $g(x) = 2$: نحل $|x + 3| = 2$ فينتج $x + 3 = 2 \\Rightarrow x = -1$ أو $x + 3 = -2 \\Rightarrow x = -5$. وبما أن القيمة المطلقة دائماً أكبر من أو تساوي صفراً وتمتد إلى $+\\infty$، فإن المدى هو $\\{y \\mid y \\ge 0\\}$."
+    },
+    {
+      "id": "ws-ch07-q03",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 7",
+      "text": "The correspondence mapping $\\text{Apples} \\to 7\\text{ doz}$, $\\text{Oranges} \\to 2\\text{ doz}$, $\\text{Peaches} \\to 2\\text{ doz}$, and $\\text{Cantaloupes} \\to 1\\text{ doz}$ is a function.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Check whether each item in the domain has only one arrow leaving it.",
+      "explanationEn": "Every element in the domain (Apples, Oranges, Peaches, Cantaloupes) corresponds to exactly one element in the range. Even though Oranges and Peaches both map to $2\\text{ doz}$, each domain element still has a unique output, so the correspondence is a function (True).",
+      "explanationAr": "كل عنصر في المجال (Apples, Oranges, Peaches, Cantaloupes) يخرج منه سهم واحد فقط إلى قيمة وحيدة في المدى. اشتراك عنصرين مختلفين في نفس المخرج ($2\\text{ doz}$) لا يمنع كون العلاقة دالة. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch07-q04",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "Which of the following sets of ordered pairs represents a function?",
+      "options": [
+        "$\\{(-5, 1), (5, 1), (1, 1), (-1, 1)\\}$",
+        "$\\{(-5, -5), (5, 5), (1, -5), (5, 1)\\}$",
+        "$\\{(-5, -1), (-1, 0), (1, -5), (-1, -5)\\}$",
+        "$\\{(-5, 1), (1, -5), (5, -5), (1, 5)\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "In a function, no two ordered pairs can have the same first coordinate ($x$-value) with different second coordinates.",
+      "explanationEn": "In option (a), all first coordinates ($-5, 5, 1, -1$) are distinct, so each input has exactly one output. In (b), $x = 5$ maps to both $5$ and $1$; in (c), $x = -1$ maps to both $0$ and $-5$; in (d), $x = 1$ maps to both $-5$ and $5$. Thus only (a) is a function.",
+      "explanationAr": "في الخيار الأول جميع قيم $x$ مختلفة ($-5, 5, 1, -1$)، لذا كل مدخل له مخرج واحد فقط وتمثل دالة. أما في بقية الخيارات فيتكرر الإحداثي الأول ($x$) مع قيم مختلفة لـ $y$ ($5$ في b، و$-1$ في c، و$1$ في d)، لذا فهي ليست دوال."
+    },
+    {
+      "id": "ws-ch07-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "The domain of $f(x) = \\frac{x - 2}{3x + 4}$ is:",
+      "options": [
+        "$\\{x \\mid x \\text{ is a real number and } x \\neq -\\frac{4}{3}\\}$",
+        "$\\{x \\mid x \\text{ is a real number and } x \\neq -\\frac{3}{4}\\}$",
+        "$\\{x \\mid x \\text{ is a real number and } x \\neq -4\\}$",
+        "$\\{x \\mid x \\text{ is a real number and } x \\neq 0\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "For a rational function, exclude all $x$-values that make the denominator equal to zero.",
+      "explanationEn": "The denominator cannot be zero: $3x + 4 \\neq 0 \\implies 3x \\neq -4 \\implies x \\neq -\\frac{4}{3}$. Therefore, the domain is $\\{x \\mid x \\text{ is a real number and } x \\neq -\\frac{4}{3}\\}$.",
+      "explanationAr": "الدالة كسرية، لذا نستبعد القيم التي تجعل المقام يساوي صفراً: $3x + 4 \\neq 0 \\implies 3x \\neq -4 \\implies x \\neq -\\frac{4}{3}$. إذن المجال هو جميع الأعداد الحقيقية عدا $-\\frac{4}{3}$."
+    },
+    {
+      "id": "ws-ch07-q06",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 7",
+      "text": "If a vertical line cannot cross a graph more than once, then the graph is the graph of a function.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Recall the Vertical Line Test for graphs of functions.",
+      "explanationEn": "According to the Vertical Line Test, a graph represents a function if and only if no vertical line intersects the graph at more than one point. Therefore, the statement is True.",
+      "explanationAr": "بحسب اختبار الخط الرأسي (Vertical Line Test)، يكون الرسم البياني ممثلاً لدالة إذا وفقط إذا لم يقطعه أي خط رأسي في أكثر من نقطة واحدة. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch07-q07",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "What is the equation of the line that passes through the points $(-1, 0)$ and $(0, -2)$?",
+      "options": [
+        "$x + 2y = -2$",
+        "$-x + 2y = 2$",
+        "$2x + y = -2$",
+        "$x - 2y = 2$"
+      ],
+      "correctIndex": 2,
+      "hint": "Find the slope $m = \\frac{y_2 - y_1}{x_2 - x_1}$ and use the $y$-intercept $(0, -2)$.",
+      "explanationEn": "The slope is $m = \\frac{-2 - 0}{0 - (-1)} = \\frac{-2}{1} = -2$, and the $y$-intercept is $b = -2$. Using $y = mx + b$, we get $y = -2x - 2$, which rearranges to $2x + y = -2$.",
+      "explanationAr": "نحسب الميل: $m = \\frac{-2 - 0}{0 - (-1)} = -2$، والمقطع الصادي هو $b = -2$. بالتعويض في $y = mx + b$ نحصل على $y = -2x - 2$، وبنقل $-2x$ للطرف الآخر تصبح $2x + y = -2$."
+    },
+    {
+      "id": "ws-ch07-q08",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "The slope of the line that passes through $(0, -r)$ and $(-r, 0)$ (where $r \\neq 0$) is:",
+      "options": [
+        "$m = 0$",
+        "$m = 1$",
+        "$m = -1$",
+        "$m$ is undefined"
+      ],
+      "correctIndex": 2,
+      "hint": "Apply the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$ carefully with the negative signs.",
+      "explanationEn": "Using the slope formula: $m = \\frac{0 - (-r)}{-r - 0} = \\frac{r}{-r} = -1$ (since $r \\neq 0$).",
+      "explanationAr": "باستخدام قانون الميل: $m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{0 - (-r)}{-r - 0} = \\frac{r}{-r} = -1$."
+    },
+    {
+      "id": "ws-ch07-q09",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "Find an equation of the line having slope $-5$ and containing the point $(2, -3)$.",
+      "options": [
+        "$y = -5x - 13$",
+        "$y = -5x + 13$",
+        "$y = -5x + 7$",
+        "$y = -5x - 12$"
+      ],
+      "correctIndex": 2,
+      "hint": "Use the point-slope formula $y - y_1 = m(x - x_1)$.",
+      "explanationEn": "Substitute $m = -5$ and $(x_1, y_1) = (2, -3)$ into $y - y_1 = m(x - x_1)$: $y - (-3) = -5(x - 2) \\implies y + 3 = -5x + 10 \\implies y = -5x + 7$.",
+      "explanationAr": "نعوض في معادلة الميل ونقطة $y - y_1 = m(x - x_1)$: $y - (-3) = -5(x - 2) \\implies y + 3 = -5x + 10 \\implies y = -5x + 7$."
+    },
+    {
+      "id": "ws-ch07-q10",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "Find an equation of the line containing the point $(3, 5)$ and parallel to the line $y - 2x = 6$.",
+      "options": [
+        "$y = 2x$",
+        "$y = 2x - 11$",
+        "$y = -2x + 1$",
+        "$y = 2x - 1$"
+      ],
+      "correctIndex": 3,
+      "hint": "Rewrite $y - 2x = 6$ in slope-intercept form to find the slope; parallel lines have the same slope.",
+      "explanationEn": "Rewrite $y - 2x = 6$ as $y = 2x + 6$, so its slope is $m = 2$. A parallel line also has $m = 2$. Using $(3, 5)$: $y - 5 = 2(x - 3) \\implies y = 2x - 6 + 5 \\implies y = 2x - 1$.",
+      "explanationAr": "نرتب المعادلة المعطاة على الصورة $y = mx + b$ فتصبح $y = 2x + 6$، إذن الميل $m = 2$. المستقيم الموازي له نفس الميل $m = 2$، وبالتعويض بالنقطة $(3, 5)$: $y - 5 = 2(x - 3) \\implies y = 2x - 6 + 5 = 2x - 1$."
+    },
+    {
+      "id": "ws-ch07-q11",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 7",
+      "text": "The equation $x = 5$ is called a constant function.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Check whether $x = 5$ is a vertical line or a horizontal line.",
+      "explanationEn": "The equation $x = 5$ represents a vertical line, which fails the Vertical Line Test and is not a function at all. A constant function has the form $y = c$ (a horizontal line). Therefore, the statement is False.",
+      "explanationAr": "المعادلة $x = 5$ تمثل خطاً رأسياً وهي ليست دالة أصلاً (تفشل في اختبار الخط الرأسي). الدالة الثابتة تكون على الصورة $y = c$ (خط أفقي). إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch07-q12",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "The lines $x = 3$ and $y = -1$ are:",
+      "options": [
+        "Parallel",
+        "Perpendicular",
+        "The same line",
+        "Neither parallel nor perpendicular"
+      ],
+      "correctIndex": 1,
+      "hint": "Determine the orientation of $x = 3$ (vertical) and $y = -1$ (horizontal).",
+      "explanationEn": "The line $x = 3$ is vertical and the line $y = -1$ is horizontal. Any vertical line and any horizontal line intersect at a $90^\\circ$ angle, so they are perpendicular.",
+      "explanationAr": "المستقيم $x = 3$ خط رأسي والمستقيم $y = -1$ خط أفقي، وأي خط رأسي يكون متعامداً مع أي خط أفقي (يصنعان زاوية $90^\\circ$). إذن المستقيمان متعامدان (Perpendicular)."
+    },
+    {
+      "id": "ws-ch07-q13",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "Two nonvertical lines are parallel if:",
+      "options": [
+        "They have the same slope and different $y$-intercepts.",
+        "They have the same slope and the same $y$-intercept.",
+        "They have different slopes and different $y$-intercepts.",
+        "They have different slopes and the same $y$-intercept."
+      ],
+      "correctIndex": 0,
+      "hint": "Parallel lines never intersect, so they must have the same tilt (slope) without being the exact same line.",
+      "explanationEn": "Two distinct nonvertical lines are parallel if and only if they have the same slope ($m_1 = m_2$) and different $y$-intercepts ($b_1 \\neq b_2$). If they also had the same $y$-intercept, they would be the same line.",
+      "explanationAr": "يكون المستقيمان غير الرأسيين متوازيين إذا وفقط إذا كان لهما نفس الميل ($m_1 = m_2$) ومقطعان صاديان مختلفان ($b_1 \\neq b_2$)؛ لأن تساوي المقطع الصادي أيضاً يجعلهما نفس المستقيم."
+    },
+    {
+      "id": "ws-ch07-q14",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 7",
+      "text": "The graph of $x = 0$ is a horizontal line, and its $x$-intercept is $(5, 0)$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "What line is $x = 0$ in the coordinate plane?",
+      "explanationEn": "The graph of $x = 0$ is the $y$-axis, which is a **vertical** line (not horizontal), and its $x$-intercept is $(0, 0)$ (not $(5, 0)$). Therefore, the statement is False.",
+      "explanationAr": "معادلة $x = 0$ تمثل محور الصادات وهو خط **رأسي** وليس أفقياً، ومقطعه السيني هو $(0, 0)$ وليس $(5, 0)$. إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch07-q15",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 7",
+      "text": "What is the equation of the line that has slope $-\\frac{3}{2}$ and $y$-intercept $(0, -1)$?",
+      "options": [
+        "$y = -\\frac{3}{2}x - 1$",
+        "$y = -\\frac{3}{2}x$",
+        "$y = \\frac{2}{3}x - 1$",
+        "$y = -\\frac{3}{2}x + 1$"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute $m = -\\frac{3}{2}$ and $b = -1$ directly into $y = mx + b$.",
+      "explanationEn": "Using slope-intercept form $y = mx + b$ with $m = -\\frac{3}{2}$ and $b = -1$, we obtain $y = -\\frac{3}{2}x - 1$.",
+      "explanationAr": "بالتعويض المباشر في معادلة الميل والمقطع الصادي $y = mx + b$ بقيمتي $m = -\\frac{3}{2}$ و$b = -1$ نحصل على $y = -\\frac{3}{2}x - 1$."
+    },
+    {
+      "id": "ws-ch08-q01",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 8",
+      "text": "If a system of equations has no solution, then it is:",
+      "options": [
+        "inconsistent",
+        "dependent",
+        "independent",
+        "consistent"
+      ],
+      "correctIndex": 0,
+      "hint": "Recall the term for a system with at least one solution vs. no solution.",
+      "explanationEn": "A system of equations with at least one solution is called consistent, whereas a system with no solution is called **inconsistent**.",
+      "explanationAr": "النظام الذي له حل واحد على الأقل يُسمى متسقاً (consistent)، أما النظام الذي ليس له أي حل فيُسمى غير متسق (inconsistent)."
+    },
+    {
+      "id": "ws-ch08-q02",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 8",
+      "text": "If the graphs of a system of equations in two variables are the same line, then the equations are independent.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "When two equations represent the exact same line, one equation is a multiple of the other.",
+      "explanationEn": "When two equations have the exact same line as their graph, the system has infinitely many solutions and the equations are **dependent**, not independent. Therefore, the statement is False.",
+      "explanationAr": "عندما يمثل نظام المعادلتين نفس المستقيم (عدد لا نهائي من الحلول)، تكون المعادلتان **مرتبطتين** (dependent) وليستا مستقلتين (independent). إذن العبارة خاطئة (False)."
+    },
+    {
+      "id": "ws-ch08-q03",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 8",
+      "text": "Classify the system of equations $4x + 3y = 5$ and $y = 6x + 9$ as consistent or inconsistent, and the equations as dependent or independent:",
+      "options": [
+        "inconsistent, independent",
+        "inconsistent, dependent",
+        "consistent, independent",
+        "consistent, dependent"
+      ],
+      "correctIndex": 2,
+      "hint": "Compare the slopes of the two lines by writing both in $y = mx + b$ form.",
+      "explanationEn": "Rewriting the first equation gives $y = -\\frac{4}{3}x + \\frac{5}{3}$, which has slope $m_1 = -\\frac{4}{3}$. The second equation $y = 6x + 9$ has slope $m_2 = 6$. Since $m_1 \\neq m_2$, the lines intersect at exactly one point, so the system is **consistent, independent**.",
+      "explanationAr": "بكتابة المعادلة الأولى على الصورة $y = mx + b$ نحصل على $y = -\\frac{4}{3}x + \\frac{5}{3}$ بميل $m_1 = -\\frac{4}{3}$، بينما ميل الثانية هو $m_2 = 6$. بما أن الميلين مختلفان، يتقاطع المستقيمان في نقطة واحدة، لذا النظام متسق ومستقل (consistent, independent)."
+    },
+    {
+      "id": "ws-ch08-q04",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 8",
+      "text": "The vertical line $x = a$ and the horizontal line $y = b$ intersect at exactly one point, $(a, b)$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Find the point whose $x$-coordinate is $a$ and whose $y$-coordinate is $b$.",
+      "explanationEn": "Every point on $x = a$ has first coordinate $a$, and every point on $y = b$ has second coordinate $b$. The unique ordered pair satisfying both equations is $(a, b)$. Therefore, the statement is True.",
+      "explanationAr": "جميع نقاط المستقيم الرأسي $x = a$ إحداثيها السيني $a$، وجميع نقاط المستقيم الأفقي $y = b$ إحداثيها الصادي $b$، لذا يتقاطعان في نقطة وحيدة هي $(a, b)$. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch08-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 8",
+      "text": "For the system of equations $2y - 2x = 6$ and $x - y = 3$, how many solutions are there?",
+      "options": [
+        "An infinite number of solutions",
+        "No solution",
+        "Exactly one solution",
+        "Exactly two solutions"
+      ],
+      "correctIndex": 1,
+      "hint": "Write both equations in slope-intercept form $y = mx + b$ and compare their slopes and $y$-intercepts.",
+      "explanationEn": "From $2y - 2x = 6$, dividing by $2$ gives $y = x + 3$ (slope $1$, $y$-intercept $3$). From $x - y = 3$, we get $y = x - 3$ (slope $1$, $y$-intercept $-3$). Since the lines have the same slope and different $y$-intercepts, they are parallel and never intersect, so there is **no solution**.",
+      "explanationAr": "المعادلة الأولى $2y - 2x = 6$ تكافئ $y = x + 3$، والمعادلة الثانية $x - y = 3$ تكافئ $y = x - 3$. للمستقيمين نفس الميل ($1$) ومقطعان صاديان مختلفان ($3$ و$-3$)، فهما متوازيان ولا يتقاطعان، إذن لا يوجد حل (No solution)."
+    },
+    {
+      "id": "ws-ch08-q06",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 8",
+      "text": "For the system of equations $2y - 2x = 6$ and $x - y = 3$, the system is ______ and the equations are ______.",
+      "options": [
+        "consistent, dependent",
+        "consistent, independent",
+        "inconsistent, dependent",
+        "inconsistent, independent"
+      ],
+      "correctIndex": 3,
+      "hint": "Two parallel distinct lines have no solution and are not the same line.",
+      "explanationEn": "Since $2y - 2x = 6 \\iff y = x + 3$ and $x - y = 3 \\iff y = x - 3$ are distinct parallel lines, the system has no solution (inconsistent) and the equations represent different lines (independent).",
+      "explanationAr": "بما أن المستقيمين $y = x + 3$ و$y = x - 3$ متوازيان ومختلفان، فلا يوجد حل (النظام غير متسق inconsistent)، والمعادلتان غير متطابقتين (مستقلتان independent)."
+    },
+    {
+      "id": "ws-ch08-q07",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 8",
+      "text": "What is the solution of the system of equations $y = 4 - x$ and $y = x - 6$?",
+      "options": [
+        "One solution at $(5, -1)$",
+        "No solution",
+        "Infinitely many solutions",
+        "One solution at $(-1, 5)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Set $4 - x = x - 6$ to solve for $x$, then substitute back to find $y$.",
+      "explanationEn": "Setting the two expressions for $y$ equal: $4 - x = x - 6 \\implies 10 = 2x \\implies x = 5$. Substituting into $y = 4 - x$ gives $y = 4 - 5 = -1$. Thus there is one solution at $(5, -1)$.",
+      "explanationAr": "بمساواة المعادلتين: $4 - x = x - 6 \\implies 2x = 10 \\implies x = 5$. بالتعويض في $y = 4 - x$ نجد $y = 4 - 5 = -1$. إذن يوجد حل وحيد عند النقطة $(5, -1)$."
+    },
+    {
+      "id": "ws-ch08-q08",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 8",
+      "text": "Solve the system of equations $y = 1 - 2x$ and $3x + 5y = 12$.",
+      "options": [
+        "$(1, -3)$",
+        "$(-1, 3)$",
+        "$(1, -1)$",
+        "No solution"
+      ],
+      "correctIndex": 1,
+      "hint": "Substitute $y = 1 - 2x$ into $3x + 5y = 12$.",
+      "explanationEn": "Substitute $y = 1 - 2x$ into the second equation: $3x + 5(1 - 2x) = 12 \\implies 3x + 5 - 10x = 12 \\implies -7x = 7 \\implies x = -1$. Then $y = 1 - 2(-1) = 1 + 2 = 3$. The solution is $(-1, 3)$.",
+      "explanationAr": "نعوض $y = 1 - 2x$ في المعادلة الثانية: $3x + 5(1 - 2x) = 12 \\implies 3x + 5 - 10x = 12 \\implies -7x = 7 \\implies x = -1$. ثم نعوض في الأولى: $y = 1 - 2(-1) = 3$. إذن الحل هو $(-1, 3)$."
+    },
+    {
+      "id": "ws-ch08-q09",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 8",
+      "text": "Find the second coordinate ($y$-value) of the solution to the system $x + y = 9$ and $2x - y = -3$.",
+      "options": [
+        "$7$",
+        "$2$",
+        "$-7$",
+        "$-2$"
+      ],
+      "correctIndex": 0,
+      "hint": "Add the two equations to eliminate $y$ first, find $x$, and then solve for $y$.",
+      "explanationEn": "Adding the two equations eliminates $y$: $(x + y) + (2x - y) = 9 + (-3) \\implies 3x = 6 \\implies x = 2$. Substituting $x = 2$ into $x + y = 9$ gives $2 + y = 9 \\implies y = 7$. The second coordinate is $7$.",
+      "explanationAr": "بجمع المعادلتين لحذف $y$: $3x = 6 \\implies x = 2$. بالتعويض في المعادلة الأولى $x + y = 9$: $2 + y = 9 \\implies y = 7$. إذن الإحداثي الثاني ($y$) هو $7$."
+    },
+    {
+      "id": "ws-ch08-q10",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 8",
+      "text": "The ordered pair $(1, 3)$ is a solution for the system $2a + 3b = 11$ and $4a - 5b = -11$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute $a = 1$ and $b = 3$ into both equations to check if both are satisfied.",
+      "explanationEn": "Check the first equation: $2(1) + 3(3) = 2 + 9 = 11$ (true). Check the second equation: $4(1) - 5(3) = 4 - 15 = -11$ (true). Since $(1, 3)$ satisfies both equations, the statement is True.",
+      "explanationAr": "نعوض $a = 1$ و$b = 3$ في المعادلتين: الأولى $2(1) + 3(3) = 11$ (صحيحة)، والثانية $4(1) - 5(3) = 4 - 15 = -11$ (صحيحة). إذن $(1, 3)$ حل للنظام والعبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch09-q01",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 9",
+      "text": "The number $27$ is a solution for the inequality $3x + 5 \\le -10$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "hint": "Substitute $x = 27$ into $3x + 5 \\le -10$ and check whether the resulting statement is true.",
+      "explanationEn": "Substituting $x = 27$ gives $3(27) + 5 = 81 + 5 = 86$. Since $86 \\le -10$ is false, $27$ is not a solution. Therefore, the statement is False.",
+      "explanationAr": "بالتعويض بـ $x = 27$ في المتباينة: $3(27) + 5 = 81 + 5 = 86$. وبما أن $86 \\le -10$ عبارة خاطئة، فإن $27$ ليس حلاً للمتباينة. إذن الإجابة خطأ (False)."
+    },
+    {
+      "id": "ws-ch09-q02",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "The interval notation for $\\{b \\mid b > 2\\}$ is:",
+      "options": [
+        "$(-\\infty, 2)$",
+        "$(-2, 2)$",
+        "$(2, \\infty)$",
+        "$[2, \\infty)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Strict inequality $>$ uses a parenthesis $($ rather than a bracket $[$.",
+      "explanationEn": "The set $\\{b \\mid b > 2\\}$ consists of all real numbers strictly greater than $2$. Since $2$ is not included and the values extend to $+\\infty$, the interval notation is $(2, \\infty)$.",
+      "explanationAr": "المجموعة $\\{b \\mid b > 2\\}$ تمثل جميع الأعداد الحقيقية الأكبر تماماً من $2$ (العدد $2$ غير داخل في الفترة لذا نستخدم قوساً مفتوحاً)، فتُكتب على صورة الفترة $(2, \\infty)$."
+    },
+    {
+      "id": "ws-ch09-q03",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "The interval notation for $\\{x \\mid -3 \\le x < 3\\}$ is:",
+      "options": [
+        "$[-3, 3)$",
+        "$(-3, 3]$",
+        "$(-\\infty, -3) \\cup [3, \\infty)$",
+        "$(-3, 3)$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use a bracket for $\\le$ (included endpoint) and a parenthesis for $<$ (excluded endpoint).",
+      "explanationEn": "Because $-3 \\le x$, the endpoint $-3$ is included (bracket $[$). Because $x < 3$, the endpoint $3$ is excluded (parenthesis $)$). Thus the interval notation is $[-3, 3)$.",
+      "explanationAr": "العلامة $\\le$ تعني أن $-3$ داخل في الفترة فنضع قوساً مغلقاً $[$، والعلامة $<$ تعني أن $3$ غير داخل فنضع قوساً مفتوحاً $)$. إذن الفترة هي $[-3, 3)$."
+    },
+    {
+      "id": "ws-ch09-q04",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "The set-builder notation for the solution of $y - 8 \\le -10$ is:",
+      "options": [
+        "$\\{y \\mid y \\le -2\\}$",
+        "$\\{y \\mid y \\ge -2\\}$",
+        "$\\{y \\mid y < -2\\}$",
+        "$\\{y \\mid y > -2\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Add $8$ to both sides of the inequality.",
+      "explanationEn": "Adding $8$ to both sides of $y - 8 \\le -10$ gives $y \\le -10 + 8$, so $y \\le -2$. In set-builder notation, this is $\\{y \\mid y \\le -2\\}$.",
+      "explanationAr": "بإضافة $8$ إلى طرفي المتباينة $y - 8 \\le -10$ نحصل على $y \\le -10 + 8 \\implies y \\le -2$. وبصيغة المجموعة تكون $\\{y \\mid y \\le -2\\}$."
+    },
+    {
+      "id": "ws-ch09-q05",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "The interval notation for the solution of $-6 \\le 2y \\le 8$ is:",
+      "options": [
+        "$y \\in [-3, 4]$",
+        "$y \\in [-6, 8]$",
+        "$y \\in [-3, 1]$",
+        "$y \\in [-6, 6]$"
+      ],
+      "correctIndex": 0,
+      "hint": "Divide all three parts of the compound inequality by $2$.",
+      "explanationEn": "Dividing all three parts of $-6 \\le 2y \\le 8$ by the positive number $2$ preserves the inequality signs: $-3 \\le y \\le 4$, which in interval notation is $y \\in [-3, 4]$.",
+      "explanationAr": "بقسمة جميع أطراف المتباينة $-6 \\le 2y \\le 8$ على العدد الموجب $2$ نحصل على $-3 \\le y \\le 4$، وبصيغة الفترة تكون $y \\in [-3, 4]$."
+    },
+    {
+      "id": "ws-ch09-q06",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "The ______ of two sets $A$ and $B$ is the set of all members that are common to $A$ and $B$.",
+      "options": [
+        "intersection",
+        "union",
+        "difference",
+        "complement"
+      ],
+      "correctIndex": 0,
+      "hint": "Which set operation corresponds to 'and' (elements in both sets)?",
+      "explanationEn": "The **intersection** of two sets $A$ and $B$, denoted $A \\cap B$, is the set of all elements that belong to both $A$ and $B$.",
+      "explanationAr": "**التقاطع** (intersection) بين مجموعتين $A$ و$B$ (ويرمز له $A \\cap B$) هو مجموعة جميع العناصر المشتركة بين $A$ و$B$."
+    },
+    {
+      "id": "ws-ch09-q07",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Two sets with an empty intersection are said to be disjoint sets.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Recall the definition of disjoint sets ($A \\cap B = \\emptyset$).",
+      "explanationEn": "By definition, two sets $A$ and $B$ are called **disjoint** if they have no elements in common, i.e., $A \\cap B = \\emptyset$. Therefore, the statement is True.",
+      "explanationAr": "بحسب التعريف، تُسمى المجموعتان منفصلتين (disjoint sets) إذا كان تقاطعهما خالياً ($A \\cap B = \\emptyset$). إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch09-q08",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Find $\\{1, 5, 10, 15\\} \\cup \\{5, 15, 20\\}$:",
+      "options": [
+        "$\\{1, 5, 10, 15, 20\\}$",
+        "$\\{5, 15\\}$",
+        "$\\{1, 5, 15, 20\\}$",
+        "$\\{1, 5, 10, 20\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "The union $\\cup$ combines all elements from both sets without repeating duplicates.",
+      "explanationEn": "Taking all distinct elements that appear in either $\\{1, 5, 10, 15\\}$ or $\\{5, 15, 20\\}$ gives $\\{1, 5, 10, 15, 20\\}$.",
+      "explanationAr": "الاتحاد ($\\cup$) يجمع جميع عناصر المجموعتين بدون تكرار، فينتج $\\{1, 5, 10, 15, 20\\}$."
+    },
+    {
+      "id": "ws-ch09-q09",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Write the compound inequality $x < -4 \\text{ or } x > 0$ in interval notation:",
+      "options": [
+        "$(-\\infty, -4) \\cup (0, \\infty)$",
+        "$(-\\infty, -4) \\cap (0, \\infty)$",
+        "$\\emptyset$",
+        "$(-4, 0)$"
+      ],
+      "correctIndex": 0,
+      "hint": "The word 'or' corresponds to the union $\\cup$ of the two solution intervals.",
+      "explanationEn": "The inequality $x < -4$ corresponds to $(-\\infty, -4)$, and $x > 0$ corresponds to $(0, \\infty)$. Because they are joined by 'or', we take their union: $(-\\infty, -4) \\cup (0, \\infty)$.",
+      "explanationAr": "المتباينة $x < -4$ تمثل الفترة $(-\\infty, -4)$، والمتباينة $x > 0$ تمثل الفترة $(0, \\infty)$. والرابط «أو» (or) يعني الاتحاد ($\\cup$)، فتكون الإجابة $(-\\infty, -4) \\cup (0, \\infty)$."
+    },
+    {
+      "id": "ws-ch09-q10",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Which compound inequality has the solution interval $(-2, 4]$?",
+      "options": [
+        "$-11 < 4x - 3 \\text{ and } 4x - 3 < 13$",
+        "$-11 < 4x - 3 \\text{ and } 4x - 3 \\ge 13$",
+        "$-11 < 4x - 3 \\text{ or } 4x - 3 \\le 13$",
+        "$-11 < 4x - 3 \\text{ and } 4x - 3 \\le 13$"
+      ],
+      "correctIndex": 3,
+      "hint": "Solve both parts for $x$ and note that a bounded interval $(-2, 4]$ requires 'and', with $<$ on the left and $\\le$ on the right.",
+      "explanationEn": "Solving $-11 < 4x - 3$ gives $-8 < 4x \\implies x > -2$. Solving $4x - 3 \\le 13$ gives $4x \\le 16 \\implies x \\le 4$. Combining with 'and' produces $-2 < x \\le 4$, which is the interval $(-2, 4]$.",
+      "explanationAr": "بحل $-11 < 4x - 3$ نجد $-8 < 4x \\implies x > -2$، وبحل $4x - 3 \\le 13$ نجد $4x \\le 16 \\implies x \\le 4$. والرابط «و» (and) يعطي تقاطعهما وهو $-2 < x \\le 4$ أي الفترة $(-2, 4]$."
+    },
+    {
+      "id": "ws-ch09-q11",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Find the solution set for the compound inequality $5 - 7x > 19 \\text{ and } 2 - 3x < -4$:",
+      "options": [
+        "$(-2, 2)$",
+        "$(-\\infty, -2) \\cup (2, \\infty)$",
+        "$\\emptyset$",
+        "$[-2, 2)$"
+      ],
+      "correctIndex": 2,
+      "hint": "Remember to reverse the inequality sign when dividing by a negative number, then take the intersection ('and').",
+      "explanationEn": "First inequality: $5 - 7x > 19 \\implies -7x > 14 \\implies x < -2$, i.e., $(-\\infty, -2)$. Second inequality: $2 - 3x < -4 \\implies -3x < -6 \\implies x > 2$, i.e., $(2, \\infty)$. Because of 'and', we take the intersection $(-\\infty, -2) \\cap (2, \\infty) = \\emptyset$.",
+      "explanationAr": "الأولى: $5 - 7x > 19 \\implies -7x > 14 \\implies x < -2$ (عكسنا الإشارة عند القسمة على سالب). الثانية: $2 - 3x < -4 \\implies -3x < -6 \\implies x > 2$. وبما أن الرابط هو «and» نأخذ التقاطع: $(-\\infty, -2) \\cap (2, \\infty) = \\emptyset$."
+    },
+    {
+      "id": "ws-ch09-q12",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Which compound inequality has the solution interval $(-\\infty, 1] \\cup [5, \\infty)$?",
+      "options": [
+        "$x - 5 \\le -4 \\text{ or } 2x - 7 \\ge 3$",
+        "$x - 5 \\le -4 \\text{ and } 2x - 7 \\ge 3$",
+        "$x - 5 \\ge -4 \\text{ or } 2x - 7 \\le 3$",
+        "$x - 5 \\ge -4 \\text{ and } 2x - 7 \\le 3$"
+      ],
+      "correctIndex": 0,
+      "hint": "A union of two rays pointing outward requires 'or', with $x \\le 1$ and $x \\ge 5$.",
+      "explanationEn": "Solving $x - 5 \\le -4$ gives $x \\le 1$, i.e., $(-\\infty, 1]$. Solving $2x - 7 \\ge 3$ gives $2x \\ge 10 \\implies x \\ge 5$, i.e., $[5, \\infty)$. Joined by 'or', the solution is $(-\\infty, 1] \\cup [5, \\infty)$.",
+      "explanationAr": "بحل $x - 5 \\le -4$ نحصل على $x \\le 1$، وبحل $2x - 7 \\ge 3$ نحصل على $2x \\ge 10 \\implies x \\ge 5$. ومع الرابط «or» يكون الحل $(-\\infty, 1] \\cup [5, \\infty)$."
+    },
+    {
+      "id": "ws-ch09-q13",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Simplify $\\left|\\frac{x^4}{-y}\\right|$ (where $y \\neq 0$):",
+      "options": [
+        "$\\frac{x^4}{|-y|}$",
+        "$\\frac{|x^4|}{-y}$",
+        "$\\frac{x^4}{|y|}$",
+        "$\\frac{|x^4|}{y}$"
+      ],
+      "correctIndex": 2,
+      "hint": "Use $\\left|\\frac{a}{b}\\right| = \\frac{|a|}{|b|}$, note that $x^4 \\ge 0$ for all real $x$, and $|-y| = |y|$.",
+      "explanationEn": "By the quotient property of absolute value, $\\left|\\frac{x^4}{-y}\\right| = \\frac{|x^4|}{|-y|}$. Since $x^4 \\ge 0$ for every real number $x$, $|x^4| = x^4$, and $|-y| = |-1|\\cdot|y| = |y|$. Thus the simplified expression is $\\frac{x^4}{|y|}$.",
+      "explanationAr": "نوزع القيمة المطلقة على البسط والمقام: $\\frac{|x^4|}{|-y|}$. وبما أن $x^4 \\ge 0$ دائماً فإن $|x^4| = x^4$، وبما أن $|-y| = |y|$ فإن التبسيط النهائي هو $\\frac{x^4}{|y|}$."
+    },
+    {
+      "id": "ws-ch09-q14",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 9",
+      "text": "For all real numbers $a$ and $b$, $|a - b| = |b - a|$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Factor out $-1$ inside the absolute value: $a - b = -(b - a)$.",
+      "explanationEn": "Since $a - b = -(b - a)$, we have $|a - b| = |-(b - a)| = |-1|\\cdot|b - a| = |b - a|$. Geometrically, both represent the distance between $a$ and $b$ on the number line. Therefore, the statement is True.",
+      "explanationAr": "بما أن $a - b = -(b - a)$ فإن $|a - b| = |-(b - a)| = |-1|\\cdot|b - a| = |b - a|$، وهما يمثلان المسافة بين $a$ و$b$ على خط الأعداد. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch09-q15",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Find the solution set for the equation $|6x| + 8 = 32$:",
+      "options": [
+        "$x = -2;\\; x = 3$",
+        "$x = -5;\\; x = 5$",
+        "$x = -4;\\; x = 4$",
+        "$x = -3;\\; x = 2$"
+      ],
+      "correctIndex": 2,
+      "hint": "Isolate $|6x|$ first by subtracting $8$ from both sides.",
+      "explanationEn": "Subtract $8$ from both sides: $|6x| = 24$. This gives two cases: $6x = 24 \\implies x = 4$, or $6x = -24 \\implies x = -4$. Thus $x = -4;\\; x = 4$.",
+      "explanationAr": "نعزل القيمة المطلقة أولاً: $|6x| = 32 - 8 = 24$. إذن إما $6x = 24 \\implies x = 4$ أو $6x = -24 \\implies x = -4$. إذن الحل هو $x = -4;\\; x = 4$."
+    },
+    {
+      "id": "ws-ch09-q16",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Find the solution set for the equation $|2x - 6| = -8$:",
+      "options": [
+        "$3$",
+        "$-1$",
+        "$-7$",
+        "$\\emptyset$"
+      ],
+      "correctIndex": 3,
+      "hint": "Can an absolute value ever be negative?",
+      "explanationEn": "The absolute value of any real number is always non-negative ($|2x - 6| \\ge 0$). Therefore, $|2x - 6|$ can never equal $-8$, and the solution set is $\\emptyset$.",
+      "explanationAr": "القيمة المطلقة لأي عدد حقيقي تكون دائماً غير سالبة ($\\ge 0$)، لذا يستحيل أن تساوي $-8$. إذن مجموعة الحل هي المجموعة الخالية $\\emptyset$."
+    },
+    {
+      "id": "ws-ch09-q17",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Find the solution set for the equation $|t - 7| - 5 = -4$:",
+      "options": [
+        "$t = 6;\\; t = 8$",
+        "$t = 4;\\; t = 7$",
+        "$t = 3;\\; t = 8$",
+        "$t = 6;\\; t = 6$"
+      ],
+      "correctIndex": 0,
+      "hint": "Add $5$ to both sides to isolate $|t - 7|$ before splitting into two equations.",
+      "explanationEn": "Add $5$ to both sides: $|t - 7| = -4 + 5 = 1$. Then $t - 7 = 1 \\implies t = 8$, or $t - 7 = -1 \\implies t = 6$. Thus $t = 6;\\; t = 8$.",
+      "explanationAr": "ننقل $-5$ للطرف الآخر: $|t - 7| = -4 + 5 = 1$. إذن إما $t - 7 = 1 \\implies t = 8$ أو $t - 7 = -1 \\implies t = 6$. إذن الحل هو $t = 6;\\; t = 8$."
+    },
+    {
+      "id": "ws-ch09-q18",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Find the solution set for the equation $|x - 15| = |x + 8|$:",
+      "options": [
+        "$\\left\\{\\frac{7}{2}\\right\\}$",
+        "$\\emptyset$",
+        "$\\left\\{\\frac{5}{2}\\right\\}$",
+        "$\\left\\{\\frac{9}{2}\\right\\}$"
+      ],
+      "correctIndex": 0,
+      "hint": "Use $|A| = |B| \\iff A = B \\text{ or } A = -B$.",
+      "explanationEn": "Set up the two cases: (1) $x - 15 = x + 8 \\implies -15 = 8$ (no solution). (2) $x - 15 = -(x + 8) \\implies x - 15 = -x - 8 \\implies 2x = 7 \\implies x = \\frac{7}{2}$. Thus the solution set is $\\left\\{\\frac{7}{2}\\right\\}$.",
+      "explanationAr": "لدينا حالتان: الأولى $x - 15 = x + 8 \\implies 0 = 23$ (مستحيلة). الثانية $x - 15 = -(x + 8) \\implies x - 15 = -x - 8 \\implies 2x = 7 \\implies x = \\frac{7}{2}$. إذن مجموعة الحل هي $\\left\\{\\frac{7}{2}\\right\\}$."
+    },
+    {
+      "id": "ws-ch09-q19",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Find the solution set for the inequality $|x - 2| \\ge 5$:",
+      "options": [
+        "$\\{-3, 7\\}$",
+        "$\\{x \\mid -3 \\le x \\le 7\\}$",
+        "$\\{x \\mid -5 \\le x \\le 5\\}$",
+        "$\\{x \\mid x \\le -3 \\text{ or } x \\ge 7\\}$"
+      ],
+      "correctIndex": 3,
+      "hint": "For $|A| \\ge k$ ($k > 0$), write $A \\le -k \\text{ or } A \\ge k$.",
+      "explanationEn": "Since $|x - 2| \\ge 5$, we have $x - 2 \\le -5$ or $x - 2 \\ge 5$. Adding $2$ to each gives $x \\le -3$ or $x \\ge 7$. Thus the solution set is $\\{x \\mid x \\le -3 \\text{ or } x \\ge 7\\}$.",
+      "explanationAr": "للمتباينة $|x - 2| \\ge 5$ نكتب: $x - 2 \\le -5$ أو $x - 2 \\ge 5$. بإضافة $2$ للطرفين نحصل على $x \\le -3$ أو $x \\ge 7$. إذن مجموعة الحل هي $\\{x \\mid x \\le -3 \\text{ or } x \\ge 7\\}$."
+    },
+    {
+      "id": "ws-ch09-q20",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Determine which of the following ordered pairs is a solution of $9x - 3 > y$:",
+      "options": [
+        "$(-3, 1)$",
+        "$(-1, 3)$",
+        "$(-2, 5)$",
+        "$\\left(\\frac{1}{2}, \\frac{1}{2}\\right)$"
+      ],
+      "correctIndex": 3,
+      "hint": "Substitute each $(x, y)$ pair into $9x - 3 > y$ and check which one produces a true inequality.",
+      "explanationEn": "Test each pair in $9x - 3 > y$: for $(-3, 1)$, $-30 > 1$ (false); for $(-1, 3)$, $-12 > 3$ (false); for $(-2, 5)$, $-21 > 5$ (false); for $\\left(\\frac{1}{2}, \\frac{1}{2}\\right)$, $9\\left(\\frac{1}{2}\\right) - 3 = \\frac{9}{2} - 3 = \\frac{3}{2} > \\frac{1}{2}$ (true).",
+      "explanationAr": "نعوض كل زوج مرتب في $9x - 3 > y$: الخيارات الثلاثة الأولى تعطي أعداداً سالبة أكبر من موجبة (خاطئة). أما $\\left(\\frac{1}{2}, \\frac{1}{2}\\right)$ فتعطي $9\\left(\\frac{1}{2}\\right) - 3 = \\frac{3}{2} > \\frac{1}{2}$ وهي صحيحة."
+    },
+    {
+      "id": "ws-ch09-q21",
+      "type": "true_false",
+      "topic": "Worksheet — Chapter 9",
+      "text": "The solution region of the inequality $3x - 2y > 6$ is the open half-plane bounded by the dashed line $3x - 2y = 6$ that does not contain the origin $(0, 0)$.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "hint": "Test the origin $(0, 0)$ in $3x - 2y > 6$ and check whether strict $>$ uses a dashed boundary line.",
+      "explanationEn": "Because the inequality is strict ($>$), the boundary line $3x - 2y = 6$ is dashed (not included). Testing $(0, 0)$ gives $3(0) - 2(0) = 0 > 6$, which is false. Therefore, the solution region is the half-plane on the opposite side of the line that does not contain $(0, 0)$. The statement is True.",
+      "explanationAr": "بما أن المتباينة لا تحتوي على مساواة ($>$) فإن الخط الحدي $3x - 2y = 6$ يكون متقطعاً. وباختبار نقطة الأصل $(0, 0)$ نجد $0 > 6$ (خاطئة)، لذا نظلل نصف المستوى المقابل الذي لا يحتوي على $(0, 0)$. إذن العبارة صحيحة (True)."
+    },
+    {
+      "id": "ws-ch09-q22",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Which system of inequalities describes the shaded region between and including the two solid parallel lines $x + 3y = -1$ and $x + 3y = 4$ (containing the origin $(0, 0)$)?",
+      "options": [
+        "$x + 3y < -1;\\; x + 3y > 4$",
+        "$x + 3y > -1;\\; x + 3y < 4$",
+        "$x + 3y \\ge -1;\\; x + 3y \\le 4$",
+        "$x + 3y \\le -1;\\; x + 3y \\ge 4$"
+      ],
+      "correctIndex": 2,
+      "hint": "Solid boundary lines require $\\le$ or $\\ge$, and the origin $(0, 0)$ must satisfy both inequalities.",
+      "explanationEn": "Solid boundary lines mean we use $\\ge$ and $\\le$ (ruling out a and b). At the origin $(0, 0)$, $x + 3y = 0$. Since $0 \\ge -1$ and $0 \\le 4$ are both true, the system is $x + 3y \\ge -1;\\; x + 3y \\le 4$.",
+      "explanationAr": "بما أن الخطين متصلان (غير متقطعين) فنستخدم علامتي $\\ge$ و$\\le$ ونستبعد الخيارين الأول والثاني. بالتعويض بنقطة الأصل $(0, 0)$ الواقعة في المنطقة المظللة: $0 + 3(0) = 0$، وهي تحقق $0 \\ge -1$ و$0 \\le 4$. إذن النظام هو $x + 3y \\ge -1;\\; x + 3y \\le 4$."
+    },
+    {
+      "id": "ws-ch09-q23",
+      "type": "mcq",
+      "topic": "Worksheet — Chapter 9",
+      "text": "Find $\\{1, 5, 10, 15\\} \\cap \\{5, 15, 20\\}$:",
+      "options": [
+        "$\\{1, 5, 10, 15, 20\\}$",
+        "$\\{5, 15\\}$",
+        "$\\{1, 10, 20\\}$",
+        "$\\emptyset$"
+      ],
+      "correctIndex": 1,
+      "hint": "The intersection $\\cap$ keeps only the elements that appear in both sets.",
+      "explanationEn": "The elements common to both $\\{1, 5, 10, 15\\}$ and $\\{5, 15, 20\\}$ are $5$ and $15$. Therefore, the intersection is $\\{5, 15\\}$.",
+      "explanationAr": "التقاطع ($\\cap$) يأخذ العناصر المشتركة فقط بين المجموعتين، وهي $5$ و$15$. إذن الإجابة هي $\\{5, 15\\}$."
+    }
+  ]
+}
